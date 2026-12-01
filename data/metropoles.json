@@ -2,9 +2,49 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1528,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1553,
-  "ultimaAtualizacao": "2026-12-01T11:40:19.991Z",
+  "total": 1557,
+  "ultimaAtualizacao": "2026-12-01T13:25:35.292Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/apos-paralisacao-da-bsbus-gdf-admite-atraso-e-busca-solucao-para-pagamento",
+      "titulo": "Após paralisação da BsBus, GDF admite atraso e busca solução para pagamento",
+      "data": "2026-12-01T13:12:12.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Rodoviários paralisaram atividades nesta terça (1º/12) por atraso no adiantamento salarial. Cerca de 210 mil passageiros foram afetados",
+      "imagem": "https://images.metroimg.com/2026/12/foto-bsbus-luisfellype.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/entorno/pcgo-investiga-suspeita-de-fraude-na-contratacao-de-banca-de-concurso",
+      "titulo": "PCGO investiga suspeita de fraude na contratação de banca de concurso",
+      "data": "2026-12-01T13:01:19.000Z",
+      "categorias": [
+        "Entorno e Goiás"
+      ],
+      "resumo": "Investigação apura suspeita de direcionamento na contratação de banca organizadora de concurso da Prefeitura de Corumbaíba, em 2023 e 2024",
+      "imagem": "https://images.metroimg.com/2026/12/operacao-pcgo-fraude-concurso-3.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/stm-mantem-condenacao-de-militar-que-desviou-r-182-mil-de-condominio",
+      "titulo": "Militar da reserva é condenado por desviar R$ 182 mil de condomínio no DF",
+      "data": "2026-12-01T12:42:01.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Homem realizou 137 transferências via Pix enquanto era síndico do condomínio no DF. Ele foi condenado a 1 ano e 9 meses de reclusão pelo STM",
+      "imagem": "https://images.metroimg.com/2026/12/stm-condenacao-militar.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/usuarios-relatam-instabilidade-no-aplicativo-brb-mobilidade-nesta-3a-feira",
+      "titulo": "Usuários relatam instabilidade no aplicativo BRB Mobilidade nesta 3ª feira",
+      "data": "2026-12-01T11:56:25.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Passageiros afirmam que não conseguem acessar as contas nem recuperar as senhas no aplicativo, que foi atualizado na última semana",
+      "imagem": "https://images.metroimg.com/2026/11/cartao-mobilidade-brb.jpeg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/entorno/menino-de-5-anos-se-afoga-em-piscina-e-e-levado-em-estado-grave-a-upa-em-go",
       "titulo": "Menino de 5 anos se afoga em piscina e é levado em estado grave à UPA em GO",
@@ -23,7 +63,7 @@
         "Distrito Federal"
       ],
       "resumo": "Medida visa minimizar o impacto para os 210 mil passageiros atendidos pela BsBus. Cerca de 2,5 mil rodoviários aderiram a paralisação",
-      "imagem": "https://images.metroimg.com/2026/12/onibus-bsbus-1.jpg"
+      "imagem": "https://images.metroimg.com/2026/12/atraso-pagamento-onibus-1.jpg"
     },
     {
       "url": "https://www.metropoles.com/distrito-federal/passageiros-enfrentam-transtornos-apos-paralisacao-de-onibus-da-bsbus",
@@ -53,7 +93,7 @@
         "Distrito Federal"
       ],
       "resumo": "Paralisação dos funcionários da empresa, antiga Expresso São José, afeta passageiros em regiões como Ceilândia, Taguatinga e Brazlândia",
-      "imagem": "https://images.metroimg.com/2026/12/atraso-pagamento-onibus-1.jpg"
+      "imagem": "https://images.metroimg.com/2026/12/onibus-bsbus-1.jpg"
     },
     {
       "url": "https://www.metropoles.com/distrito-federal/jovem-denuncia-padrasto-que-e-pastor-por-abusos-sexuais-desde-os-8-anos",
@@ -281,6 +321,10 @@
     "https://www.metropoles.com/distrito-federal/passageiros-enfrentam-transtornos-apos-paralisacao-de-onibus-da-bsbus",
     "https://www.metropoles.com/distrito-federal/tres-pessoas-ficam-feridas-apos-carro-colidir-contra-poste-de-energia-no-df",
     "https://www.metropoles.com/distrito-federal/entorno/menino-de-5-anos-se-afoga-em-piscina-e-e-levado-em-estado-grave-a-upa-em-go",
-    "https://www.metropoles.com/distrito-federal/semob-reforca-frota-de-onibus-de-outras-empresas-apos-paralisacao-da-bsbus"
+    "https://www.metropoles.com/distrito-federal/semob-reforca-frota-de-onibus-de-outras-empresas-apos-paralisacao-da-bsbus",
+    "https://www.metropoles.com/distrito-federal/apos-paralisacao-da-bsbus-gdf-admite-atraso-e-busca-solucao-para-pagamento",
+    "https://www.metropoles.com/distrito-federal/entorno/pcgo-investiga-suspeita-de-fraude-na-contratacao-de-banca-de-concurso",
+    "https://www.metropoles.com/distrito-federal/stm-mantem-condenacao-de-militar-que-desviou-r-182-mil-de-condominio",
+    "https://www.metropoles.com/distrito-federal/usuarios-relatam-instabilidade-no-aplicativo-brb-mobilidade-nesta-3a-feira"
   ]
 }
