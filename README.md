@@ -18,7 +18,7 @@ images/                        ← pinturas, foto, bordas rasgadas, favicon, ima
 scripts/update-metropoles.js   ← robô diário que lê o feed RSS
 scripts/update-destaques.js    ← completa título, data, foto etc. dos destaques
 scripts/backfill-metropoles.js ← tentativa opcional de descobrir o histórico
-.github/workflows/update.yml   ← roda o robô todo dia às 06:00 (Brasília)
+.github/workflows/update.yml   ← roda o robô todo dia às 13:00 (Brasília)
 .github/workflows/pages.yml    ← publica o site no GitHub Pages
 ```
 
