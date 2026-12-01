@@ -2,9 +2,39 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1528,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1557,
-  "ultimaAtualizacao": "2026-12-01T13:25:35.292Z",
+  "total": 1560,
+  "ultimaAtualizacao": "2026-12-01T17:52:04.547Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/bsbus-aciona-justica-para-retomar-circulacao-de-onibus-apos-paralisacao",
+      "titulo": "BsBus aciona Justiça para retomar circulação de ônibus após paralisação",
+      "data": "2026-12-01T17:04:53.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Empresa diz que paralisação deixou cerca de 200 mil passageiros sem ônibus e solicita multa diária de R$ 100 mil em caso de descumprimento",
+      "imagem": "https://images.metroimg.com/2026/12/foto-bsbus-garagem.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/celina-realocara-recursos-e-ira-a-justica-contra-paralisacao-da-bsbus",
+      "titulo": "Celina realocará recursos e irá à Justiça contra paralisação de rodoviários",
+      "data": "2026-12-01T15:11:08.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Governadora afirmou que irá realocar recursos do orçamento para garantir pagamentos prioritários e cobrou a retomada de 100% da operação",
+      "imagem": "https://images.metroimg.com/2026/10/celina-leao.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/ibram-convoca-audiencia-publica-para-discutir-ampliacao-de-aterro-sanitario",
+      "titulo": "Ibram convoca audiência pública para discutir ampliação de aterro sanitário",
+      "data": "2026-12-01T14:30:33.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Audiência será realizada presencialmente no auditório do Aterro Sanitário de Brasília, em Samambaia, no dia 16 de dezembro, às 19h30",
+      "imagem": "https://images.metroimg.com/2026/12/ampliacao-aterro-sanitario.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/apos-paralisacao-da-bsbus-gdf-admite-atraso-e-busca-solucao-para-pagamento",
       "titulo": "Após paralisação da BsBus, GDF admite atraso e busca solução para pagamento",
@@ -274,26 +304,6 @@
       ],
       "resumo": "Governadora do DF afirmou que as discussões ocorrem com o mercado financeiro e reforçou a intenção de manter o BRB público",
       "imagem": "https://images.metroimg.com/2026/10/celina-leao-esplanada.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/df-deve-indenizar-irmao-de-paciente-que-morreu-apos-erro-medico-em-cirurgia",
-      "titulo": "DF deve indenizar irmão de paciente que morreu após erro médico em cirurgia",
-      "data": "2026-11-26T13:00:34.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Mulher morreu após passar por cirurgia ginecológica e desenvolver infecção generalizada. Irmão receberá R$ 50 mil de indenização",
-      "imagem": "https://images.metroimg.com/2026/09/TJDFT-19.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/entorno/justica-condena-homem-que-encomendou-morte-e-decapitacao-de-vitima-em-go",
-      "titulo": "Justiça condena homem que encomendou morte e decapitação de vítima em GO",
-      "data": "2026-11-26T11:10:27.000Z",
-      "categorias": [
-        "Entorno e Goiás"
-      ],
-      "resumo": "Marcos Vinícius Sabino Gonçalves foi condenado a 23 anos e 9 meses de prisão. A execução da vítima foi filmada a mando dele",
-      "imagem": "https://images.metroimg.com/2026/11/Foto-arma-de-fogo-porte-e-posse-13.jpg"
     }
   ],
   "materiasVistas": [
@@ -325,6 +335,9 @@
     "https://www.metropoles.com/distrito-federal/apos-paralisacao-da-bsbus-gdf-admite-atraso-e-busca-solucao-para-pagamento",
     "https://www.metropoles.com/distrito-federal/entorno/pcgo-investiga-suspeita-de-fraude-na-contratacao-de-banca-de-concurso",
     "https://www.metropoles.com/distrito-federal/stm-mantem-condenacao-de-militar-que-desviou-r-182-mil-de-condominio",
-    "https://www.metropoles.com/distrito-federal/usuarios-relatam-instabilidade-no-aplicativo-brb-mobilidade-nesta-3a-feira"
+    "https://www.metropoles.com/distrito-federal/usuarios-relatam-instabilidade-no-aplicativo-brb-mobilidade-nesta-3a-feira",
+    "https://www.metropoles.com/distrito-federal/bsbus-aciona-justica-para-retomar-circulacao-de-onibus-apos-paralisacao",
+    "https://www.metropoles.com/distrito-federal/celina-realocara-recursos-e-ira-a-justica-contra-paralisacao-da-bsbus",
+    "https://www.metropoles.com/distrito-federal/ibram-convoca-audiencia-publica-para-discutir-ampliacao-de-aterro-sanitario"
   ]
 }
