@@ -5,38 +5,87 @@
   "materias": [
     {
       "link": "https://www.poder360.com.br/poder-internacional/eua-responderao-proposta-sobre-tarifaco-ate-semana-que-vem-diz-vieira/",
-      "tituloProvisorio": "EUA responderão proposta sobre tarifaço até semana que vem, diz Vieira",
-      "editoria": "Internacional"
+      "editoria": "Internacional",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true
+      },
+      "titulo": "EUA responderão proposta sobre tarifaço até semana que vem, diz Vieira",
+      "resumo": "Após reunião com Marco Rubio em Washington, chanceler afirmou que norte-americanos examinam o documento “com toda atenção e todo tempo”; já são 38 dias de tratativas sem acordo comercial. Leia no Poder360.",
+      "data": "2025-11-14"
     },
     {
       "link": "https://www.poder360.com.br/poder-congresso/saiba-o-que-mudou-no-novo-relatorio-de-derrite-sobre-o-pl-antifaccao/",
-      "tituloProvisorio": "Saiba o que mudou no novo relatório de Derrite sobre o PL Antifacção",
-      "editoria": "Congresso"
+      "editoria": "Congresso",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true
+      },
+      "titulo": "Saiba o que mudou no novo relatório de Derrite sobre o PL Antifacção",
+      "resumo": "Com a nova mudança, Derrite chega à sua 3ª versão do relatório em 4 dias, após críticas da base do governo. Leia no Poder360.",
+      "data": "2025-11-12"
     },
     {
       "link": "https://www.poder360.com.br/poder-governo/pl-antifaccao-relatorio-de-derrite-tem-implicacao-na-soberania-diz-gleisi/",
-      "tituloProvisorio": "PL Antifacção: relatório de Derrite tem implicação na soberania, diz Gleisi",
-      "editoria": "Governo"
+      "editoria": "Governo",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true
+      },
+      "titulo": "PL Antifacção: relatório de Derrite tem implicação na soberania, diz Gleisi",
+      "resumo": "Ministra criticou a inclusão de facções na Lei Antiterrorismo e defendeu aumento de penas dentro do projeto original. Leia no Poder360.",
+      "data": "2025-11-10"
     },
     {
       "link": "https://www.poder360.com.br/poder-seguranca-publica/castro-anuncia-consorcio-da-paz-apos-operacao-com-121-mortos/",
-      "tituloProvisorio": "Castro anuncia Consórcio da Paz após operação com 121 mortos",
-      "editoria": "Segurança pública"
+      "editoria": "Segurança pública",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true
+      },
+      "titulo": "Castro anuncia “consórcio da paz” após operação com 121 mortos",
+      "resumo": "Governador do Rio disse que medida tem como objetivo o combate do crime organizado e a “libertação” do povo. Leia no Poder360.",
+      "data": "2025-10-31"
     },
     {
       "link": "https://www.poder360.com.br/poder-seguranca-publica/operacao-no-rio-supera-carandiru-e-se-torna-a-mais-letal-do-pais/",
-      "tituloProvisorio": "Operação no Rio supera Carandiru e se torna a mais letal do país",
-      "editoria": "Segurança pública"
+      "editoria": "Segurança pública",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true
+      },
+      "titulo": "Operação no Rio supera Carandiru e se torna a mais letal do país",
+      "resumo": "Deflagrada na 3ª feira (28.out), a ação deixou 121 mortos, ultrapassando os 111 presos mortos na operação policial de 1992. Leia no Poder360.",
+      "data": "2025-10-30"
     },
     {
       "link": "https://www.poder360.com.br/poder-congresso/ricardo-galvao-decide-assumir-vaga-de-boulos-na-camara/",
-      "tituloProvisorio": "Ricardo Galvão decide assumir vaga de Boulos na Câmara",
-      "editoria": "Congresso"
+      "editoria": "Congresso",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true
+      },
+      "titulo": "Ricardo Galvão decide assumir vaga de Boulos na Câmara",
+      "resumo": "Decisão do presidente do CNPq foi tomada após conversa com Boulos e com a ministra do Meio Ambiente, Marina Silva. Leia no Poder360.",
+      "data": "2025-10-23"
     },
     {
       "link": "https://www.poder360.com.br/poder-justica/saiba-quando-os-ministros-do-stf-se-aposentam-por-idade/",
-      "tituloProvisorio": "Saiba quando os ministros do STF se aposentam por idade",
-      "editoria": "Justiça"
+      "editoria": "Justiça",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true
+      },
+      "titulo": "Saiba quando os ministros do STF se aposentam por idade",
+      "resumo": "Após saída de Barroso, Fux será o próximo a deixar a Corte em 2028; idade máxima para aposentadoria é de 75 anos. Leia no Poder360.",
+      "data": "2025-10-18"
     }
   ]
 }

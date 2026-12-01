@@ -2,9 +2,29 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1528,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1551,
-  "ultimaAtualizacao": "2026-12-01T11:05:42.180Z",
+  "total": 1553,
+  "ultimaAtualizacao": "2026-12-01T11:40:19.991Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/entorno/menino-de-5-anos-se-afoga-em-piscina-e-e-levado-em-estado-grave-a-upa-em-go",
+      "titulo": "Menino de 5 anos se afoga em piscina e é levado em estado grave à UPA em GO",
+      "data": "2026-12-01T11:23:11.000Z",
+      "categorias": [
+        "Entorno e Goiás"
+      ],
+      "resumo": "Menino precisou de 50 minutos de reanimação após ser retirado da piscina e foi levado em estado grave à UPA de Águas Lindas de Goiás",
+      "imagem": "https://images.metroimg.com/2026/12/bombeiros-3-1-3x2-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/semob-reforca-frota-de-onibus-de-outras-empresas-apos-paralisacao-da-bsbus",
+      "titulo": "Semob reforça frota de ônibus de outras empresas após paralisação da BsBus",
+      "data": "2026-12-01T11:16:45.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Medida visa minimizar o impacto para os 210 mil passageiros atendidos pela BsBus. Cerca de 2,5 mil rodoviários aderiram a paralisação",
+      "imagem": "https://images.metroimg.com/2026/12/onibus-bsbus-1.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/passageiros-enfrentam-transtornos-apos-paralisacao-de-onibus-da-bsbus",
       "titulo": "Passageiros enfrentam transtornos após paralisação de ônibus da BsBus",
@@ -259,6 +279,8 @@
     "https://www.metropoles.com/distrito-federal/entorno/justica-condena-homem-que-encomendou-morte-e-decapitacao-de-vitima-em-go",
     "https://www.metropoles.com/distrito-federal/rodoviarios-da-bsbus-paralisam-atividades-apos-atraso-no-pagamento",
     "https://www.metropoles.com/distrito-federal/passageiros-enfrentam-transtornos-apos-paralisacao-de-onibus-da-bsbus",
-    "https://www.metropoles.com/distrito-federal/tres-pessoas-ficam-feridas-apos-carro-colidir-contra-poste-de-energia-no-df"
+    "https://www.metropoles.com/distrito-federal/tres-pessoas-ficam-feridas-apos-carro-colidir-contra-poste-de-energia-no-df",
+    "https://www.metropoles.com/distrito-federal/entorno/menino-de-5-anos-se-afoga-em-piscina-e-e-levado-em-estado-grave-a-upa-em-go",
+    "https://www.metropoles.com/distrito-federal/semob-reforca-frota-de-onibus-de-outras-empresas-apos-paralisacao-da-bsbus"
   ]
 }
