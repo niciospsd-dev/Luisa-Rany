@@ -58,7 +58,7 @@ Tudo está no `index.html`. Os trechos provisórios estão marcados com `<!-- PR
 | Faixa corrida (não usada no momento) | o componente continua pronto: para usar, cole `<div class="faixa" data-faixa data-texto="item · item ·" aria-hidden="true"></div>` onde quiser |
 | Citação (V. E. Schwab) | `index.html`, seção CITAÇÃO, entre o Poder360 e a Trajetória |
 | Bio | `index.html`, seção TRAJETÓRIA (`.sobre`) |
-| E-mail e links (Instagram, LinkedIn) | `index.html`, seção CONTATO. **Os endereços do Instagram e do LinkedIn ainda são provisórios.** Para incluir outra rede, copie uma linha `<li>` |
+| E-mail e links (Instagram, LinkedIn) | `index.html`, seção CONTATO. Para incluir outra rede, copie uma linha `<li>` |
 | Título, descrição e URL para Google e redes sociais | `<head>` do `index.html` (`title`, `description`, `canonical`, `og:*`) |
 | Imagem de compartilhamento | `images/og-image.jpg` (1200×630 px) |
 
