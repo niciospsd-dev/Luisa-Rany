@@ -246,6 +246,14 @@ Todas em domínio público, baixadas do Wikimedia Commons e tratadas (recorte e 
 
 O rodapé do site já traz o crédito.
 
+## Endereço do site
+
+O site está no ar em **https://luisarany.com.br/**, hospedado no GitHub Pages (repositório `niciospsd-dev/Luisa-Rany`). A hospedagem é gratuita; o único custo é a renovação anual do domínio no registro.br.
+
+- **DNS (no registro.br):** registros **A** do domínio para `185.199.108.153`, `185.199.109.153`, `185.199.110.153` e `185.199.111.153`, e **CNAME** de `www` para `niciospsd-dev.github.io`.
+- **GitHub:** Settings → Pages → Custom domain = `luisarany.com.br`, com **Enforce HTTPS** marcado.
+- Se o endereço mudar um dia, troque também o `canonical`, `og:url`, `og:image` e o `url` do bloco de dados estruturados no `<head>` do `index.html`.
+
 ## Publicar no GitHub Pages
 
 1. Crie um repositório no GitHub (ex.: `luisa-rany`). Pode ser público. Contas gratuitas só têm Pages em repositório público.
@@ -269,7 +277,7 @@ O rodapé do site já traz o crédito.
 3. Em **Settings → Pages**, em "Build and deployment → Source", escolha **GitHub Actions**.
 4. Em **Settings → Actions → General → Workflow permissions**, marque **Read and write permissions** e salve. Isso permite que o robô faça commit.
 5. Na aba **Actions**, abra "Atualizar matérias do Metrópoles" e clique em **Run workflow** para testar. Depois, "Publicar no GitHub Pages" roda sozinho.
-6. O endereço aparece em Settings → Pages (algo como `https://SEU-USUARIO.github.io/luisa-rany/`). Coloque essa URL no `canonical`, `og:url` e `og:image` do `index.html`.
+6. O endereço aparece em Settings → Pages. Para usar domínio próprio, veja "Endereço do site" acima.
 
 Domínio próprio (ex.: `luisarany.com.br`): em Settings → Pages → Custom domain. Siga as instruções de DNS do GitHub.
 
