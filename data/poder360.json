@@ -1,6 +1,6 @@
 {
-  "_leiaMe": "Matérias do Poder360 exibidas no índice, na ordem do arquivo. Para adicionar, coloque só o link: o robô diário (ou npm run poder360) busca titulo, resumo (linha fina), data e editoria na página da matéria. O que você escrever à mão nunca é sobrescrito. 'tituloProvisorio' é usado só até o robô encontrar o título real. totalMaterias e periodo são editados à mão (totalMaterias ainda é PROVISÓRIO).",
-  "totalMaterias": 120,
+  "_leiaMe": "Matérias do Poder360 exibidas no índice, na ordem do arquivo. Para adicionar, coloque só o link: o robô diário (ou npm run poder360) busca titulo, resumo (linha fina), data e editoria na página da matéria. O que você escrever à mão nunca é sobrescrito. 'tituloProvisorio' é usado só até o robô encontrar o título real. totalMaterias e periodo são editados à mão.",
+  "totalMaterias": 500,
   "periodo": "2025",
   "materias": [
     {

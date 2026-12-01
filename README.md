@@ -188,7 +188,7 @@ Para adicionar uma matéria, basta colar o link:
 - **O que você escrever à mão nunca é sobrescrito.** Para encurtar um título ou trocar o resumo, edite o campo direto.
 - `tituloProvisorio` aparece no site só enquanto o título real não foi buscado; depois o robô o apaga.
 - As matérias aparecem **na ordem do arquivo**, numeradas em algarismos romanos.
-- `totalMaterias` (o número grande) e `periodo` são editados à mão. **Os dois ainda são provisórios** (120 e "2023 — 2025").
+- `totalMaterias` (o número grande, hoje 500) e `periodo` (hoje "2025") são editados à mão.
 - Cuidado com a sintaxe JSON: aspas duplas e vírgula entre os itens, mas não depois do último. Se a seção sumir do site, cole o arquivo em https://jsonlint.com para achar o erro.
 
 ## Como funciona o contador do Metrópoles
