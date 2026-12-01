@@ -1,0 +1,49 @@
+name: Atualizar matérias do Metrópoles
+
+on:
+  schedule:
+    # 09:00 UTC = 06:00 em Brasília (o GitHub pode atrasar alguns minutos)
+    - cron: "0 9 * * *"
+  workflow_dispatch: # botão "Run workflow" na aba Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-metropoles
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Buscar o feed e atualizar data/metropoles.json
+        run: node scripts/update-metropoles.js
+
+      - name: Completar dados dos destaques (só busca URLs novas)
+        run: node scripts/update-destaques.js
+
+      - name: Completar dados do Poder360 (só busca links novos)
+        run: node scripts/update-poder360.js
+
+      - name: Fazer commit só se os dados mudaram
+        run: |
+          if git diff --quiet -- data/metropoles.json data/destaques.json data/poder360.json; then
+            echo "Sem mudanças nos dados. Nada a commitar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/metropoles.json data/destaques.json data/poder360.json
+          git commit -m "Atualiza matérias do Metrópoles"
+          git push

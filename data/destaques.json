@@ -1,0 +1,149 @@
+{
+  "_leiaMe": "Destaques escolhidos à mão. Para adicionar, coloque só a url e rode npm run destaques (ou espere o robô diário). Campos que você escrever à mão (titulo, resumo, tema...) não são sobrescritos. tema = etiqueta exibida no card. A ordem aqui é a ordem no site; a primeira é a matéria de capa.",
+  "materias": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/mpdft-investiga-possiveis-danos-ambientais-no-rio-melchior",
+      "tema": "Meio ambiente",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true,
+        "categoria": true,
+        "imagem": true
+      },
+      "titulo": "MPDFT investiga possíveis danos ambientais no Rio Melchior",
+      "resumo": "Inquérito apura lançamento irregular de efluentes e chorume, e degradação da qualidade das águas do rio",
+      "data": "2026-08-10T07:31:00-03:00",
+      "categoria": "Distrito Federal",
+      "imagem": "https://i.metroimg.com/3hLakP6NLB7DwrqzEWHfqKWocrdUkFgVzcXZi8e5snc/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/08/Aterro-Sanitario-de-Brasilia-ASB-6.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/menos-mulheres-na-politica-candidaturas-femininas-caem-269-no-df",
+      "tema": "Política",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true,
+        "categoria": true,
+        "imagem": true
+      },
+      "titulo": "Menos mulheres na política: candidaturas femininas caem 26,9% no DF",
+      "resumo": "Em 2026, foram registradas 231 candidaturas femininas no DF; número caiu em relação às Eleições de 2022, quando foram 316 candidatas",
+      "data": "2026-08-22T03:15:00-03:00",
+      "categoria": "Distrito Federal",
+      "imagem": "https://i.metroimg.com/1r_noQF_LEY_SzeH7Km-2FBunBdjoihYRt7md0x3AWA/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/08/mulheres-urna-jpg.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/trocava-fralda-na-sala-como-maes-conciliam-filhos-e-universidade",
+      "tema": "Educação",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true,
+        "categoria": true,
+        "imagem": true
+      },
+      "titulo": "\"Trocava fralda na sala\": como mães conciliam filhos e universidade",
+      "resumo": "Estudantes dizem que falta estrutura para que elas continuem os estudos após a chegada dos filhos; iniciativas buscam melhorar as condições",
+      "data": "2026-03-15T02:23:00-03:00",
+      "categoria": "Distrito Federal",
+      "imagem": "https://i.metroimg.com/iu67nlZ_xUFRUAR_ym3OIe_wVR91Z625SwJ5TyoTsBU/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/03/desafios-ensino-superior-maes-na-universidade.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/mulheres-em-risco-df-tem-2-prisoes-por-dia-por-descumprimento-de-medidas",
+      "tema": "Violência contra a mulher",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true,
+        "categoria": true,
+        "imagem": true
+      },
+      "titulo": "Mulheres em risco: DF tem 2 prisões por dia por descumprimento de medidas",
+      "resumo": "Até 13 de agosto, PCDF prendeu 493 adultos e apreendeu 11 adolescentes por violações de medidas protetivas no DF",
+      "data": "2026-08-27T02:42:00-03:00",
+      "categoria": "Distrito Federal",
+      "imagem": "https://i.metroimg.com/u5KicqdlwJn4w8cK6NUHbwYOt1rAGFFxiOKdWuZfzOU/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/04/28172656/Tentativa-de-feminicidio-homem-preso.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/df-desmatamento-cresce-216-e-area-afetada-e-igual-a-139-campos-de-futebol",
+      "tema": "Meio ambiente",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true,
+        "categoria": true,
+        "imagem": true
+      },
+      "titulo": "DF: desmatamento cresce 216% e área afetada é igual a 139 campos de futebol",
+      "resumo": "Segundo dados do Relatório Anual do Desmatamento de 2025, área desmatada passou de 31 hectares em 2024 para 99 hectares em 2025",
+      "data": "2026-08-28T04:39:00-03:00",
+      "categoria": "Distrito Federal",
+      "imagem": "https://i.metroimg.com/3QWBrWoh_xGccj0fomzAPbLwOBKF9WvU-SD86Bev-94/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/08/desmatamento-df-jpg-1.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/na-mira/tjdft-determina-que-justica-federal-investigue-morte-de-veterinaria",
+      "tema": "Justiça",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true,
+        "categoria": true,
+        "imagem": true
+      },
+      "titulo": "TJDFT envia caso sobre morte de veterinária no Senado à Justiça Federal",
+      "resumo": "Vitória Valle de Oliveira Pinha, de 36 anos, morreu no último sábado (22/8), quatro dias após ser atacada por um cão de serviço no Senado",
+      "data": "2026-08-28T09:59:00-03:00",
+      "categoria": "Na Mira",
+      "imagem": "https://i.metroimg.com/7JrErjcNEbwRjl6OolNIguxEPB2Qn41REZyqPbM0g9s/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/08/vitoria-valle.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/novas-estacoes-e-linhas-veja-propostas-dos-candidatos-ao-gdf-para-o-metro",
+      "tema": "Eleições 2026",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true,
+        "categoria": true,
+        "imagem": true
+      },
+      "titulo": "Novas estações e linhas: veja propostas dos candidatos ao GDF para o Metrô",
+      "resumo": "DF tem 11 candidatos ao Palácio do Buriti com diferentes propostas para ampliar e modernizar o Metrô-DF",
+      "data": "2026-09-03T02:23:00-03:00",
+      "categoria": "Distrito Federal",
+      "imagem": "https://i.metroimg.com/jMIHPk-BfrMOf7i6kcRs9YtqrgrXigvliPPFgg_3qAE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/09/propostas-metro-df-jpg.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/eleicoes-2026-veja-propostas-dos-candidatos-ao-gdf-para-proteger-mulheres",
+      "tema": "Eleições 2026",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true,
+        "categoria": true,
+        "imagem": true
+      },
+      "titulo": "Eleições 2026: veja propostas dos candidatos ao GDF para proteger mulheres",
+      "resumo": "Candidatos ao GDF propõem novas delegacias, monitoramento de agressores, ampliação de abrigos e autonomia financeira para mulheres",
+      "data": "2026-09-08T04:00:00-03:00",
+      "categoria": "Distrito Federal",
+      "imagem": "https://i.metroimg.com/Bi9Z67f-HjQa4-zXtjD0-c4A5EPy-yGkZEFObynhciw/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/03/07123404/violencia-domestica-dia-da-mulher.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/promotor-perseguiu-ex-por-6-dias-enquanto-ela-aguardava-medida-protetiva",
+      "tema": "Violência contra a mulher",
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true,
+        "categoria": true,
+        "imagem": true
+      },
+      "titulo": "Promotor perseguiu ex por 6 dias enquanto ela aguardava medida protetiva",
+      "resumo": "Vítima denunciou perseguição, invasão de residência e violência psicológica. Medidas só foram concedidas 6 dias após registro da ocorrência",
+      "data": "2026-07-08T02:55:00-03:00",
+      "categoria": "Distrito Federal",
+      "imagem": "https://i.metroimg.com/PJScGrKoH7t5TMgZQm8l0WVm7CbbWqFaSnoorVfMjmk/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/07/homem-perseguiu-ex-namorada.jpg"
+    }
+  ]
+}

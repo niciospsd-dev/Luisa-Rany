@@ -1,0 +1,29 @@
+{
+  "_leiaMe": "Exemplo do formato de data/metropoles.json. Este arquivo não é usado pelo site.",
+  "contagemInicial": 300,
+  "inicioRastreio": "2026-12-01T06:40:43.185Z",
+  "total": 302,
+  "ultimaAtualizacao": "2026-12-01T06:40:43.185Z",
+  "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/exemplo-de-materia-2",
+      "titulo": "Título de exemplo da matéria mais recente",
+      "data": "2026-11-30T20:53:16.000Z",
+      "categorias": ["Distrito Federal"],
+      "resumo": "Subtítulo de exemplo.",
+      "imagem": "https://images.metroimg.com/exemplo.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/exemplo-de-materia-1",
+      "titulo": "Outro título de exemplo",
+      "data": "2026-11-29T12:00:00.000Z",
+      "categorias": ["Entorno e Goiás"],
+      "resumo": "",
+      "imagem": null
+    }
+  ],
+  "materiasVistas": [
+    "https://www.metropoles.com/distrito-federal/exemplo-de-materia-2",
+    "https://www.metropoles.com/distrito-federal/exemplo-de-materia-1"
+  ]
+}

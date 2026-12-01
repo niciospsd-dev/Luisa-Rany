@@ -1,0 +1,264 @@
+{
+  "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
+  "contagemInicial": 1528,
+  "inicioRastreio": "2026-12-01T06:40:43.185Z",
+  "total": 1551,
+  "ultimaAtualizacao": "2026-12-01T11:05:42.180Z",
+  "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/passageiros-enfrentam-transtornos-apos-paralisacao-de-onibus-da-bsbus",
+      "titulo": "Passageiros enfrentam transtornos após paralisação de ônibus da BsBus",
+      "data": "2026-12-01T10:48:39.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "A empresa BsBus possui frota de cerca de 600 ônibus e atende regiões 210 mil passageiros em localidades como Ceilândia e Taguatinga",
+      "imagem": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-01-at-07-54-24-1-3x2-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/tres-pessoas-ficam-feridas-apos-carro-colidir-contra-poste-de-energia-no-df",
+      "titulo": "Três pessoas ficam feridas após carro colidir contra poste de energia no DF",
+      "data": "2026-12-01T10:06:35.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Acidente ocorreu na região do Guará II nessa segunda-feira (30/11). Vítimas foram encaminhas ao hospital, conscientes e orientadas",
+      "imagem": "https://images.metroimg.com/2026/12/acidente-transito-batida-poste.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/rodoviarios-da-bsbus-paralisam-atividades-apos-atraso-no-pagamento",
+      "titulo": "Rodoviários da BsBus paralisam atividades após atraso no pagamento",
+      "data": "2026-12-01T09:34:32.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Paralisação dos funcionários da empresa, antiga Expresso São José, afeta passageiros em regiões como Ceilândia, Taguatinga e Brazlândia",
+      "imagem": "https://images.metroimg.com/2026/12/atraso-pagamento-onibus-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/jovem-denuncia-padrasto-que-e-pastor-por-abusos-sexuais-desde-os-8-anos",
+      "titulo": "Jovem denuncia padrasto, que é pastor, por abusos sexuais desde os 8 anos",
+      "data": "2026-11-30T20:53:16.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Jovem de 21 anos relata que foi abusada pelo padrasto até os 15 anos, quando saiu de casa. Justiça do DF concedeu medidas protetivas",
+      "imagem": "https://images.metroimg.com/2024/07/19095932/Violencia-contra-a-mulher-1-compressed.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/mulher-da-a-luz-dentro-de-ambulancia-com-ajuda-dos-bombeiros-no-df",
+      "titulo": "Mulher dá à luz dentro de ambulância com ajuda dos bombeiros no DF",
+      "data": "2026-11-30T17:39:03.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Mulher estava com 36 semanas de gestação e contou com a ajuda dos bombeiros durante o parto na manhã desta segunda-feira (30/11)",
+      "imagem": "https://images.metroimg.com/2026/11/bombeiros-auxiliam-parto-df.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/parte-da-historia-do-setor-fecomercio-destaca-legado-de-eunicio-oliveira",
+      "titulo": "“Parte da história do setor”: Fecomércio destaca legado de Eunício Oliveira",
+      "data": "2026-11-30T13:35:10.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Eunício Oliveira, que morreu aos 74 anos, presidiu a Fecomércio-DF entre 2000 e 2001 e o Sindicato das Empresas de Vigilância do DF",
+      "imagem": "https://images.metroimg.com/2026/11/deputado-eunicio-oliveira.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/motorista-fica-preso-as-ferragens-apos-caminhao-sair-da-pista-em-go",
+      "titulo": "Motorista fica preso às ferragens após caminhão sair da pista em GO",
+      "data": "2026-11-30T13:05:43.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Acidente ocorreu na noite de sábado (28/11), na GO-221. Motorista foi resgatado pelos bombeiros e encaminhado a um hospital",
+      "imagem": "https://images.metroimg.com/2026/11/acidente-goias-motorista-preso-ferragens-2.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/zoologico-de-brasilia-abre-no-dia-do-evangelico-com-entrada-gratuita",
+      "titulo": "Zoológico de Brasília abre no Dia do Evangélico com entrada gratuita",
+      "data": "2026-11-30T12:22:33.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Espaço, que normalmente não funciona às segundas-feiras, terá entrada gratuita até as 16h",
+      "imagem": "https://images.metroimg.com/2025/12/03090338/mg_4301-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/mae-e-dois-filhos-sao-atropelados-em-parada-de-onibus-no-df",
+      "titulo": "Mãe e filhos são atropelados por motorista bêbado em ponto de ônibus no DF",
+      "data": "2026-11-30T11:55:35.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Vítimas foram levadas a um hospital conscientes, orientadas e sem ferimentos graves. Veículo não foi encontrado no local",
+      "imagem": "https://images.metroimg.com/2026/11/atropelamento-parada-sao-sebastiao.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/posse-de-lula-preco-alto-de-passagens-aereas-faz-disparar-busca-por-onibus",
+      "titulo": "Posse de Lula: preço alto de passagens aéreas faz disparar busca por ônibus",
+      "data": "2026-11-30T05:48:29.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Procura por viagens de ônibus com destino a Brasília cresceu até 30% em algumas rotas, e passagens chegam a custar R$ 1,5 mil",
+      "imagem": "https://images.metroimg.com/2026/11/img-0052.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/na-mira/pcdf-prende-homem-que-tentou-estuprar-mulher-no-sudoeste",
+      "titulo": "PCDF prende homem que tentou estuprar mulher no Sudoeste",
+      "data": "2026-11-27T16:10:07.000Z",
+      "categorias": [
+        "Na Mira"
+      ],
+      "resumo": "Homem chegou a ser detido dois dias após o crime, mas foi liberado por não estar em situação de flagrante. Ele foi preso nesta sexta-feira",
+      "imagem": "https://images.metroimg.com/2026/11/homem-tentou-estuprar-mulher.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/ibge-expectativa-de-vida-no-brasil-sobe-e-chega-a-769-anos-em-2025",
+      "titulo": "IBGE: expectativa de vida no Brasil sobe e chega a 76,9 anos em 2025",
+      "data": "2026-11-27T14:25:38.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Expectativa de vida de uma criança nascida no Brasil em 2025 é a maior da série histórica, com aumento de 3,1 meses em relação a 2024",
+      "imagem": "https://images.metroimg.com/2026/04/idoso-alzheimer.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/justica-aumenta-pena-de-homem-que-aplicou-golpe-do-falso-advogado-no-df",
+      "titulo": "Justiça aumenta pena de homem que aplicou golpe do falso advogado no DF",
+      "data": "2026-11-27T12:26:31.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Homem se aproximou da família de uma aposentada e contratou empréstimos em nome da vítima sem autorização. Prejuízo ultrapassa R$ 62 mil",
+      "imagem": "https://images.metroimg.com/2026/11/golpe-falso-advogado-jpg-1.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/mega-sena-quatro-apostas-do-df-acertam-a-quina-e-levam-ate-r-51-mil",
+      "titulo": "Mega-Sena: quatro apostas do DF acertam a quina e levam até R$ 51 mil",
+      "data": "2026-11-27T10:50:18.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Como nenhum jogador acertou os 6 números, o prêmio principal acumulou em R$ 82 milhões. Próximo sorteio será realizado neste domingo (29/11)",
+      "imagem": "https://images.metroimg.com/2026/08/Mega-Sena-6.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/caminhao-de-pequeno-porte-e-consumido-por-chamas-e-fica-destruido-na-df-180",
+      "titulo": "Caminhão de pequeno porte é consumido por chamas e fica destruído na DF-180",
+      "data": "2026-11-27T10:23:22.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Incêndio foi registrado durante a madrugada desta sexta-feira (27/11) no Núcleo Rural Alexandre Gusmão, na DF-180, em Ceilândia",
+      "imagem": "https://images.metroimg.com/2026/11/incendio-caminhao-pequeno-porte.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/senacon-multa-brb-em-r-146-milhoes-por-cobranca-irregular-de-emprestimos",
+      "titulo": "Senacon multa BRB em R$ 14,6 milhões por cobrança irregular de empréstimos",
+      "data": "2026-11-27T10:02:03.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Decisão foi publicada no DOU desta sexta-feira e levou em consideração, entre outros fatores, os danos causados a consumidores idosos",
+      "imagem": "https://images.metroimg.com/2026/11/brb-privatizacao-federalizacao.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-37-mil-df-encerra-a-semana-com-546-vagas",
+      "titulo": "Com salários de até R$ 3,7 mil, DF encerra a semana com 546 vagas",
+      "data": "2026-11-27T09:32:07.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "As oportunidades contemplam diferentes níveis de escolaridade e incluem funções que não exigem experiência profissional",
+      "imagem": "https://images.metroimg.com/2026/08/Camila-Domingues-Palacio-Piratini.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/areas-do-itapoa-e-do-paranoa-ficarao-sem-energia-nesta-sexta-feira",
+      "titulo": "Áreas do Itapoã e do Paranoá ficarão sem energia nesta sexta-feira",
+      "data": "2026-11-27T09:27:42.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Interrupções temporárias serão realizadas entre 13h e 16h para a realização de serviços de melhoria e modernização da rede elétrica",
+      "imagem": "https://images.metroimg.com/2026/02/distribuidoras-de-energia-entenda-como-novas-regras-impactam-voce.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/pcdf-mira-grupo-que-se-passava-por-faccao-criminosa-para-extorquir-vitimas",
+      "titulo": "PCDF mira grupo que se passava por facção criminosa para extorquir vítimas",
+      "data": "2026-11-26T16:17:30.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Suspeitos ameaçavam moradores do DF por meio de mensagens e áudios e exigiam transferências de dinheiro via Pix. Investigações continuam",
+      "imagem": "https://images.metroimg.com/2026/11/pcdf-prisao-pernambuco.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/entorno/fab-investiga-queda-de-aviao-que-matou-piloto-em-go",
+      "titulo": "FAB investiga queda de avião que matou piloto em GO",
+      "data": "2026-11-26T14:09:44.000Z",
+      "categorias": [
+        "Entorno e Goiás"
+      ],
+      "resumo": "Gerri Adriane Martins da Penha, de 43 anos, era o único ocupante da aeronave que caiu a cerca de 500 metros do aeroporto de Posse (GO)",
+      "imagem": "https://images.metroimg.com/2026/11/piloto-aviao-morreu-goias.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/discussao-em-nivel-maior-diz-celina-apos-fazenda-negar-interesse-no-brb",
+      "titulo": "\"Discussão em nível maior\", diz Celina após Fazenda negar interesse no BRB",
+      "data": "2026-11-26T14:05:51.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Governadora do DF afirmou que as discussões ocorrem com o mercado financeiro e reforçou a intenção de manter o BRB público",
+      "imagem": "https://images.metroimg.com/2026/10/celina-leao-esplanada.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/df-deve-indenizar-irmao-de-paciente-que-morreu-apos-erro-medico-em-cirurgia",
+      "titulo": "DF deve indenizar irmão de paciente que morreu após erro médico em cirurgia",
+      "data": "2026-11-26T13:00:34.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Mulher morreu após passar por cirurgia ginecológica e desenvolver infecção generalizada. Irmão receberá R$ 50 mil de indenização",
+      "imagem": "https://images.metroimg.com/2026/09/TJDFT-19.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/entorno/justica-condena-homem-que-encomendou-morte-e-decapitacao-de-vitima-em-go",
+      "titulo": "Justiça condena homem que encomendou morte e decapitação de vítima em GO",
+      "data": "2026-11-26T11:10:27.000Z",
+      "categorias": [
+        "Entorno e Goiás"
+      ],
+      "resumo": "Marcos Vinícius Sabino Gonçalves foi condenado a 23 anos e 9 meses de prisão. A execução da vítima foi filmada a mando dele",
+      "imagem": "https://images.metroimg.com/2026/11/Foto-arma-de-fogo-porte-e-posse-13.jpg"
+    }
+  ],
+  "materiasVistas": [
+    "https://www.metropoles.com/distrito-federal/jovem-denuncia-padrasto-que-e-pastor-por-abusos-sexuais-desde-os-8-anos",
+    "https://www.metropoles.com/distrito-federal/mulher-da-a-luz-dentro-de-ambulancia-com-ajuda-dos-bombeiros-no-df",
+    "https://www.metropoles.com/distrito-federal/parte-da-historia-do-setor-fecomercio-destaca-legado-de-eunicio-oliveira",
+    "https://www.metropoles.com/distrito-federal/motorista-fica-preso-as-ferragens-apos-caminhao-sair-da-pista-em-go",
+    "https://www.metropoles.com/distrito-federal/zoologico-de-brasilia-abre-no-dia-do-evangelico-com-entrada-gratuita",
+    "https://www.metropoles.com/distrito-federal/mae-e-dois-filhos-sao-atropelados-em-parada-de-onibus-no-df",
+    "https://www.metropoles.com/distrito-federal/posse-de-lula-preco-alto-de-passagens-aereas-faz-disparar-busca-por-onibus",
+    "https://www.metropoles.com/distrito-federal/na-mira/pcdf-prende-homem-que-tentou-estuprar-mulher-no-sudoeste",
+    "https://www.metropoles.com/distrito-federal/ibge-expectativa-de-vida-no-brasil-sobe-e-chega-a-769-anos-em-2025",
+    "https://www.metropoles.com/distrito-federal/justica-aumenta-pena-de-homem-que-aplicou-golpe-do-falso-advogado-no-df",
+    "https://www.metropoles.com/distrito-federal/mega-sena-quatro-apostas-do-df-acertam-a-quina-e-levam-ate-r-51-mil",
+    "https://www.metropoles.com/distrito-federal/caminhao-de-pequeno-porte-e-consumido-por-chamas-e-fica-destruido-na-df-180",
+    "https://www.metropoles.com/distrito-federal/senacon-multa-brb-em-r-146-milhoes-por-cobranca-irregular-de-emprestimos",
+    "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-37-mil-df-encerra-a-semana-com-546-vagas",
+    "https://www.metropoles.com/distrito-federal/areas-do-itapoa-e-do-paranoa-ficarao-sem-energia-nesta-sexta-feira",
+    "https://www.metropoles.com/distrito-federal/pcdf-mira-grupo-que-se-passava-por-faccao-criminosa-para-extorquir-vitimas",
+    "https://www.metropoles.com/distrito-federal/entorno/fab-investiga-queda-de-aviao-que-matou-piloto-em-go",
+    "https://www.metropoles.com/distrito-federal/discussao-em-nivel-maior-diz-celina-apos-fazenda-negar-interesse-no-brb",
+    "https://www.metropoles.com/distrito-federal/df-deve-indenizar-irmao-de-paciente-que-morreu-apos-erro-medico-em-cirurgia",
+    "https://www.metropoles.com/distrito-federal/entorno/justica-condena-homem-que-encomendou-morte-e-decapitacao-de-vitima-em-go",
+    "https://www.metropoles.com/distrito-federal/rodoviarios-da-bsbus-paralisam-atividades-apos-atraso-no-pagamento",
+    "https://www.metropoles.com/distrito-federal/passageiros-enfrentam-transtornos-apos-paralisacao-de-onibus-da-bsbus",
+    "https://www.metropoles.com/distrito-federal/tres-pessoas-ficam-feridas-apos-carro-colidir-contra-poste-de-energia-no-df"
+  ]
+}

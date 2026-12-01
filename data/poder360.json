@@ -1,0 +1,42 @@
+{
+  "_leiaMe": "Matérias do Poder360 exibidas no índice, na ordem do arquivo. Para adicionar, coloque só o link: o robô diário (ou npm run poder360) busca titulo, resumo (linha fina), data e editoria na página da matéria. O que você escrever à mão nunca é sobrescrito. 'tituloProvisorio' é usado só até o robô encontrar o título real. totalMaterias e periodo são editados à mão (totalMaterias ainda é PROVISÓRIO).",
+  "totalMaterias": 120,
+  "periodo": "2025",
+  "materias": [
+    {
+      "link": "https://www.poder360.com.br/poder-internacional/eua-responderao-proposta-sobre-tarifaco-ate-semana-que-vem-diz-vieira/",
+      "tituloProvisorio": "EUA responderão proposta sobre tarifaço até semana que vem, diz Vieira",
+      "editoria": "Internacional"
+    },
+    {
+      "link": "https://www.poder360.com.br/poder-congresso/saiba-o-que-mudou-no-novo-relatorio-de-derrite-sobre-o-pl-antifaccao/",
+      "tituloProvisorio": "Saiba o que mudou no novo relatório de Derrite sobre o PL Antifacção",
+      "editoria": "Congresso"
+    },
+    {
+      "link": "https://www.poder360.com.br/poder-governo/pl-antifaccao-relatorio-de-derrite-tem-implicacao-na-soberania-diz-gleisi/",
+      "tituloProvisorio": "PL Antifacção: relatório de Derrite tem implicação na soberania, diz Gleisi",
+      "editoria": "Governo"
+    },
+    {
+      "link": "https://www.poder360.com.br/poder-seguranca-publica/castro-anuncia-consorcio-da-paz-apos-operacao-com-121-mortos/",
+      "tituloProvisorio": "Castro anuncia Consórcio da Paz após operação com 121 mortos",
+      "editoria": "Segurança pública"
+    },
+    {
+      "link": "https://www.poder360.com.br/poder-seguranca-publica/operacao-no-rio-supera-carandiru-e-se-torna-a-mais-letal-do-pais/",
+      "tituloProvisorio": "Operação no Rio supera Carandiru e se torna a mais letal do país",
+      "editoria": "Segurança pública"
+    },
+    {
+      "link": "https://www.poder360.com.br/poder-congresso/ricardo-galvao-decide-assumir-vaga-de-boulos-na-camara/",
+      "tituloProvisorio": "Ricardo Galvão decide assumir vaga de Boulos na Câmara",
+      "editoria": "Congresso"
+    },
+    {
+      "link": "https://www.poder360.com.br/poder-justica/saiba-quando-os-ministros-do-stf-se-aposentam-por-idade/",
+      "tituloProvisorio": "Saiba quando os ministros do STF se aposentam por idade",
+      "editoria": "Justiça"
+    }
+  ]
+}

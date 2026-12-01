@@ -1,0 +1,95 @@
+{
+  "_leiaMe": "Currículo exibido na seção Sobre & trajetória (fonte: currículo de Luisa Rany). A ordem aqui é a ordem no site (mais recente primeiro). Deixe curriculoPdf vazio para esconder o botão de download.",
+  "curriculoPdf": "arquivos/curriculo-luisa-rany.pdf",
+  "experiencia": [
+    {
+      "instituicao": "Metrópoles",
+      "cargo": "Repórter · jornalismo digital e reportagem",
+      "periodo": "nov. 2025 — atual",
+      "local": "Brasília, DF",
+      "descricao": "Produz reportagens para o ambiente digital, com atuação em hard news e cobertura diária do Distrito Federal: segurança pública, política local, mobilidade, saúde, educação e serviços. Apura informações com fontes e órgãos públicos, conduz entrevistas e acompanha acontecimentos em tempo real."
+    },
+    {
+      "instituicao": "Poder360",
+      "cargo": "Produção e revisão de conteúdo jornalístico",
+      "periodo": "2025",
+      "local": "Brasília, DF",
+      "descricao": "Produziu e revisou artigos, textos jornalísticos e publicações para redes sociais. Cobriu eventos e conduziu entrevistas em campo."
+    },
+    {
+      "instituicao": "Banco do Brasil",
+      "cargo": "Comunicação institucional",
+      "periodo": "2024 — 2025",
+      "local": "Brasília, DF",
+      "descricao": "Acompanhou processos de produção e colaborou na criação de peças gráficas, textos jornalísticos e apresentações."
+    },
+    {
+      "instituicao": "Câmara dos Deputados",
+      "cargo": "Comunicação digital e eventos",
+      "periodo": "2023",
+      "local": "Brasília, DF",
+      "descricao": "Apoiou a organização de eventos da Comissão, preparou publicações para redes sociais e elaborou o relatório de atividades."
+    },
+    {
+      "instituicao": "Superior Tribunal de Justiça (STJ)",
+      "cargo": "Comunicação institucional e assessoria",
+      "periodo": "2022 — 2023",
+      "local": "Brasília, DF",
+      "descricao": "Elaborou textos de divulgação e releases de eventos, projetos e programas, além de apurar notícias."
+    },
+    {
+      "instituicao": "Secretaria de Economia do Distrito Federal",
+      "cargo": "Pesquisa, clipping e edição",
+      "periodo": "2021 — 2022",
+      "local": "Brasília, DF",
+      "descricao": "Realizou pesquisas, acompanhou a cobertura de notícias e apoiou a edição de materiais."
+    }
+  ],
+  "formacao": [
+    {
+      "instituicao": "Universidade de Brasília (UnB)",
+      "curso": "Bacharelado em Jornalismo",
+      "periodo": "2021 — 2025"
+    }
+  ],
+  "areas": [
+    "Segurança pública",
+    "Política local",
+    "Mobilidade",
+    "Saúde",
+    "Educação",
+    "Serviços"
+  ],
+  "competencias": [
+    {
+      "grupo": "Jornalismo",
+      "itens": [
+        "Reportagem digital",
+        "Hard news",
+        "Apuração",
+        "Entrevistas",
+        "Cobertura em tempo real",
+        "Redação e revisão",
+        "Releases"
+      ]
+    },
+    {
+      "grupo": "Comunicação",
+      "itens": [
+        "Comunicação institucional",
+        "Conteúdo para redes sociais",
+        "Cobertura de eventos",
+        "Pesquisa e clipping"
+      ]
+    },
+    {
+      "grupo": "Ferramentas",
+      "itens": [
+        "Microsoft Office (avançado)",
+        "WordPress",
+        "Adobe Photoshop",
+        "CapCut"
+      ]
+    }
+  ]
+}

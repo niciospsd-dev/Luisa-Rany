@@ -1,0 +1,20 @@
+{
+  "name": "portfolio-luisa-rany",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfólio da jornalista Luisa Rany, com contador automático de matérias do Metrópoles.",
+  "type": "commonjs",
+  "scripts": {
+    "atualizar": "node scripts/update-metropoles.js",
+    "backfill": "node scripts/backfill-metropoles.js",
+    "destaques": "node scripts/update-destaques.js",
+    "poder360": "node scripts/update-poder360.js",
+    "dev": "npx --yes http-server -c-1 -p 8080 ."
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0"
+  }
+}

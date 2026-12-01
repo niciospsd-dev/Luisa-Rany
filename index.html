@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== SEO ===== -->
+  <title>Luisa Rany — Repórter no Metrópoles</title>
+  <meta name="description" content="Portfólio da jornalista Luisa Rany, repórter de Cidades do Metrópoles em Brasília. Reportagens em destaque, matérias recentes, trajetória e contato.">
+  <meta name="author" content="Luisa Rany">
+  <!-- Endereço do site (troque se usar domínio próprio) -->
+  <link rel="canonical" href="https://niciospsd-dev.github.io/Luisa-Rany/">
+  <meta name="theme-color" content="#4a1014">
+
+  <!-- ===== Open Graph / redes sociais ===== -->
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Luisa Rany">
+  <meta property="og:title" content="Luisa Rany — Repórter no Metrópoles">
+  <meta property="og:description" content="Repórter de Cidades do Metrópoles: segurança pública, política local, mobilidade, saúde, educação e serviços no Distrito Federal.">
+  <meta property="og:url" content="https://niciospsd-dev.github.io/Luisa-Rany/">
+  <meta property="og:image" content="https://niciospsd-dev.github.io/Luisa-Rany/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Luisa Rany, repórter no Metrópoles">
+  <meta property="profile:first_name" content="Luisa">
+  <meta property="profile:last_name" content="Rany">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- ===== Fontes (troque aqui e em css/style.css) ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Gloock&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="images/ceu.jpg">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Luisa Rany",
+    "jobTitle": "Repórter",
+    "worksFor": { "@type": "NewsMediaOrganization", "name": "Metrópoles", "url": "https://www.metropoles.com" },
+    "email": "mailto:lluisarany@gmail.com",
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Universidade de Brasília" },
+      { "@type": "NewsMediaOrganization", "name": "Poder360", "url": "https://www.poder360.com.br" }
+    ],
+    "address": { "@type": "PostalAddress", "addressLocality": "Brasília", "addressRegion": "DF", "addressCountry": "BR" },
+    "sameAs": [
+      "https://www.metropoles.com/author/luisa-rany",
+      "https://www.poder360.com.br/author/luisa-rany/",
+      "https://medium.com/@lluisarany",
+      "https://www.behance.net/luisarany1"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="pular-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Filtros do "traço vivo": deixam as bordas dos textos grandes ásperas.
+       js/animacoes.js troca o "seed" algumas vezes por segundo para as letras tremularem de leve.
+       Intensidade: "scale" de cada feDisplacementMap (maior = mais áspero). -->
+  <svg class="filtros-svg" width="0" height="0" aria-hidden="true" focusable="false">
+    <filter id="aspero" x="-10%" y="-40%" width="120%" height="180%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="1" seed="2" result="grao" data-aspero/>
+      <feDisplacementMap in="SourceGraphic" in2="grao" scale="1.6" xChannelSelector="R" yChannelSelector="G" result="borda"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="1" seed="5" result="onda" data-aspero/>
+      <feDisplacementMap in="borda" in2="onda" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="aspero-forte" x="-10%" y="-40%" width="120%" height="180%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="1" seed="3" result="grao" data-aspero/>
+      <feDisplacementMap in="SourceGraphic" in2="grao" scale="3" xChannelSelector="R" yChannelSelector="G" result="borda"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="1" seed="7" result="onda" data-aspero/>
+      <feDisplacementMap in="borda" in2="onda" scale="3.5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <!-- ================= CABEÇALHO ================= -->
+  <!-- Cabeçalho: no topo mostra logo, links e Contato; ao rolar, vira uma barra flutuante
+       só com a logo e o botão de contato (classe .topo--solto, colocada por js/main.js). -->
+  <header class="topo" data-topo>
+    <div class="topo__barra">
+      <a class="topo__logo" href="#inicio" aria-label="Luisa Rany, voltar ao início">Luisa Rany</a>
+      <nav class="topo__nav" aria-label="Seções">
+        <a href="#metropoles">Metrópoles</a>
+        <a href="#destaques">Destaques</a>
+        <a href="#poder360">Poder360</a>
+        <a href="#trajetoria">Trajetória</a>
+      </nav>
+      <a class="topo__contato" href="#contato">Contato</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ================= 1. ABERTURA (céu) ================= -->
+    <!-- Layout: "abertura abertura--lado" = texto à esquerda e foto à direita.
+         Tire "abertura--lado" para voltar ao layout centralizado (foto em cima, nome embaixo). -->
+    <section class="abertura abertura--lado" id="inicio" aria-labelledby="nome">
+      <div class="container abertura__conteudo">
+        <div class="abertura__texto">
+          <!-- Enfeite preso à coluna do nome: --x/--y em % da coluna -->
+          <span class="enfeite enfeite--giz enfeite--carmim" style="--x:95%; --y:4%; --tam:clamp(3.4rem, 6.5vw, 7rem); --giro:14deg" aria-hidden="true"></span>
+          <h1 class="abertura__nome" id="nome"><span>Luisa</span> <span>Rany</span></h1>
+
+          <p class="etiquetas abertura__cargo">
+            <span>Repórter</span> <span class="etiqueta">no</span> <span class="etiqueta">Metrópoles</span>
+          </p>
+
+          <ul class="topicos abertura__dados" aria-label="Resumo">
+            <li>Brasília-DF</li>
+            <li>Editoria de Cidades</li>
+            <li>Desde nov. 2025</li>
+          </ul>
+
+          <p class="abertura__apresentacao">
+            Jornalista formada pela Universidade de Brasília (UnB), com experiência em reportagem digital, hard news, apuração, entrevistas, cobertura em tempo real e comunicação institucional. Atua na produção e revisão de conteúdo para diferentes formatos, incluindo reportagens, releases, redes sociais e apresentações.
+          </p>
+
+          <a class="botao-conheca" href="#trajetoria">
+            <span class="botao-conheca__brilho" aria-hidden="true"></span>
+            <span class="botao-conheca__texto">Conheça mais</span>
+            <span class="botao-conheca__seta" aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <div class="abertura__visual">
+          <!-- Enfeites presos à moldura: --x/--y em % da moldura -->
+          <span class="enfeite enfeite--brilho enfeite--claro" style="--x:108%; --y:-6%; --tam:clamp(2rem, 3.6vw, 3.4rem); --giro:0deg" aria-hidden="true"></span>
+          <span class="enfeite enfeite--brilho enfeite--vinho" style="--x:-10%; --y:88%; --tam:clamp(1.3rem, 2vw, 2rem); --giro:0deg; --atraso:1.2s" aria-hidden="true"></span>
+          <figure class="moldura abertura__foto">
+            <!-- Foto em 4:5. Para trocar, substitua images/foto-luisa.jpg e ajuste o alt -->
+            <img src="images/foto-luisa.jpg" width="800" height="1000" alt="Luisa Rany sorrindo, de braços cruzados, com camisa e colete brancos" fetchpriority="high">
+          </figure>
+          <!-- Selo: gira devagar; ao passar o mouse, gira e a estrela muda. Leva às matérias. -->
+          <a class="selo" href="#metropoles" aria-label="Ver as matérias no Metrópoles">
+            <span class="selo__giro">
+              <svg class="selo__anel" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+                <defs><path id="selo-circulo" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"/></defs>
+                <text><textPath href="#selo-circulo" textLength="462" lengthAdjust="spacing">REPÓRTER · METRÓPOLES · BRASÍLIA-DF ·</textPath></text>
+              </svg>
+            </span>
+            <span class="selo__estrela" aria-hidden="true"></span>
+          </a>
+          <!-- Cartões em volta da foto (opcional): veja abertura.flutuantes em js/config.js -->
+          <ul class="flutuantes" data-flutuantes aria-label="Reportagens em destaque"></ul>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ================= 2. METRÓPOLES (vinho) ================= -->
+    <section class="secao secao--vinho rasgado" id="metropoles" aria-labelledby="titulo-metropoles">
+      <!-- Enfeites: forma (giz, oito, brilho), cor, zona (topo = acima do título; base = abaixo do conteúdo) e posição. Veja "Enfeites" no README. -->
+      <span class="enfeite enfeite--brilho enfeite--ouro enfeite--topo" style="--x:12%; --tam:clamp(2.25rem, 3.6vw, 3.6rem); --giro:0deg; --xm:10%" aria-hidden="true"></span>
+      <span class="enfeite enfeite--giz enfeite--claro enfeite--base" style="--x:10%; --tam:clamp(3.2rem, 6vw, 6rem); --giro:-12deg; --xm:12%" aria-hidden="true"></span>
+      <span class="enfeite enfeite--oito enfeite--ouro enfeite--base" style="--x:90%; --tam:clamp(2.8rem, 5vw, 5rem); --giro:8deg; --xm:88%; --atraso:0s" aria-hidden="true"></span>
+      <img class="ornamento ornamento--flores" src="images/flores.jpg" alt="" loading="lazy" width="900" height="1200">
+      <div class="container">
+        <header class="secao__cabeca">
+          <h2 class="secao__titulo" id="titulo-metropoles"><span class="caligrafia">No</span> Metrópoles</h2>
+        </header>
+
+        <div class="contador" data-contador>
+          <p class="contador__frase">
+            <span class="contador__numero" data-contador-numero aria-hidden="true">—</span>
+            <span class="contador__rotulo" aria-hidden="true">
+              <span class="etiqueta etiqueta--clara">matérias publicadas</span>
+              <span class="contador__rotulo-italico">desde novembro de 2025</span>
+            </span>
+            <span class="sr-only" data-contador-leitor>Carregando número de matérias publicadas no Metrópoles.</span>
+          </p>
+          <p class="contador__atualizado" data-atualizado hidden></p>
+        </div>
+
+        <h3 class="subtitulo"><span class="caligrafia">Últimas</span> matérias</h3>
+        <ol class="cartoes" data-lista-metropoles aria-live="polite"></ol>
+        <p class="aviso" data-erro-metropoles hidden>
+          Não foi possível carregar as matérias agora. Veja todas na página de autora.
+        </p>
+
+        <p class="acao">
+          <a class="botao-oval" href="https://www.metropoles.com/author/luisa-rany" data-link-metropoles>
+            Todas as matérias no Metrópoles
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= 3. DESTAQUES (paisagem) ================= -->
+    <section class="secao secao--paisagem rasgado rasgado--b" id="destaques" aria-labelledby="titulo-destaques">
+      <!-- Enfeites: forma (giz, oito, brilho), cor, zona (topo = acima do título; base = abaixo do conteúdo) e posição. Veja "Enfeites" no README. -->
+      <span class="enfeite enfeite--oito enfeite--vermelho enfeite--topo" style="--x:9%; --tam:clamp(3.6rem, 7vw, 7rem); --giro:-10deg; --xm:12%" aria-hidden="true"></span>
+      <span class="enfeite enfeite--brilho enfeite--claro enfeite--topo" style="--x:91%; --tam:clamp(2.25rem, 4vw, 4rem); --giro:0deg; --xm:88%" aria-hidden="true"></span>
+      <div class="container">
+        <header class="secao__cabeca secao__cabeca--placa">
+          <h2 class="secao__titulo" id="titulo-destaques"><span class="caligrafia">Reportagens</span> em destaque</h2>
+        </header>
+
+        <article class="capa" data-destaque-capa hidden></article>
+        <ol class="cartoes cartoes--destaques" data-lista-destaques></ol>
+      </div>
+    </section>
+
+    <!-- ================= 4. PODER360 (papel) ================= -->
+    <section class="secao secao--papel rasgado" id="poder360" aria-labelledby="titulo-poder360">
+      <!-- Enfeites: forma (giz, oito, brilho), cor, zona (topo = acima do título; base = abaixo do conteúdo) e posição. Veja "Enfeites" no README. -->
+      <span class="enfeite enfeite--giz enfeite--carmim enfeite--topo" style="--x:86%; --tam:clamp(3.4rem, 6.5vw, 6.5rem); --giro:18deg; --xm:86%" aria-hidden="true"></span>
+      <span class="enfeite enfeite--brilho enfeite--tinta enfeite--base" style="--x:10%; --tam:clamp(2rem, 3.5vw, 3.5rem); --giro:0deg; --xm:12%; --atraso:0.6s" aria-hidden="true"></span>
+      <div class="container">
+        <header class="secao__cabeca">
+          <h2 class="secao__titulo" id="titulo-poder360"><span class="caligrafia">No</span> Poder360</h2>
+        </header>
+
+        <p class="numero-fixo">
+          <span class="numero-fixo__valor" data-poder360-total>120</span>
+          <span class="numero-fixo__rotulo">
+            <span class="etiqueta">matérias publicadas</span>
+            <span class="numero-fixo__periodo" data-poder360-periodo></span>
+          </span>
+        </p>
+
+        <h3 class="subtitulo"><span class="caligrafia">Índice</span> de matérias</h3>
+        <ol class="indice" data-lista-poder360></ol>
+
+        <p class="acao">
+          <a class="botao-oval" href="https://www.poder360.com.br/author/luisa-rany/" data-link-poder360>
+            Todas as matérias no Poder360
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= CITAÇÃO (entre as matérias e o perfil) ================= -->
+    <section class="secao secao--citacao rasgado" aria-label="Citação">
+      <!-- Enfeites: forma (giz, oito, brilho), cor, zona (topo = acima do título; base = abaixo do conteúdo) e posição. Veja "Enfeites" no README. -->
+      <span class="enfeite enfeite--brilho enfeite--ouro enfeite--topo" style="--x:18%; --tam:clamp(2rem, 3.8vw, 3.8rem); --giro:0deg; --xm:14%" aria-hidden="true"></span>
+      <span class="enfeite enfeite--brilho enfeite--ouro enfeite--base" style="--x:82%; --tam:clamp(1.4rem, 2.4vw, 2.4rem); --giro:0deg; --xm:86%; --atraso:1.5s" aria-hidden="true"></span>
+      <figure class="container citacao">
+        <blockquote class="citacao__texto">
+          <p>As histórias são uma forma <strong>de se preservar</strong>. Para ser lembrado. E para esquecer. As histórias vêm em muitas formas: em carvão e em canções, em pinturas, poemas, filmes. E livros. Livros, ela descobriu, são uma maneira de viver mil vidas — ou de encontrar força em uma vida muito longa.</p>
+        </blockquote>
+        <figcaption class="citacao__autoria">V. E. Schwab <cite>A vida invisível de Addie LaRue</cite></figcaption>
+      </figure>
+    </section>
+
+    <!-- ================= 5. TRAJETÓRIA: sobre + currículo (carmim) ================= -->
+    <section class="secao secao--carmim rasgado rasgado--b" id="trajetoria" aria-labelledby="titulo-trajetoria">
+      <!-- Enfeites: forma (giz, oito, brilho), cor, zona (topo = acima do título; base = abaixo do conteúdo) e posição. Veja "Enfeites" no README. -->
+      <span class="enfeite enfeite--oito enfeite--claro enfeite--topo" style="--x:90%; --tam:clamp(3.2rem, 6vw, 6rem); --giro:12deg; --xm:88%" aria-hidden="true"></span>
+      <span class="enfeite enfeite--brilho enfeite--ouro enfeite--topo" style="--x:9%; --tam:clamp(2rem, 3.5vw, 3.5rem); --giro:0deg; --xm:12%; --atraso:0.4s" aria-hidden="true"></span>
+      <div class="container">
+        <header class="secao__cabeca">
+          <h2 class="secao__titulo" id="titulo-trajetoria"><span class="caligrafia">Sobre</span> &amp; trajetória</h2>
+        </header>
+
+        <div class="sobre">
+          <p>
+            Luisa Rany é repórter de Cidades do Metrópoles, onde cobre o dia a dia do Distrito Federal:
+            segurança pública, política local, mobilidade, saúde, educação e serviços. Antes da redação,
+            passou pelo Poder360 e pelas equipes de comunicação do Banco do Brasil, da Câmara dos Deputados,
+            do Superior Tribunal de Justiça e da Secretaria de Economia do DF. Formou-se em Jornalismo pela
+            Universidade de Brasília em 2025.
+          </p>
+        </div>
+
+        <div class="curriculo">
+          <div class="curriculo__bloco curriculo__bloco--experiencia">
+            <h3 class="subtitulo subtitulo--claro">Experiência</h3>
+            <ol class="linha-tempo" data-curriculo-experiencia></ol>
+          </div>
+          <div class="curriculo__lateral">
+            <div class="curriculo__bloco">
+              <h3 class="subtitulo subtitulo--claro">Formação</h3>
+              <ol class="linha-tempo linha-tempo--compacta" data-curriculo-formacao></ol>
+            </div>
+            <div class="curriculo__bloco">
+              <h3 class="subtitulo subtitulo--claro">Áreas de cobertura</h3>
+              <ul class="etiquetas-lista" data-curriculo-areas></ul>
+            </div>
+            <div class="curriculo__bloco">
+              <h3 class="subtitulo subtitulo--claro">Competências</h3>
+              <dl class="competencias" data-curriculo-competencias></dl>
+            </div>
+            <p class="acao" data-curriculo-pdf hidden>
+              <a class="botao-oval botao-oval--claro" href="#" download>Baixar currículo (PDF)</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. CONTATO (céu) ================= -->
+    <section class="secao secao--ceu rasgado" id="contato" aria-labelledby="titulo-contato">
+      <!-- Enfeites: forma (giz, oito, brilho), cor, zona (topo = acima do título; base = abaixo do conteúdo) e posição. Veja "Enfeites" no README. -->
+      <span class="enfeite enfeite--giz enfeite--carmim enfeite--topo" style="--x:84%; --tam:clamp(3.6rem, 7vw, 7rem); --giro:-8deg; --xm:84%" aria-hidden="true"></span>
+      <span class="enfeite enfeite--brilho enfeite--vinho enfeite--base" style="--x:16%; --tam:clamp(2rem, 3.5vw, 3.5rem); --giro:0deg; --xm:14%; --atraso:0.9s" aria-hidden="true"></span>
+      <div class="container contato">
+        <h2 class="secao__titulo contato__titulo" id="titulo-contato">
+          <span class="caligrafia">Vamos</span> conversar
+        </h2>
+        <p class="contato__email"><a href="mailto:lluisarany@gmail.com">lluisarany@gmail.com</a></p>
+        <!-- Links: para incluir uma rede (LinkedIn, Instagram...), copie uma linha <li> -->
+        <ul class="contato__redes">
+          <!-- PROVISÓRIO: troque pelos endereços dos perfis -->
+          <li><a class="botao-oval" href="https://www.instagram.com/">Instagram</a></li>
+          <li><a class="botao-oval" href="https://www.linkedin.com/">LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__linha">
+      <p>© <span data-ano>2026</span> Luisa Rany. Matérias do Metrópoles atualizadas automaticamente todos os dias.</p>
+      <p class="rodape__creditos">
+        Pinturas em domínio público, via Wikimedia Commons: John Constable (céus), Frans Post (paisagem do Brasil), Rachel Ruysch (flores).
+      </p>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="aviso container">Ative o JavaScript para ver as matérias e o contador.</p>
+  </noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/animacoes.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
