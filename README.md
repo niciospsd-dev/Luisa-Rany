@@ -174,7 +174,7 @@ Para adicionar uma matéria, basta colar a URL:
 - `formacao`: `instituicao`, `curso`, `periodo`.
 - `areas`: etiquetas de áreas de cobertura.
 - `competencias`: grupos (Jornalismo, Comunicação, Ferramentas), cada um com sua lista de `itens`.
-- `curriculoPdf`: caminho do PDF do currículo (hoje `arquivos/curriculo-luisa-rany.pdf`). Para trocar, substitua o arquivo na pasta `arquivos/` mantendo o nome. Atenção: a versão atual traz telefone e bairro, visíveis para qualquer pessoa que baixar.
+- `curriculoPdf`: caminho do PDF do currículo (hoje `arquivos/curriculo-luisa-rany.pdf`). Para trocar, substitua o arquivo na pasta `arquivos/` mantendo o nome. Atenção: a versão atual traz o telefone, visível para qualquer pessoa que baixar.
 
 ## Matérias do Poder360 (`data/poder360.json`)
 
