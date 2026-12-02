@@ -15,6 +15,7 @@ data/poder360.json             ← número e seleção de matérias do Poder360 
 data/curriculo.json            ← experiência, formação e áreas de cobertura (você edita)
 data/exemplos/                 ← exemplo do formato do metropoles.json
 images/                        ← pinturas, foto, bordas rasgadas, favicon, imagem de compartilhamento
+estudos/                       ← caderno de estudos do concurso CONFEF (página à parte, fora do Google)
 scripts/update-metropoles.js   ← robô diário que lê o feed RSS
 scripts/update-destaques.js    ← completa título, data, foto etc. dos destaques
 scripts/backfill-metropoles.js ← tentativa opcional de descobrir o histórico
@@ -233,6 +234,26 @@ npm run atualizar
 ```
 
 ---
+
+## Caderno de estudos (concurso CONFEF)
+
+Página à parte em **https://luisarany.com.br/estudos/**, com o mesmo visual do site. Não tem link na página principal e pede ao Google para não indexar (`noindex`). Serve para acompanhar o plano de estudos para Analista de Comunicação do CONFEF (prova em 07/03/2027).
+
+| Aba | O que faz |
+|---|---|
+| Hoje | tarefa do dia, contagem regressiva, cronômetro, revisões do dia, dias atrasados, indicadores (horas, questões, líquido, edital, redações, sequência) e gráfico de horas por semana |
+| Cronograma | as 14 semanas dia a dia, com metas da semana; marque cada dia e anote as horas |
+| Edital | todos os tópicos do item 18, com a situação de cada um (não vi, teoria, questões, revisado) |
+| Revisões | revisões automáticas 1, 7 e 30 dias depois de cada dia de conteúdo novo |
+| Questões | registro das baterias Certo/Errado e aproveitamento líquido por disciplina |
+| Caderno de erros | regra correta e motivo de cada erro, com os assuntos e motivos mais frequentes |
+| Redações | registro dos textos, autoavaliação e temas treinados |
+| Simulados | calcula os pontos líquidos por área e confere as notas mínimas |
+| Estratégia | resumo do edital, rotina-modelo, dicas para o dia da prova e checklist da véspera |
+
+- **O plano** (tarefas, datas, metas, tópicos) fica em `estudos/plano.js`. Para mudar uma tarefa, edite o texto do dia.
+- **O progresso** fica salvo no navegador de quem usa (localStorage), não no GitHub. Use **Exportar backup** no rodapé para guardar uma cópia ou levar para outro aparelho (**Importar backup**). Limpar os dados do navegador apaga o progresso.
+- Para ver como a página fica em outra data: `estudos/?hoje=2027-01-15`.
 
 ## Créditos das pinturas
 

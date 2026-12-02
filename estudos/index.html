@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caderno de estudos · CONFEF — Luisa Rany</title>
+  <!-- Página pessoal: fora do Google e das redes -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#4a1014">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Gloock&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estudos.css">
+</head>
+<body>
+  <a class="pular-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="capa-topo">
+    <div class="capa-topo__ceu" aria-hidden="true"></div>
+    <div class="miolo capa-topo__miolo">
+      <div class="capa-topo__texto">
+        <p class="capa-topo__sobre"><span class="etiqueta">Caderno de estudos</span> <span class="colchete">Edital nº 1/2026 · Quadrix · Cargo 402</span></p>
+        <h1 class="capa-topo__titulo">Analista de <em>Comunicação</em></h1>
+        <p class="capa-topo__sub">CONFEF · Brasília · prova objetiva e discursiva em 07/03/2027, de manhã</p>
+      </div>
+      <div class="contagem" id="contagem" aria-live="polite">
+        <span class="contagem__numero" id="contagem-numero">–</span>
+        <span class="contagem__rotulo" id="contagem-rotulo">dias para a prova</span>
+      </div>
+    </div>
+
+    <nav class="abas" aria-label="Seções do caderno">
+      <div class="miolo abas__trilho" role="tablist">
+        <button role="tab" class="aba" data-aba="painel" aria-selected="true">Hoje</button>
+        <button role="tab" class="aba" data-aba="cronograma">Cronograma</button>
+        <button role="tab" class="aba" data-aba="edital">Edital</button>
+        <button role="tab" class="aba" data-aba="revisoes">Revisões</button>
+        <button role="tab" class="aba" data-aba="questoes">Questões</button>
+        <button role="tab" class="aba" data-aba="erros">Caderno de erros</button>
+        <button role="tab" class="aba" data-aba="redacoes">Redações</button>
+        <button role="tab" class="aba" data-aba="simulados">Simulados</button>
+        <button role="tab" class="aba" data-aba="guia">Estratégia</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="miolo">
+    <section class="painel-aba" id="aba-painel" data-painel="painel"></section>
+    <section class="painel-aba" id="aba-cronograma" data-painel="cronograma" hidden></section>
+    <section class="painel-aba" id="aba-edital" data-painel="edital" hidden></section>
+    <section class="painel-aba" id="aba-revisoes" data-painel="revisoes" hidden></section>
+    <section class="painel-aba" id="aba-questoes" data-painel="questoes" hidden></section>
+    <section class="painel-aba" id="aba-erros" data-painel="erros" hidden></section>
+    <section class="painel-aba" id="aba-redacoes" data-painel="redacoes" hidden></section>
+    <section class="painel-aba" id="aba-simulados" data-painel="simulados" hidden></section>
+    <section class="painel-aba" id="aba-guia" data-painel="guia" hidden></section>
+  </main>
+
+  <footer class="rodape">
+    <div class="miolo rodape__miolo">
+      <p>O progresso fica salvo <strong>neste navegador</strong>. Para levar para outro aparelho ou guardar uma cópia, exporte o backup.</p>
+      <div class="rodape__acoes">
+        <button class="botao" id="exportar">Exportar backup</button>
+        <label class="botao" for="importar">Importar backup</label>
+        <input type="file" id="importar" accept="application/json,.json" hidden>
+        <button class="botao botao--perigo" id="zerar">Apagar progresso</button>
+      </div>
+      <p class="rodape__assinatura"><a href="../">luisarany.com.br</a></p>
+    </div>
+  </footer>
+
+  <div class="dica" id="dica" role="tooltip" hidden></div>
+  <div class="aviso-flutuante" id="aviso" role="status" aria-live="polite" hidden></div>
+
+  <script src="plano.js"></script>
+  <script src="estudos.js"></script>
+</body>
+</html>
