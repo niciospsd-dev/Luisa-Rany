@@ -206,7 +206,7 @@ O arquivo só muda (e o robô só faz commit) quando aparece matéria nova ou um
 
 ### `contagemInicial`: ajuste à mão
 
-> `contagemInicial` foi ajustado em 1º/12/2026: a Luisa tinha **1.551** textos publicados e o robô já havia registrado 23, então `contagemInicial = 1.528`. Se um dia a contagem real divergir, repita a conta: total real − número de itens em `materiasVistas`.
+> `contagemInicial` foi ajustado em 1º/12/2026: a Luisa tinha **1.551** textos publicados e o robô já havia registrado 23, então `contagemInicial = 1.528`. Em 2/12/2026, 50 rascunhos foram descontados (`contagemInicial = 1.478`). Se um dia a contagem real divergir, repita a conta: total real − número de itens em `materiasVistas`.
 
 Na primeira execução, o robô já registrou as 20 matérias que estavam no feed, e elas entraram na conta. Então, se a Luisa souber que tinha, por exemplo, **350 matérias no total em 1º/12/2026**, o valor certo é `350 - 20 = 330`:
 

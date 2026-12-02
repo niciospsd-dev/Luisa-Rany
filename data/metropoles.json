@@ -1,10 +1,110 @@
 {
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
-  "contagemInicial": 1528,
+  "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1560,
-  "ultimaAtualizacao": "2026-12-01T17:52:04.547Z",
+  "total": 1520,
+  "ultimaAtualizacao": "2026-12-02T17:23:55.275Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/colisao-entre-dois-carros-deixa-duas-pessoas-feridas-no-df",
+      "titulo": "Colisão entre dois carros deixa duas pessoas feridas no DF",
+      "data": "2026-12-02T16:53:17.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Acidente de trânsito aconteceu nesta quarta-feira (2/12), no Lago Oeste, na região de Sobradinho (DF). Um dos motoristas foi para o hospital",
+      "imagem": "https://images.metroimg.com/2026/12/acidente-carro-lago-oeste-2.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/bsbus-pede-a-justica-audiencia-de-conciliacao-com-os-rodoviarios",
+      "titulo": "BsBus pede à Justiça audiência de conciliação com os rodoviários",
+      "data": "2026-12-02T14:23:42.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Empresa afirma que sindicato descumpriu decisão judicial que determinou a retomada do serviço e pede aplicação de multa diária de R$ 100 mil",
+      "imagem": "https://images.metroimg.com/2026/12/foto-bsbus-luisfellype.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/funap-atrasa-pagamento-de-bolsa-de-reeducandos-do-programa-ressocializa-df",
+      "titulo": "Funap atrasa pagamento de bolsa de reeducandos do Programa Ressocializa-DF",
+      "data": "2026-12-02T13:57:59.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Fundação afirma que trabalha para normalizar a situação. Sobre os trabalhadores da Novacap, pasta afirma que os pagamentos vêm sendo feitos",
+      "imagem": "https://images.metroimg.com/2026/12/funap-atraso-pagamentos.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/gdf-aprova-reparcelamento-de-lote-em-quadra-da-asa-norte",
+      "titulo": "GDF aprova reparcelamento de lote em quadra da Asa Norte",
+      "data": "2026-12-02T11:51:15.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Portaria da Seduh autoriza adequação de área destinada à Administração de Quadra na SQDN 407/408, no Plano Piloto",
+      "imagem": "https://images.metroimg.com/2026/12/quadra-asa-norte.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/gdf-aprova-regularizacao-de-dois-condominios-localizados-em-sobradinho-ii",
+      "titulo": "GDF aprova regularização de dois condomínios localizados em Sobradinho II",
+      "data": "2026-12-02T11:21:14.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Decretos publicados nesta quarta-feira (2/12) no DODF autorizam projetos urbanísticos do Vivendas Colorado e do Mansões Sobradinho II",
+      "imagem": "https://images.metroimg.com/2026/12/gdf-regularizacao-condominios-sobradinho-ii.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/semob-anuncia-20-onibus-para-brazlandia-durante-paralisacao-de-rodoviarios",
+      "titulo": "Semob anuncia 20 ônibus para Brazlândia durante paralisação de rodoviários",
+      "data": "2026-12-02T10:54:26.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Segundo a pasta, reforço nas demais regiões afetadas pela paralisação segue o esquema anunciado no primeiro dia",
+      "imagem": "https://images.metroimg.com/2026/12/foto-bsbus-garagem.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/entorno/motorista-e-preso-com-12-tonelada-de-maconha-escondida-em-carga-de-arroz",
+      "titulo": "Motorista é preso com 1,2 tonelada de maconha escondida em carga de arroz",
+      "data": "2026-12-02T10:22:53.000Z",
+      "categorias": [
+        "Entorno e Goiás"
+      ],
+      "resumo": "Homem apresentou informações contraditórias sobre a viagem, e cães farejadores localizaram a droga. Carga teria saído de Cascavel (PR)",
+      "imagem": "https://images.metroimg.com/2026/12/prf-apreende-maconha-hidrolandia-6.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-oferecem-445-vagas-de-emprego-nesta-quarta-feira",
+      "titulo": "Agências do trabalhador oferecem 445 vagas de emprego nesta quarta-feira",
+      "data": "2026-12-02T10:02:22.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "As oportunidades contemplam diferentes níveis de escolaridade e incluem funções que não exigem experiência profissional",
+      "imagem": "https://images.metroimg.com/2026/07/MPTthaip.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/rodoviarios-da-bsbus-mantem-paralisacao-e-onibus-seguem-sem-circular-no-df",
+      "titulo": "Rodoviários da BsBus mantêm paralisação e ônibus seguem sem circular no DF",
+      "data": "2026-12-02T09:20:07.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Segundo os rodoviários, os trabalhos só serão retomados após a quitação do pagamento; Justiça determinou a retomada do serviço e da frota",
+      "imagem": "https://images.metroimg.com/2026/12/foto-bsbus-luisfellype.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/posse-de-lula-passagens-de-onibus-disparam-e-chegam-a-custar-r-15-mil",
+      "titulo": "Posse de Lula: passagens de ônibus disparam e chegam a custar R$ 1,5 mil",
+      "data": "2026-12-02T05:15:48.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Procura por viagens de ônibus com destino a Brasília cresceu até 30% em algumas rotas para a semana da posse, marcada para 5 de janeiro",
+      "imagem": "https://images.metroimg.com/2025/07/08080455/aaa53171263538_1e51a83324_o.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/bsbus-aciona-justica-para-retomar-circulacao-de-onibus-apos-paralisacao",
       "titulo": "BsBus aciona Justiça para retomar circulação de ônibus após paralisação",
@@ -204,106 +304,6 @@
       ],
       "resumo": "Homem chegou a ser detido dois dias após o crime, mas foi liberado por não estar em situação de flagrante. Ele foi preso nesta sexta-feira",
       "imagem": "https://images.metroimg.com/2026/11/homem-tentou-estuprar-mulher.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/ibge-expectativa-de-vida-no-brasil-sobe-e-chega-a-769-anos-em-2025",
-      "titulo": "IBGE: expectativa de vida no Brasil sobe e chega a 76,9 anos em 2025",
-      "data": "2026-11-27T14:25:38.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Expectativa de vida de uma criança nascida no Brasil em 2025 é a maior da série histórica, com aumento de 3,1 meses em relação a 2024",
-      "imagem": "https://images.metroimg.com/2026/04/idoso-alzheimer.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/justica-aumenta-pena-de-homem-que-aplicou-golpe-do-falso-advogado-no-df",
-      "titulo": "Justiça aumenta pena de homem que aplicou golpe do falso advogado no DF",
-      "data": "2026-11-27T12:26:31.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Homem se aproximou da família de uma aposentada e contratou empréstimos em nome da vítima sem autorização. Prejuízo ultrapassa R$ 62 mil",
-      "imagem": "https://images.metroimg.com/2026/11/golpe-falso-advogado-jpg-1.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/mega-sena-quatro-apostas-do-df-acertam-a-quina-e-levam-ate-r-51-mil",
-      "titulo": "Mega-Sena: quatro apostas do DF acertam a quina e levam até R$ 51 mil",
-      "data": "2026-11-27T10:50:18.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Como nenhum jogador acertou os 6 números, o prêmio principal acumulou em R$ 82 milhões. Próximo sorteio será realizado neste domingo (29/11)",
-      "imagem": "https://images.metroimg.com/2026/08/Mega-Sena-6.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/caminhao-de-pequeno-porte-e-consumido-por-chamas-e-fica-destruido-na-df-180",
-      "titulo": "Caminhão de pequeno porte é consumido por chamas e fica destruído na DF-180",
-      "data": "2026-11-27T10:23:22.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Incêndio foi registrado durante a madrugada desta sexta-feira (27/11) no Núcleo Rural Alexandre Gusmão, na DF-180, em Ceilândia",
-      "imagem": "https://images.metroimg.com/2026/11/incendio-caminhao-pequeno-porte.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/senacon-multa-brb-em-r-146-milhoes-por-cobranca-irregular-de-emprestimos",
-      "titulo": "Senacon multa BRB em R$ 14,6 milhões por cobrança irregular de empréstimos",
-      "data": "2026-11-27T10:02:03.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Decisão foi publicada no DOU desta sexta-feira e levou em consideração, entre outros fatores, os danos causados a consumidores idosos",
-      "imagem": "https://images.metroimg.com/2026/11/brb-privatizacao-federalizacao.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-37-mil-df-encerra-a-semana-com-546-vagas",
-      "titulo": "Com salários de até R$ 3,7 mil, DF encerra a semana com 546 vagas",
-      "data": "2026-11-27T09:32:07.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "As oportunidades contemplam diferentes níveis de escolaridade e incluem funções que não exigem experiência profissional",
-      "imagem": "https://images.metroimg.com/2026/08/Camila-Domingues-Palacio-Piratini.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/areas-do-itapoa-e-do-paranoa-ficarao-sem-energia-nesta-sexta-feira",
-      "titulo": "Áreas do Itapoã e do Paranoá ficarão sem energia nesta sexta-feira",
-      "data": "2026-11-27T09:27:42.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Interrupções temporárias serão realizadas entre 13h e 16h para a realização de serviços de melhoria e modernização da rede elétrica",
-      "imagem": "https://images.metroimg.com/2026/02/distribuidoras-de-energia-entenda-como-novas-regras-impactam-voce.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/pcdf-mira-grupo-que-se-passava-por-faccao-criminosa-para-extorquir-vitimas",
-      "titulo": "PCDF mira grupo que se passava por facção criminosa para extorquir vítimas",
-      "data": "2026-11-26T16:17:30.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Suspeitos ameaçavam moradores do DF por meio de mensagens e áudios e exigiam transferências de dinheiro via Pix. Investigações continuam",
-      "imagem": "https://images.metroimg.com/2026/11/pcdf-prisao-pernambuco.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/entorno/fab-investiga-queda-de-aviao-que-matou-piloto-em-go",
-      "titulo": "FAB investiga queda de avião que matou piloto em GO",
-      "data": "2026-11-26T14:09:44.000Z",
-      "categorias": [
-        "Entorno e Goiás"
-      ],
-      "resumo": "Gerri Adriane Martins da Penha, de 43 anos, era o único ocupante da aeronave que caiu a cerca de 500 metros do aeroporto de Posse (GO)",
-      "imagem": "https://images.metroimg.com/2026/11/piloto-aviao-morreu-goias.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/discussao-em-nivel-maior-diz-celina-apos-fazenda-negar-interesse-no-brb",
-      "titulo": "\"Discussão em nível maior\", diz Celina após Fazenda negar interesse no BRB",
-      "data": "2026-11-26T14:05:51.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Governadora do DF afirmou que as discussões ocorrem com o mercado financeiro e reforçou a intenção de manter o BRB público",
-      "imagem": "https://images.metroimg.com/2026/10/celina-leao-esplanada.jpeg"
     }
   ],
   "materiasVistas": [
@@ -338,6 +338,16 @@
     "https://www.metropoles.com/distrito-federal/usuarios-relatam-instabilidade-no-aplicativo-brb-mobilidade-nesta-3a-feira",
     "https://www.metropoles.com/distrito-federal/bsbus-aciona-justica-para-retomar-circulacao-de-onibus-apos-paralisacao",
     "https://www.metropoles.com/distrito-federal/celina-realocara-recursos-e-ira-a-justica-contra-paralisacao-da-bsbus",
-    "https://www.metropoles.com/distrito-federal/ibram-convoca-audiencia-publica-para-discutir-ampliacao-de-aterro-sanitario"
+    "https://www.metropoles.com/distrito-federal/ibram-convoca-audiencia-publica-para-discutir-ampliacao-de-aterro-sanitario",
+    "https://www.metropoles.com/distrito-federal/colisao-entre-dois-carros-deixa-duas-pessoas-feridas-no-df",
+    "https://www.metropoles.com/distrito-federal/bsbus-pede-a-justica-audiencia-de-conciliacao-com-os-rodoviarios",
+    "https://www.metropoles.com/distrito-federal/funap-atrasa-pagamento-de-bolsa-de-reeducandos-do-programa-ressocializa-df",
+    "https://www.metropoles.com/distrito-federal/gdf-aprova-reparcelamento-de-lote-em-quadra-da-asa-norte",
+    "https://www.metropoles.com/distrito-federal/gdf-aprova-regularizacao-de-dois-condominios-localizados-em-sobradinho-ii",
+    "https://www.metropoles.com/distrito-federal/semob-anuncia-20-onibus-para-brazlandia-durante-paralisacao-de-rodoviarios",
+    "https://www.metropoles.com/distrito-federal/entorno/motorista-e-preso-com-12-tonelada-de-maconha-escondida-em-carga-de-arroz",
+    "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-oferecem-445-vagas-de-emprego-nesta-quarta-feira",
+    "https://www.metropoles.com/distrito-federal/rodoviarios-da-bsbus-mantem-paralisacao-e-onibus-seguem-sem-circular-no-df",
+    "https://www.metropoles.com/distrito-federal/posse-de-lula-passagens-de-onibus-disparam-e-chegam-a-custar-r-15-mil"
   ]
 }
