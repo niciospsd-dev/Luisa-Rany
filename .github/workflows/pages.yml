@@ -33,7 +33,7 @@ jobs:
       - name: Montar pasta do site
         run: |
           mkdir _site
-          cp -r index.html css js data images arquivos estudos _site/
+          cp -r index.html css js data images arquivos _site/
           touch _site/.nojekyll
 
       - uses: actions/configure-pages@v5
