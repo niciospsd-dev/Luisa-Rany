@@ -2,8 +2,9 @@ name: Atualizar matérias do Metrópoles
 
 on:
   schedule:
-    # 16:00 UTC = 13:00 em Brasília (o GitHub pode atrasar alguns minutos)
-    - cron: "0 16 * * *"
+    # 13:30 UTC = 10:30 em Brasília. O GitHub costuma atrasar agendamentos (às vezes 1 a 2 horas);
+    # o horário mais cedo dá folga para a atualização sair até por volta do meio-dia.
+    - cron: "30 13 * * *"
   workflow_dispatch: # botão "Run workflow" na aba Actions
 
 permissions:
