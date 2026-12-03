@@ -2,9 +2,39 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1520,
-  "ultimaAtualizacao": "2026-12-02T17:23:55.275Z",
+  "total": 1523,
+  "ultimaAtualizacao": "2026-12-03T15:57:16.951Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/seape-define-regras-para-recesso-de-fim-de-ano-dos-policiais-penais-do-df",
+      "titulo": "Seape define regras para recesso de fim de ano dos policiais penais do DF",
+      "data": "2026-12-03T10:46:49.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Policiais penais poderão escolher entre folgas de 21 a 25 de dezembro ou de 28 de dezembro a 1º de janeiro; horas deverão ser compensadas",
+      "imagem": "https://images.metroimg.com/5a2efcfc-ibaneis-nomeia-172-policiais-penais.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/saude-confirma-96-casos-de-mpox-no-df-numero-representa-aumento-de-352",
+      "titulo": "Saúde confirma 96 casos de mpox no DF; número representa aumento de 35,2%",
+      "data": "2026-12-03T10:43:22.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Homens de 30 a 39 anos concentram a maioria dos casos da doença. Das 210 doses da vacina recebidas neste ano, 161 foram aplicadas",
+      "imagem": "https://images.metroimg.com/2026/02/pessoa-com-mpox-getty-images.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/na-mira/pcdf-investiga-fraude-de-r-303-mil-em-condominio-da-asa-norte",
+      "titulo": "PCDF investiga fraude de R$ 303 mil em condomínio da Asa Norte",
+      "data": "2026-12-03T09:30:19.000Z",
+      "categorias": [
+        "Na Mira"
+      ],
+      "resumo": "Polícia cumpre 12 mandados de busca e apreensão no Rio Grande do Norte, Pernambuco, Rio de Janeiro, Goiás e Rio Grande do Sul",
+      "imagem": "https://images.metroimg.com/2026/12/operacao-pcdf.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/colisao-entre-dois-carros-deixa-duas-pessoas-feridas-no-df",
       "titulo": "Colisão entre dois carros deixa duas pessoas feridas no DF",
@@ -274,36 +304,6 @@
       ],
       "resumo": "Espaço, que normalmente não funciona às segundas-feiras, terá entrada gratuita até as 16h",
       "imagem": "https://images.metroimg.com/2025/12/03090338/mg_4301-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/mae-e-dois-filhos-sao-atropelados-em-parada-de-onibus-no-df",
-      "titulo": "Mãe e filhos são atropelados por motorista bêbado em ponto de ônibus no DF",
-      "data": "2026-11-30T11:55:35.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Vítimas foram levadas a um hospital conscientes, orientadas e sem ferimentos graves. Veículo não foi encontrado no local",
-      "imagem": "https://images.metroimg.com/2026/11/atropelamento-parada-sao-sebastiao.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/posse-de-lula-preco-alto-de-passagens-aereas-faz-disparar-busca-por-onibus",
-      "titulo": "Posse de Lula: preço alto de passagens aéreas faz disparar busca por ônibus",
-      "data": "2026-11-30T05:48:29.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Procura por viagens de ônibus com destino a Brasília cresceu até 30% em algumas rotas, e passagens chegam a custar R$ 1,5 mil",
-      "imagem": "https://images.metroimg.com/2026/11/img-0052.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/na-mira/pcdf-prende-homem-que-tentou-estuprar-mulher-no-sudoeste",
-      "titulo": "PCDF prende homem que tentou estuprar mulher no Sudoeste",
-      "data": "2026-11-27T16:10:07.000Z",
-      "categorias": [
-        "Na Mira"
-      ],
-      "resumo": "Homem chegou a ser detido dois dias após o crime, mas foi liberado por não estar em situação de flagrante. Ele foi preso nesta sexta-feira",
-      "imagem": "https://images.metroimg.com/2026/11/homem-tentou-estuprar-mulher.jpg"
     }
   ],
   "materiasVistas": [
@@ -348,6 +348,9 @@
     "https://www.metropoles.com/distrito-federal/entorno/motorista-e-preso-com-12-tonelada-de-maconha-escondida-em-carga-de-arroz",
     "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-oferecem-445-vagas-de-emprego-nesta-quarta-feira",
     "https://www.metropoles.com/distrito-federal/rodoviarios-da-bsbus-mantem-paralisacao-e-onibus-seguem-sem-circular-no-df",
-    "https://www.metropoles.com/distrito-federal/posse-de-lula-passagens-de-onibus-disparam-e-chegam-a-custar-r-15-mil"
+    "https://www.metropoles.com/distrito-federal/posse-de-lula-passagens-de-onibus-disparam-e-chegam-a-custar-r-15-mil",
+    "https://www.metropoles.com/distrito-federal/seape-define-regras-para-recesso-de-fim-de-ano-dos-policiais-penais-do-df",
+    "https://www.metropoles.com/distrito-federal/saude-confirma-96-casos-de-mpox-no-df-numero-representa-aumento-de-352",
+    "https://www.metropoles.com/distrito-federal/na-mira/pcdf-investiga-fraude-de-r-303-mil-em-condominio-da-asa-norte"
   ]
 }
