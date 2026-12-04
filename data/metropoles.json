@@ -2,9 +2,29 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1523,
-  "ultimaAtualizacao": "2026-12-03T15:57:16.951Z",
+  "total": 1525,
+  "ultimaAtualizacao": "2026-12-04T14:41:39.654Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/mega-sena-duas-apostas-do-df-acertam-a-quina-e-levam-ate-r-60-mil",
+      "titulo": "Mega-Sena: duas apostas do DF acertam a quina e levam até R$ 60 mil",
+      "data": "2026-12-04T09:36:04.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Nenhum jogador acertou os seis números, e o prêmio principal acumulou em R$ 130 milhões. Próximo sorteio será neste domingo (6/12)",
+      "imagem": "https://images.metroimg.com/2026/04/Mega-Sena-6.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/areas-de-samambaia-ficarao-sem-energia-por-ate-6-horas-nesta-sexta-feira",
+      "titulo": "Áreas de Samambaia ficarão sem energia por até 6 horas nesta sexta-feira",
+      "data": "2026-12-04T09:24:33.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Segundo a Neoenergia, a interrupção está prevista para ocorrer das 10h às 16h, na QR 401, Conjuntos 6, 7, 8, 9, 10 e 11",
+      "imagem": "https://images.metroimg.com/2025/02/Linhas-de-transmissao-de-energia-eletrica-Metropoles17.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/seape-define-regras-para-recesso-de-fim-de-ano-dos-policiais-penais-do-df",
       "titulo": "Seape define regras para recesso de fim de ano dos policiais penais do DF",
@@ -284,26 +304,6 @@
       ],
       "resumo": "Eunício Oliveira, que morreu aos 74 anos, presidiu a Fecomércio-DF entre 2000 e 2001 e o Sindicato das Empresas de Vigilância do DF",
       "imagem": "https://images.metroimg.com/2026/11/deputado-eunicio-oliveira.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/motorista-fica-preso-as-ferragens-apos-caminhao-sair-da-pista-em-go",
-      "titulo": "Motorista fica preso às ferragens após caminhão sair da pista em GO",
-      "data": "2026-11-30T13:05:43.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Acidente ocorreu na noite de sábado (28/11), na GO-221. Motorista foi resgatado pelos bombeiros e encaminhado a um hospital",
-      "imagem": "https://images.metroimg.com/2026/11/acidente-goias-motorista-preso-ferragens-2.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/zoologico-de-brasilia-abre-no-dia-do-evangelico-com-entrada-gratuita",
-      "titulo": "Zoológico de Brasília abre no Dia do Evangélico com entrada gratuita",
-      "data": "2026-11-30T12:22:33.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Espaço, que normalmente não funciona às segundas-feiras, terá entrada gratuita até as 16h",
-      "imagem": "https://images.metroimg.com/2025/12/03090338/mg_4301-1.jpg"
     }
   ],
   "materiasVistas": [
@@ -351,6 +351,8 @@
     "https://www.metropoles.com/distrito-federal/posse-de-lula-passagens-de-onibus-disparam-e-chegam-a-custar-r-15-mil",
     "https://www.metropoles.com/distrito-federal/seape-define-regras-para-recesso-de-fim-de-ano-dos-policiais-penais-do-df",
     "https://www.metropoles.com/distrito-federal/saude-confirma-96-casos-de-mpox-no-df-numero-representa-aumento-de-352",
-    "https://www.metropoles.com/distrito-federal/na-mira/pcdf-investiga-fraude-de-r-303-mil-em-condominio-da-asa-norte"
+    "https://www.metropoles.com/distrito-federal/na-mira/pcdf-investiga-fraude-de-r-303-mil-em-condominio-da-asa-norte",
+    "https://www.metropoles.com/distrito-federal/mega-sena-duas-apostas-do-df-acertam-a-quina-e-levam-ate-r-60-mil",
+    "https://www.metropoles.com/distrito-federal/areas-de-samambaia-ficarao-sem-energia-por-ate-6-horas-nesta-sexta-feira"
   ]
 }
