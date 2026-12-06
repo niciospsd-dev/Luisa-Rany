@@ -2,9 +2,59 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1528,
-  "ultimaAtualizacao": "2026-12-05T14:24:14.603Z",
+  "total": 1533,
+  "ultimaAtualizacao": "2026-12-06T14:19:40.122Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/assumam-suas-vagas-celina-faz-apelo-a-medicos-generalistas-convocados",
+      "titulo": "“Assumam suas vagas”: Celina faz apelo a médicos generalistas convocados",
+      "data": "2026-12-06T13:32:01.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Governadora anunciou que GDF está revendo as regras de convocação para preencher vagas em Planaltina e Brazlândia",
+      "imagem": "https://images.metroimg.com/2026/12/celina-leao-2.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/homem-morre-apos-ser-atingido-por-disparos-de-arma-de-fogo-em-ceilandia",
+      "titulo": "Homem morre após ser atingido por disparos de arma de fogo em Ceilândia",
+      "data": "2026-12-06T13:15:57.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Vítima foi encontrada na QNN 01, em Ceilândia. Suspeito de cometer o crime não foi localizado",
+      "imagem": "https://images.metroimg.com/2026/12/morte-ceilandia.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/homem-tenta-matar-outro-com-garrafa-quebrada-e-e-preso-na-asa-sul",
+      "titulo": "Homem tenta matar outro com garrafa quebrada e é preso na Asa Sul",
+      "data": "2026-12-06T10:55:33.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Vítima, de 30 anos, também foi presa após policiais identificarem mandado de prisão definitivo em aberto por desacato",
+      "imagem": "https://images.metroimg.com/2026/12/pmdf-tentativa-homicidio.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/entorno/mulheres-sao-presas-por-manter-internos-em-carcere-privado-em-clinica-de-go",
+      "titulo": "Mulheres são presas por manter internos em cárcere privado em clínica de GO",
+      "data": "2026-12-05T17:33:37.000Z",
+      "categorias": [
+        "Entorno e Goiás"
+      ],
+      "resumo": "Vítimas eram impedidas de deixar comunidade terapêutica em Valparaíso; idoso de 69 anos relatou ter sido levado à força ao estabelecimento",
+      "imagem": "https://images.metroimg.com/2026/12/pcgo-carcere-privado-internos-3.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/celina-muda-regra-de-convocacao-de-medicos-e-discutira-faltas-em-hospitais",
+      "titulo": "Celina muda regra de convocação de médicos e discutirá faltas em hospitais",
+      "data": "2026-12-05T16:22:03.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Governadora fará uma reunião com o MPDFT para discutir o aumento de faltas de médicos na rede pública de saúde",
+      "imagem": "https://images.metroimg.com/2026/12/celina-leao.jpeg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/na-mira/hang-critica-pm-apos-dupla-invadir-loja-da-havan-2-vezes-acorda-policia",
       "titulo": "Hang critica PM após dupla invadir loja da Havan 2 vezes: \"Acorda polícia\"",
@@ -254,56 +304,6 @@
       ],
       "resumo": "Passageiros afirmam que não conseguem acessar as contas nem recuperar as senhas no aplicativo, que foi atualizado na última semana",
       "imagem": "https://images.metroimg.com/2026/11/cartao-mobilidade-brb.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/entorno/menino-de-5-anos-se-afoga-em-piscina-e-e-levado-em-estado-grave-a-upa-em-go",
-      "titulo": "Menino de 5 anos se afoga em piscina e é levado em estado grave à UPA em GO",
-      "data": "2026-12-01T11:23:11.000Z",
-      "categorias": [
-        "Entorno e Goiás"
-      ],
-      "resumo": "Menino precisou de 50 minutos de reanimação após ser retirado da piscina e foi levado em estado grave à UPA de Águas Lindas de Goiás",
-      "imagem": "https://images.metroimg.com/2026/12/bombeiros-3-1-3x2-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/semob-reforca-frota-de-onibus-de-outras-empresas-apos-paralisacao-da-bsbus",
-      "titulo": "Semob reforça frota de ônibus de outras empresas após paralisação da BsBus",
-      "data": "2026-12-01T11:16:45.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Medida visa minimizar o impacto para os 210 mil passageiros atendidos pela BsBus. Cerca de 2,5 mil rodoviários aderiram a paralisação",
-      "imagem": "https://images.metroimg.com/2026/12/atraso-pagamento-onibus-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/passageiros-enfrentam-transtornos-apos-paralisacao-de-onibus-da-bsbus",
-      "titulo": "Passageiros enfrentam transtornos após paralisação de ônibus da BsBus",
-      "data": "2026-12-01T10:48:39.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "A empresa BsBus possui frota de cerca de 600 ônibus e atende regiões 210 mil passageiros em localidades como Ceilândia e Taguatinga",
-      "imagem": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-01-at-07-54-24-1-3x2-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/tres-pessoas-ficam-feridas-apos-carro-colidir-contra-poste-de-energia-no-df",
-      "titulo": "Três pessoas ficam feridas após carro colidir contra poste de energia no DF",
-      "data": "2026-12-01T10:06:35.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Acidente ocorreu na região do Guará II nessa segunda-feira (30/11). Vítimas foram encaminhas ao hospital, conscientes e orientadas",
-      "imagem": "https://images.metroimg.com/2026/12/acidente-transito-batida-poste.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/rodoviarios-da-bsbus-paralisam-atividades-apos-atraso-no-pagamento",
-      "titulo": "Rodoviários da BsBus paralisam atividades após atraso no pagamento",
-      "data": "2026-12-01T09:34:32.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Paralisação dos funcionários da empresa, antiga Expresso São José, afeta passageiros em regiões como Ceilândia, Taguatinga e Brazlândia",
-      "imagem": "https://images.metroimg.com/2026/12/onibus-bsbus-1.jpg"
     }
   ],
   "materiasVistas": [
@@ -356,6 +356,11 @@
     "https://www.metropoles.com/distrito-federal/areas-de-samambaia-ficarao-sem-energia-por-ate-6-horas-nesta-sexta-feira",
     "https://www.metropoles.com/distrito-federal/na-mira/hang-critica-pm-apos-dupla-invadir-loja-da-havan-2-vezes-acorda-policia",
     "https://www.metropoles.com/distrito-federal/homem-com-longa-ficha-criminal-e-preso-em-quarto-de-crianca-ao-invadir-casa",
-    "https://www.metropoles.com/distrito-federal/hvep-taguatinga-bloco-cirurgico-passa-por-manutencao-apos-troca-de-gestao"
+    "https://www.metropoles.com/distrito-federal/hvep-taguatinga-bloco-cirurgico-passa-por-manutencao-apos-troca-de-gestao",
+    "https://www.metropoles.com/distrito-federal/assumam-suas-vagas-celina-faz-apelo-a-medicos-generalistas-convocados",
+    "https://www.metropoles.com/distrito-federal/homem-morre-apos-ser-atingido-por-disparos-de-arma-de-fogo-em-ceilandia",
+    "https://www.metropoles.com/distrito-federal/homem-tenta-matar-outro-com-garrafa-quebrada-e-e-preso-na-asa-sul",
+    "https://www.metropoles.com/distrito-federal/entorno/mulheres-sao-presas-por-manter-internos-em-carcere-privado-em-clinica-de-go",
+    "https://www.metropoles.com/distrito-federal/celina-muda-regra-de-convocacao-de-medicos-e-discutira-faltas-em-hospitais"
   ]
 }
