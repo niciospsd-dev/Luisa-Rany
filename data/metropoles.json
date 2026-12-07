@@ -2,9 +2,59 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1533,
-  "ultimaAtualizacao": "2026-12-06T14:19:40.122Z",
+  "total": 1538,
+  "ultimaAtualizacao": "2026-12-07T14:40:55.270Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/tetraplegico-procurador-pode-virar-1o-desembargador-do-df-com-deficiencia",
+      "titulo": "Tetraplégico, procurador pode virar 1º desembargador do DF com deficiência",
+      "data": "2026-12-07T05:38:38.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Cláudio Drewes disputa pela 2ª vez a vaga e defende que a presença de pessoas com deficiência nos tribunais pode incentivar mudanças",
+      "imagem": "https://images.metroimg.com/2026/12/procurador-regional-claudio-drewes-6.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/policia-prende-suspeito-de-desviar-r-35-milhoes-de-empresario-do-df",
+      "titulo": "Polícia prende suspeito de desviar R$ 3,5 milhões de empresário do DF",
+      "data": "2026-12-06T17:36:17.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Homem foi preso em Curitiba (PR) nesse sábado (5/12). Operação foi realizada em parceria com a Polícia Militar do Paraná",
+      "imagem": "https://images.metroimg.com/2026/12/pcdf-prende-homem-curitiba.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/entorno/motorista-de-app-denuncia-golpe-de-cliente-que-fugiu-para-nao-pagar-corrida",
+      "titulo": "Motorista de app denuncia golpe de cliente que fugiu para não pagar corrida",
+      "data": "2026-12-06T17:17:39.000Z",
+      "categorias": [
+        "Entorno e Goiás"
+      ],
+      "resumo": "Passageiro teria se recusado a pagar pela viagem entre Brasília e Valparaíso de Goiás e fugido para dentro de um condomínio",
+      "imagem": "https://images.metroimg.com/2026/01/Motorista-de-aplicativo-em-avenida.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/brasil/policia-prende-20-pessoas-por-queimadas-criminosas-no-amazonas",
+      "titulo": "Polícia prende 20 pessoas por queimadas criminosas no Amazonas",
+      "data": "2026-12-06T15:14:29.000Z",
+      "categorias": [
+        "Brasil"
+      ],
+      "resumo": "Das 62 pessoas investigadas, 20 foram presas em flagrante. Polícia Civil registrou 401 ocorrências em 44 municípios do interior do estado",
+      "imagem": "https://images.metroimg.com/2026/12/policia-civil-amazonas-operacao.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/ativista-brasiliense-thiago-avila-se-afasta-das-redes-para-tratar-burnout",
+      "titulo": "Ativista brasiliense Thiago Ávila se afasta das redes para tratar burnout",
+      "data": "2026-12-06T14:48:42.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Em publicação nas redes sociais, ativista informou que está afastado para cuidar da saúde após período marcado por prisões e ameaças",
+      "imagem": "https://images.metroimg.com/2025/06/19215740/thiago-avila.jpeg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/assumam-suas-vagas-celina-faz-apelo-a-medicos-generalistas-convocados",
       "titulo": "“Assumam suas vagas”: Celina faz apelo a médicos generalistas convocados",
@@ -254,56 +304,6 @@
       ],
       "resumo": "Governadora afirmou que irá realocar recursos do orçamento para garantir pagamentos prioritários e cobrou a retomada de 100% da operação",
       "imagem": "https://images.metroimg.com/2026/10/celina-leao.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/ibram-convoca-audiencia-publica-para-discutir-ampliacao-de-aterro-sanitario",
-      "titulo": "Ibram convoca audiência pública para discutir ampliação de aterro sanitário",
-      "data": "2026-12-01T14:30:33.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Audiência será realizada presencialmente no auditório do Aterro Sanitário de Brasília, em Samambaia, no dia 16 de dezembro, às 19h30",
-      "imagem": "https://images.metroimg.com/2026/12/ampliacao-aterro-sanitario.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/apos-paralisacao-da-bsbus-gdf-admite-atraso-e-busca-solucao-para-pagamento",
-      "titulo": "Após paralisação da BsBus, GDF admite atraso e busca solução para pagamento",
-      "data": "2026-12-01T13:12:12.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Rodoviários paralisaram atividades nesta terça (1º/12) por atraso no adiantamento salarial. Cerca de 210 mil passageiros foram afetados",
-      "imagem": "https://images.metroimg.com/2026/12/foto-bsbus-luisfellype.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/entorno/pcgo-investiga-suspeita-de-fraude-na-contratacao-de-banca-de-concurso",
-      "titulo": "PCGO investiga suspeita de fraude na contratação de banca de concurso",
-      "data": "2026-12-01T13:01:19.000Z",
-      "categorias": [
-        "Entorno e Goiás"
-      ],
-      "resumo": "Investigação apura suspeita de direcionamento na contratação de banca organizadora de concurso da Prefeitura de Corumbaíba, em 2023 e 2024",
-      "imagem": "https://images.metroimg.com/2026/12/operacao-pcgo-fraude-concurso-3.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/stm-mantem-condenacao-de-militar-que-desviou-r-182-mil-de-condominio",
-      "titulo": "Militar da reserva é condenado por desviar R$ 182 mil de condomínio no DF",
-      "data": "2026-12-01T12:42:01.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Homem realizou 137 transferências via Pix enquanto era síndico do condomínio no DF. Ele foi condenado a 1 ano e 9 meses de reclusão pelo STM",
-      "imagem": "https://images.metroimg.com/2026/12/stm-condenacao-militar.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/usuarios-relatam-instabilidade-no-aplicativo-brb-mobilidade-nesta-3a-feira",
-      "titulo": "Usuários relatam instabilidade no aplicativo BRB Mobilidade nesta 3ª feira",
-      "data": "2026-12-01T11:56:25.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Passageiros afirmam que não conseguem acessar as contas nem recuperar as senhas no aplicativo, que foi atualizado na última semana",
-      "imagem": "https://images.metroimg.com/2026/11/cartao-mobilidade-brb.jpeg"
     }
   ],
   "materiasVistas": [
@@ -361,6 +361,11 @@
     "https://www.metropoles.com/distrito-federal/homem-morre-apos-ser-atingido-por-disparos-de-arma-de-fogo-em-ceilandia",
     "https://www.metropoles.com/distrito-federal/homem-tenta-matar-outro-com-garrafa-quebrada-e-e-preso-na-asa-sul",
     "https://www.metropoles.com/distrito-federal/entorno/mulheres-sao-presas-por-manter-internos-em-carcere-privado-em-clinica-de-go",
-    "https://www.metropoles.com/distrito-federal/celina-muda-regra-de-convocacao-de-medicos-e-discutira-faltas-em-hospitais"
+    "https://www.metropoles.com/distrito-federal/celina-muda-regra-de-convocacao-de-medicos-e-discutira-faltas-em-hospitais",
+    "https://www.metropoles.com/distrito-federal/tetraplegico-procurador-pode-virar-1o-desembargador-do-df-com-deficiencia",
+    "https://www.metropoles.com/distrito-federal/policia-prende-suspeito-de-desviar-r-35-milhoes-de-empresario-do-df",
+    "https://www.metropoles.com/distrito-federal/entorno/motorista-de-app-denuncia-golpe-de-cliente-que-fugiu-para-nao-pagar-corrida",
+    "https://www.metropoles.com/brasil/policia-prende-20-pessoas-por-queimadas-criminosas-no-amazonas",
+    "https://www.metropoles.com/distrito-federal/ativista-brasiliense-thiago-avila-se-afasta-das-redes-para-tratar-burnout"
   ]
 }
