@@ -2,9 +2,69 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1538,
-  "ultimaAtualizacao": "2026-12-07T14:40:55.270Z",
+  "total": 1544,
+  "ultimaAtualizacao": "2026-12-08T14:38:50.213Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/apos-matar-mulher-estrangulada-no-df-homem-escondeu-corpo-sob-entulhos",
+      "titulo": "Após matar mulher estrangulada no DF, homem escondeu corpo sob entulhos",
+      "data": "2026-12-08T14:18:11.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Mulher foi morta nessa segunda-feira (7/12) pelo companheiro. Após o crime, o homem se reuniu com a sogra e tomou café da manhã",
+      "imagem": "https://images.metroimg.com/2026/12/homem-feminicidio-brazlandia.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/duas-pesquisadoras-da-unb-sao-reconhecidas-em-premio-mulheres-na-ciencia",
+      "titulo": "Pesquisadoras da UnB são reconhecidas em prêmio para mulheres na ciência",
+      "data": "2026-12-08T12:43:50.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Professoras receberão bolsas de R$ 50 mil para investir em pesquisas sobre matemática e produção de hidrogênio verde",
+      "imagem": "https://images.metroimg.com/2026/12/pesquisadoras-unb.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/na-mira/homem-mata-ex-mulher-estrangulada-e-toma-cafe-com-a-ex-sogra-apos-crime",
+      "titulo": "Homem mata mulher estrangulada e toma café com a sogra após crime",
+      "data": "2026-12-08T10:14:21.000Z",
+      "categorias": [
+        "Na Mira"
+      ],
+      "resumo": "Homem escondeu o corpo da vítima em uma área rural de Brazlândia. Depois, foi à casa da mãe dela, onde tomou café da manhã e almoçou",
+      "imagem": "https://images.metroimg.com/2026/12/mulher-morta-pelo-ex.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/df-tem-alerta-de-tempestade-com-chuva-e-queda-de-granizo-nesta-terca-feira",
+      "titulo": "DF tem alerta de tempestade com chuva e queda de granizo nesta terça-feira",
+      "data": "2026-12-08T09:48:27.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Segundo aviso do Inmet, semana tem previsão de chuva de até 50 milímetros por dia, ventos de até 60 km/h e trovoadas isoladas",
+      "imagem": "https://images.metroimg.com/2026/05/chuva-df-domingo-1.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-do-df-oferecem-mais-de-mil-vagas-de-emprego",
+      "titulo": "Agências do trabalhador do DF oferecem mais de mil vagas de emprego",
+      "data": "2026-12-08T09:27:52.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Oportunidades oferecem salários de até R$ 3,2 mil para os cargos de encarregado de obras e de eletricista de instalações na Asa Sul",
+      "imagem": "https://images.metroimg.com/2025/11/14094533/emprego-17-300x200-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/areas-do-gama-itapoa-e-fercal-ficarao-sem-energia-nesta-terca-feira",
+      "titulo": "Áreas do Gama, Itapoã e Fercal ficarão sem energia nesta terça-feira",
+      "data": "2026-12-08T09:17:56.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Segundo a Neoenergia, a interrupção será necessária para serviços de melhoria e modernização da rede elétrica nas regiões",
+      "imagem": "https://images.metroimg.com/2026/02/distribuidoras-de-energia-entenda-como-novas-regras-impactam-voce.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/tetraplegico-procurador-pode-virar-1o-desembargador-do-df-com-deficiencia",
       "titulo": "Tetraplégico, procurador pode virar 1º desembargador do DF com deficiência",
@@ -244,66 +304,6 @@
       ],
       "resumo": "Segundo a pasta, reforço nas demais regiões afetadas pela paralisação segue o esquema anunciado no primeiro dia",
       "imagem": "https://images.metroimg.com/2026/12/foto-bsbus-garagem.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/entorno/motorista-e-preso-com-12-tonelada-de-maconha-escondida-em-carga-de-arroz",
-      "titulo": "Motorista é preso com 1,2 tonelada de maconha escondida em carga de arroz",
-      "data": "2026-12-02T10:22:53.000Z",
-      "categorias": [
-        "Entorno e Goiás"
-      ],
-      "resumo": "Homem apresentou informações contraditórias sobre a viagem, e cães farejadores localizaram a droga. Carga teria saído de Cascavel (PR)",
-      "imagem": "https://images.metroimg.com/2026/12/prf-apreende-maconha-hidrolandia-6.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-oferecem-445-vagas-de-emprego-nesta-quarta-feira",
-      "titulo": "Agências do trabalhador oferecem 445 vagas de emprego nesta quarta-feira",
-      "data": "2026-12-02T10:02:22.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "As oportunidades contemplam diferentes níveis de escolaridade e incluem funções que não exigem experiência profissional",
-      "imagem": "https://images.metroimg.com/2026/07/MPTthaip.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/rodoviarios-da-bsbus-mantem-paralisacao-e-onibus-seguem-sem-circular-no-df",
-      "titulo": "Rodoviários da BsBus mantêm paralisação e ônibus seguem sem circular no DF",
-      "data": "2026-12-02T09:20:07.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Segundo os rodoviários, os trabalhos só serão retomados após a quitação do pagamento; Justiça determinou a retomada do serviço e da frota",
-      "imagem": "https://images.metroimg.com/2026/12/foto-bsbus-luisfellype.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/posse-de-lula-passagens-de-onibus-disparam-e-chegam-a-custar-r-15-mil",
-      "titulo": "Posse de Lula: passagens de ônibus disparam e chegam a custar R$ 1,5 mil",
-      "data": "2026-12-02T05:15:48.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Procura por viagens de ônibus com destino a Brasília cresceu até 30% em algumas rotas para a semana da posse, marcada para 5 de janeiro",
-      "imagem": "https://images.metroimg.com/2025/07/08080455/aaa53171263538_1e51a83324_o.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/bsbus-aciona-justica-para-retomar-circulacao-de-onibus-apos-paralisacao",
-      "titulo": "BsBus aciona Justiça para retomar circulação de ônibus após paralisação",
-      "data": "2026-12-01T17:04:53.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Empresa diz que paralisação deixou cerca de 200 mil passageiros sem ônibus e solicita multa diária de R$ 100 mil em caso de descumprimento",
-      "imagem": "https://images.metroimg.com/2026/12/foto-bsbus-garagem.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/celina-realocara-recursos-e-ira-a-justica-contra-paralisacao-da-bsbus",
-      "titulo": "Celina realocará recursos e irá à Justiça contra paralisação de rodoviários",
-      "data": "2026-12-01T15:11:08.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Governadora afirmou que irá realocar recursos do orçamento para garantir pagamentos prioritários e cobrou a retomada de 100% da operação",
-      "imagem": "https://images.metroimg.com/2026/10/celina-leao.jpeg"
     }
   ],
   "materiasVistas": [
@@ -366,6 +366,12 @@
     "https://www.metropoles.com/distrito-federal/policia-prende-suspeito-de-desviar-r-35-milhoes-de-empresario-do-df",
     "https://www.metropoles.com/distrito-federal/entorno/motorista-de-app-denuncia-golpe-de-cliente-que-fugiu-para-nao-pagar-corrida",
     "https://www.metropoles.com/brasil/policia-prende-20-pessoas-por-queimadas-criminosas-no-amazonas",
-    "https://www.metropoles.com/distrito-federal/ativista-brasiliense-thiago-avila-se-afasta-das-redes-para-tratar-burnout"
+    "https://www.metropoles.com/distrito-federal/ativista-brasiliense-thiago-avila-se-afasta-das-redes-para-tratar-burnout",
+    "https://www.metropoles.com/distrito-federal/apos-matar-mulher-estrangulada-no-df-homem-escondeu-corpo-sob-entulhos",
+    "https://www.metropoles.com/distrito-federal/duas-pesquisadoras-da-unb-sao-reconhecidas-em-premio-mulheres-na-ciencia",
+    "https://www.metropoles.com/distrito-federal/na-mira/homem-mata-ex-mulher-estrangulada-e-toma-cafe-com-a-ex-sogra-apos-crime",
+    "https://www.metropoles.com/distrito-federal/df-tem-alerta-de-tempestade-com-chuva-e-queda-de-granizo-nesta-terca-feira",
+    "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-do-df-oferecem-mais-de-mil-vagas-de-emprego",
+    "https://www.metropoles.com/distrito-federal/areas-do-gama-itapoa-e-fercal-ficarao-sem-energia-nesta-terca-feira"
   ]
 }
