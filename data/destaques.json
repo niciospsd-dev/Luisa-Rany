@@ -1,6 +1,26 @@
 {
-  "_leiaMe": "Destaques escolhidos à mão. Para adicionar, coloque só a url e rode npm run destaques (ou espere o robô diário). Campos que você escrever à mão (titulo, resumo, tema...) não são sobrescritos. tema = etiqueta exibida no card. A ordem aqui é a ordem no site; a primeira é a matéria de capa.",
+  "_leiaMe": "Destaques escolhidos à mão. Para adicionar, coloque só a url e rode npm run destaques (ou espere o robô diário). Campos que você escrever à mão (titulo, resumo, tema...) não são sobrescritos. tema = etiqueta exibida no card. A ordem aqui é a ordem no site; a primeira é a matéria de capa. Para mostrar um selo de prêmio numa matéria, preencha 'premio' com 'texto' (vai no anel do selo) e 'link' (para onde o selo leva).",
   "materias": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/brasilia-66-anos-como-a-segmentacao-do-comercio-desenhou-a-cidade",
+      "tema": "Cidade",
+      "premio": {
+        "texto": "Menção honrosa · 1º Prêmio CAU/DF de Jornalismo",
+        "link": "https://www.caudf.gov.br/conheca-os-vencedores-do-1o-premio-cau-df-de-jornalismo/"
+      },
+      "_auto": {
+        "titulo": true,
+        "resumo": true,
+        "data": true,
+        "categoria": true,
+        "imagem": true
+      },
+      "titulo": "Brasília 66 anos: como a segmentação do comércio \"desenhou\" a cidade",
+      "resumo": "A história da capital federal foi moldada pela chegada de trabalhadores que ajudaram a construir uma Brasília desenhada pelo comércio",
+      "data": "2026-04-21T02:21:00-03:00",
+      "categoria": "Distrito Federal",
+      "imagem": "https://i.metroimg.com/qMTRYcAJBQk1mtFWlZWThUklp3k-x6FvKjHLevWb6W8/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/04/ok-16042026-ln-aniversario-de-brasilia-46.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/mpdft-investiga-possiveis-danos-ambientais-no-rio-melchior",
       "tema": "Meio ambiente",

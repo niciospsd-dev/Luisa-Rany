@@ -666,6 +666,22 @@ a { color: inherit; text-underline-offset: 0.18em; text-decoration-thickness: 1p
   .selo { right: -8%; bottom: -6%; width: 5.75rem; }
 }
 
+/* Selo de prêmio: mesmo selo da abertura, no canto da foto da matéria premiada */
+.selo--premio { right: auto; left: -6%; bottom: -9%; rotate: -6deg; }
+.selo--premio .selo__anel text { font-size: 12.5px; letter-spacing: 0.04em; }   /* texto do prêmio é mais longo */
+.cartao .selo--premio { right: -6%; top: -6%; bottom: auto; width: clamp(5.5rem, 7vw, 6.5rem); }
+.cartao__premio {
+  font-family: var(--fonte-etiqueta);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--cor-vinho);
+}
+.cartao__premio::before { content: "★\2002"; color: var(--cor-carmim); }
+@media (max-width: 55.99rem) {
+  .selo--premio { left: -3%; bottom: -8%; width: 6rem; }
+}
+
 /* Cartões em volta da foto. Tipo em js/config.js -> abertura.flutuantes */
 .abertura--lado .flutuantes { display: block; position: absolute; inset: 0; margin: 0; padding: 0; list-style: none; pointer-events: none; }
 .flutuante { position: absolute; z-index: 3; pointer-events: auto; }

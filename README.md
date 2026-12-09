@@ -166,6 +166,7 @@ Para adicionar uma matéria, basta colar a URL:
 - **O que você escrever à mão nunca é sobrescrito.** Para encurtar um título ou trocar o resumo, edite o campo direto. O registro `_auto` só serve para o script saber o que veio do site.
 - `tema` é a etiqueta `[ entre colchetes ]` do cartão. Se ficar vazio, aparece a editoria.
 - A **primeira** matéria da lista é a capa (foto grande na moldura dourada). Reordene à vontade.
+- **Prêmios:** inclua `"premio": { "texto": "Menção honrosa · Nome do prêmio", "link": "https://..." }` numa matéria para ela ganhar o selo circular (o mesmo da abertura), que leva ao link do prêmio, e uma linha de texto com o prêmio no cartão.
 - As fotos são carregadas do servidor de imagens do Metrópoles (`i.metroimg.com`). Para não usá-las, coloque `mostrarImagens: false` em `js/config.js`. Se alguma foto sair do ar, o cartão aparece só com texto.
 
 ## Currículo (`data/curriculo.json`)

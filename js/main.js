@@ -248,6 +248,27 @@
     }
   }
 
+  // ---------- Selo de prêmio (mesmo visual do selo da abertura) ----------
+  // Aparece em destaques com o campo "premio" { texto, link } em data/destaques.json.
+  var contadorSelos = 0;
+  function criarSeloPremio(premio) {
+    var id = 'selo-premio-' + (++contadorSelos);
+    var a = el('a', 'selo selo--premio');
+    a.href = premio.link;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.setAttribute('aria-label', premio.texto + ' (abre o resultado do prêmio)');
+    // o texto do anel ganha um separador no fim, para o círculo fechar bem
+    var anel = premio.texto.toUpperCase() + ' ·';
+    a.innerHTML =
+      '<span class="selo__giro"><svg class="selo__anel" viewBox="0 0 200 200" aria-hidden="true" focusable="false">' +
+      '<defs><path id="' + id + '" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"/></defs>' +
+      '<text><textPath href="#' + id + '" textLength="462" lengthAdjust="spacing"></textPath></text></svg></span>' +
+      '<span class="selo__estrela" aria-hidden="true"></span>';
+    a.querySelector('textPath').textContent = anel; // texto inserido como texto, nunca como HTML
+    return a;
+  }
+
   function renderDestaques(dados) {
     var materias = (dados.materias || []).filter(function (m) { return m.url && m.titulo; });
     var comImagem = CFG_DESTAQUES.mostrarImagens !== false;
@@ -261,21 +282,36 @@
         rotulo: m.tema || m.categoria,
         resumo: m.resumo,
         imagem: comImagem ? m.imagem : null,
+        premio: m.premio && m.premio.texto && m.premio.link ? m.premio : null,
       };
+    }
+
+    // linha de texto com o prêmio, além do selo (o texto do anel gira e é difícil de ler)
+    function linhaPremio(cartao, premio) {
+      if (!premio) return;
+      var p = el('p', 'cartao__premio', premio.texto);
+      var data = cartao.querySelector('.cartao__data');
+      cartao.insertBefore(p, data || null);
     }
 
     // 1ª matéria = capa (imagem grande emoldurada)
     var capa = $('[data-destaque-capa]');
     if (CFG_DESTAQUES.capa !== false) {
       var m0 = dadosCartao(materias.shift());
+      var moldura = null;
       if (m0.imagem) {
-        var moldura = el('figure', 'moldura');
+        moldura = el('figure', 'moldura');
         moldura.appendChild(imagemEl(m0.imagem));
         capa.appendChild(moldura);
       }
       var texto = criarCartao(Object.assign({}, m0, { imagem: null }), 'div');
       texto.classList.add('capa__texto');
+      linhaPremio(texto, m0.premio);
       capa.appendChild(texto);
+      if (m0.premio) {
+        capa.classList.add('capa--premiada');
+        (moldura || texto).appendChild(criarSeloPremio(m0.premio));
+      }
       capa.hidden = false;
     }
 
@@ -283,7 +319,12 @@
     materias.forEach(function (m) {
       var c = dadosCartao(m);
       c.resumo = CFG_DESTAQUES.mostrarResumo === false ? null : c.resumo;
-      lista.appendChild(criarCartao(c));
+      var cartao = criarCartao(c);
+      if (c.premio) {
+        linhaPremio(cartao, c.premio);
+        cartao.appendChild(criarSeloPremio(c.premio));
+      }
+      lista.appendChild(cartao);
     });
   }
 
