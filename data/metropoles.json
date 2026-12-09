@@ -2,9 +2,99 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1544,
-  "ultimaAtualizacao": "2026-12-08T14:38:50.213Z",
+  "total": 1553,
+  "ultimaAtualizacao": "2026-12-09T15:13:32.518Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/homem-que-ameacou-explodir-carro-no-itamaraty-passa-por-audiencia-nesta-4a",
+      "titulo": "Homem que ameaçou explodir carro no Itamaraty passa por audiência nesta 4ª",
+      "data": "2026-12-09T14:41:08.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Cleomar Antônio Zucco, de 57 anos, se entregou após duas horas de negociação e disse à polícia que queria chamar a atenção de políticos",
+      "imagem": "https://images.metroimg.com/2026/12/cleomar-zucco-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/homem-que-matou-mae-no-lago-norte-passa-por-audiencia-de-custodia-nesta-4",
+      "titulo": "Homem que matou mãe no Lago Norte passa por audiência de custódia nesta 4°",
+      "data": "2026-12-09T14:13:42.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "João Pedro Pereira Silva, de 23 anos, confessou ter matado Irani Pereira da Silva, de 58, com três facadas no pescoço",
+      "imagem": "https://images.metroimg.com/2026/12/feminicidio-lago-norte-joao-pedro-irani.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/na-mira/homem-que-matou-mae-a-facadas-no-lago-norte-ficou-2-dias-com-corpo-em-casa",
+      "titulo": "Homem que matou mãe a facadas no Lago Norte ficou 2 dias com corpo em casa",
+      "data": "2026-12-09T11:05:29.000Z",
+      "categorias": [
+        "Na Mira"
+      ],
+      "resumo": "Homem de 23 anos foi preso nessa terça-feira (8/12), após confessar ter matado a mãe, de 58 anos, com três golpes de faca no pescoço",
+      "imagem": "https://images.metroimg.com/2026/12/img-0236.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/incendio-atinge-duas-casas-no-df-durante-a-madrugada-e-mobiliza-bombeiros",
+      "titulo": "Incêndio atinge duas casas no DF durante a madrugada e mobiliza bombeiros",
+      "data": "2026-12-09T10:03:00.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Fogo consumiu residências na madrugada desta quarta-feira (9/12); um cachorro foi resgatado por vizinhos antes da chegada das equipes",
+      "imagem": "https://images.metroimg.com/2026/12/incendio-samambaia-cbmdf-3.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-32-mil-df-tem-1-022-vagas-de-emprego-nesta-quarta",
+      "titulo": "Com salários de até R$ 3,2 mil, DF tem 1.022 vagas de emprego nesta quarta",
+      "data": "2026-12-09T09:25:46.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Oportunidades de emprego estão disponíveis nesta quarta-feira (9/12) e contemplam candidatos com diferentes níveis de escolaridade",
+      "imagem": "https://images.metroimg.com/2026/08/desemprego-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/areas-de-santa-maria-e-jardim-botanico-ficarao-sem-energia-nesta-4a-feira",
+      "titulo": "Áreas de Santa Maria e Jardim Botânico ficarão sem energia nesta 4ª feira",
+      "data": "2026-12-09T09:18:44.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Interrupção será das 10h às 16h em Santa Maria e das 9h às 13h no Jardim Botânico, para a realização de serviços de melhoria e modernização",
+      "imagem": "https://images.metroimg.com/2026/05/neoenergia-poda-de-arvore.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/na-mira/saiba-quem-e-o-homem-que-ameacou-explodir-carro-no-itamaraty",
+      "titulo": "Saiba quem é o homem que ameaçou explodir carro no Itamaraty",
+      "data": "2026-12-08T16:19:13.000Z",
+      "categorias": [
+        "Na Mira"
+      ],
+      "resumo": "Após duas horas de negociação, Cleomar Antônio Zucco, de 57 anos, se entregou para as forças policiais nesta terça-feira (8/12)",
+      "imagem": "https://images.metroimg.com/2026/12/cleomar-zucco-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/apos-ameaca-de-explosao-na-esplanada-predio-do-itamaraty-e-evacuado",
+      "titulo": "Após ameaça de explosão, Itamaraty e Ministério da Saúde são evacuados",
+      "data": "2026-12-08T15:02:09.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Ameaça de explosão mobilizou equipes de segurança na manhã desta terça (8/12), na Esplanada dos Ministérios. Autor foi rendido às 12h40",
+      "imagem": "https://images.metroimg.com/2026/12/itamaraty-bomba.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/homem-que-ameacou-explodir-carro-no-itamaraty-pediu-para-falar-com-deputado",
+      "titulo": "Homem que ameaça explodir carro no Itamaraty pediu para falar com deputado",
+      "data": "2026-12-08T14:46:54.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Homem jogou querosene sobre o próprio corpo e ameaçou explodir veículo estacionado em frente ao Itamaraty. Ele se rendeu por volta das 12h40",
+      "imagem": "https://images.metroimg.com/2026/12/ameaca-bomba-itamaraty-1.jpeg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/apos-matar-mulher-estrangulada-no-df-homem-escondeu-corpo-sob-entulhos",
       "titulo": "Após matar mulher estrangulada no DF, homem escondeu corpo sob entulhos",
@@ -214,96 +304,6 @@
       ],
       "resumo": "Segundo a Neoenergia, a interrupção está prevista para ocorrer das 10h às 16h, na QR 401, Conjuntos 6, 7, 8, 9, 10 e 11",
       "imagem": "https://images.metroimg.com/2025/02/Linhas-de-transmissao-de-energia-eletrica-Metropoles17.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/seape-define-regras-para-recesso-de-fim-de-ano-dos-policiais-penais-do-df",
-      "titulo": "Seape define regras para recesso de fim de ano dos policiais penais do DF",
-      "data": "2026-12-03T10:46:49.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Policiais penais poderão escolher entre folgas de 21 a 25 de dezembro ou de 28 de dezembro a 1º de janeiro; horas deverão ser compensadas",
-      "imagem": "https://images.metroimg.com/5a2efcfc-ibaneis-nomeia-172-policiais-penais.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/saude-confirma-96-casos-de-mpox-no-df-numero-representa-aumento-de-352",
-      "titulo": "Saúde confirma 96 casos de mpox no DF; número representa aumento de 35,2%",
-      "data": "2026-12-03T10:43:22.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Homens de 30 a 39 anos concentram a maioria dos casos da doença. Das 210 doses da vacina recebidas neste ano, 161 foram aplicadas",
-      "imagem": "https://images.metroimg.com/2026/02/pessoa-com-mpox-getty-images.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/na-mira/pcdf-investiga-fraude-de-r-303-mil-em-condominio-da-asa-norte",
-      "titulo": "PCDF investiga fraude de R$ 303 mil em condomínio da Asa Norte",
-      "data": "2026-12-03T09:30:19.000Z",
-      "categorias": [
-        "Na Mira"
-      ],
-      "resumo": "Polícia cumpre 12 mandados de busca e apreensão no Rio Grande do Norte, Pernambuco, Rio de Janeiro, Goiás e Rio Grande do Sul",
-      "imagem": "https://images.metroimg.com/2026/12/operacao-pcdf.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/colisao-entre-dois-carros-deixa-duas-pessoas-feridas-no-df",
-      "titulo": "Colisão entre dois carros deixa duas pessoas feridas no DF",
-      "data": "2026-12-02T16:53:17.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Acidente de trânsito aconteceu nesta quarta-feira (2/12), no Lago Oeste, na região de Sobradinho (DF). Um dos motoristas foi para o hospital",
-      "imagem": "https://images.metroimg.com/2026/12/acidente-carro-lago-oeste-2.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/bsbus-pede-a-justica-audiencia-de-conciliacao-com-os-rodoviarios",
-      "titulo": "BsBus pede à Justiça audiência de conciliação com os rodoviários",
-      "data": "2026-12-02T14:23:42.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Empresa afirma que sindicato descumpriu decisão judicial que determinou a retomada do serviço e pede aplicação de multa diária de R$ 100 mil",
-      "imagem": "https://images.metroimg.com/2026/12/foto-bsbus-luisfellype.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/funap-atrasa-pagamento-de-bolsa-de-reeducandos-do-programa-ressocializa-df",
-      "titulo": "Funap atrasa pagamento de bolsa de reeducandos do Programa Ressocializa-DF",
-      "data": "2026-12-02T13:57:59.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Fundação afirma que trabalha para normalizar a situação. Sobre os trabalhadores da Novacap, pasta afirma que os pagamentos vêm sendo feitos",
-      "imagem": "https://images.metroimg.com/2026/12/funap-atraso-pagamentos.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/gdf-aprova-reparcelamento-de-lote-em-quadra-da-asa-norte",
-      "titulo": "GDF aprova reparcelamento de lote em quadra da Asa Norte",
-      "data": "2026-12-02T11:51:15.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Portaria da Seduh autoriza adequação de área destinada à Administração de Quadra na SQDN 407/408, no Plano Piloto",
-      "imagem": "https://images.metroimg.com/2026/12/quadra-asa-norte.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/gdf-aprova-regularizacao-de-dois-condominios-localizados-em-sobradinho-ii",
-      "titulo": "GDF aprova regularização de dois condomínios localizados em Sobradinho II",
-      "data": "2026-12-02T11:21:14.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Decretos publicados nesta quarta-feira (2/12) no DODF autorizam projetos urbanísticos do Vivendas Colorado e do Mansões Sobradinho II",
-      "imagem": "https://images.metroimg.com/2026/12/gdf-regularizacao-condominios-sobradinho-ii.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/semob-anuncia-20-onibus-para-brazlandia-durante-paralisacao-de-rodoviarios",
-      "titulo": "Semob anuncia 20 ônibus para Brazlândia durante paralisação de rodoviários",
-      "data": "2026-12-02T10:54:26.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Segundo a pasta, reforço nas demais regiões afetadas pela paralisação segue o esquema anunciado no primeiro dia",
-      "imagem": "https://images.metroimg.com/2026/12/foto-bsbus-garagem.jpeg"
     }
   ],
   "materiasVistas": [
@@ -372,6 +372,15 @@
     "https://www.metropoles.com/distrito-federal/na-mira/homem-mata-ex-mulher-estrangulada-e-toma-cafe-com-a-ex-sogra-apos-crime",
     "https://www.metropoles.com/distrito-federal/df-tem-alerta-de-tempestade-com-chuva-e-queda-de-granizo-nesta-terca-feira",
     "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-do-df-oferecem-mais-de-mil-vagas-de-emprego",
-    "https://www.metropoles.com/distrito-federal/areas-do-gama-itapoa-e-fercal-ficarao-sem-energia-nesta-terca-feira"
+    "https://www.metropoles.com/distrito-federal/areas-do-gama-itapoa-e-fercal-ficarao-sem-energia-nesta-terca-feira",
+    "https://www.metropoles.com/distrito-federal/homem-que-ameacou-explodir-carro-no-itamaraty-passa-por-audiencia-nesta-4a",
+    "https://www.metropoles.com/distrito-federal/homem-que-matou-mae-no-lago-norte-passa-por-audiencia-de-custodia-nesta-4",
+    "https://www.metropoles.com/distrito-federal/na-mira/homem-que-matou-mae-a-facadas-no-lago-norte-ficou-2-dias-com-corpo-em-casa",
+    "https://www.metropoles.com/distrito-federal/incendio-atinge-duas-casas-no-df-durante-a-madrugada-e-mobiliza-bombeiros",
+    "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-32-mil-df-tem-1-022-vagas-de-emprego-nesta-quarta",
+    "https://www.metropoles.com/distrito-federal/areas-de-santa-maria-e-jardim-botanico-ficarao-sem-energia-nesta-4a-feira",
+    "https://www.metropoles.com/distrito-federal/na-mira/saiba-quem-e-o-homem-que-ameacou-explodir-carro-no-itamaraty",
+    "https://www.metropoles.com/distrito-federal/apos-ameaca-de-explosao-na-esplanada-predio-do-itamaraty-e-evacuado",
+    "https://www.metropoles.com/distrito-federal/homem-que-ameacou-explodir-carro-no-itamaraty-pediu-para-falar-com-deputado"
   ]
 }
