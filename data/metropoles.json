@@ -2,9 +2,49 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1553,
-  "ultimaAtualizacao": "2026-12-09T15:13:32.518Z",
+  "total": 1557,
+  "ultimaAtualizacao": "2026-12-10T15:16:29.322Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/bolsa-familia-comeca-a-ser-pago-para-160-mil-familias-do-df-nesta-5a-feira",
+      "titulo": "Bolsa Família começa a ser pago para 160 mil famílias do DF nesta 5ª feira",
+      "data": "2026-12-10T14:02:56.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Pagamento de dezembro foi unificado e estará disponível a partir desta quinta-feira (10/12), independentemente do final do NIS",
+      "imagem": "https://images.metroimg.com/2026/05/bolsa-familia-pagamento.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/adolescente-de-15-anos-e-encontrado-apos-oito-dias-desaparecido-no-df",
+      "titulo": "Adolescente de 15 anos é encontrado após oito dias desaparecido no DF",
+      "data": "2026-12-10T10:45:02.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Benjamim Gabriel, de 15 anos, foi localizado em Samambaia (DF), após sair de casa em Valparaíso de Goiás (GO) e desaparecer",
+      "imagem": "https://images.metroimg.com/2026/12/adolescente-desaparecido-entorno-df.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/incendio-atinge-supermercado-no-df-e-mulher-e-atendida-apos-inalar-fumaca",
+      "titulo": "Incêndio atinge supermercado no DF e mulher é atendida após inalar fumaça",
+      "data": "2026-12-10T09:34:58.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Bombeiros mobilizaram sete viaturas para combater as chamas na noite dessa quarta-feira (9/12); mulher foi atendida no local pelas equipes",
+      "imagem": "https://images.metroimg.com/2026/12/incendio-samambaia-cbmdf-7.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/cartao-gas-mais-de-8-mil-pessoas-precisam-trocar-ou-desbloquear-beneficio",
+      "titulo": "Cartão Gás: mais de 8 mil pessoas precisam trocar ou desbloquear benefício",
+      "data": "2026-12-09T17:28:09.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Beneficiários devem retirar e desbloquear os novos cartões para continuar recebendo o auxílio de R$ 100 a cada dois meses",
+      "imagem": "https://images.metroimg.com/2026/09/cartao-gas-sedes-e1790363705793.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/homem-que-ameacou-explodir-carro-no-itamaraty-passa-por-audiencia-nesta-4a",
       "titulo": "Homem que ameaçou explodir carro no Itamaraty passa por audiência nesta 4ª",
@@ -22,7 +62,7 @@
       "categorias": [
         "Distrito Federal"
       ],
-      "resumo": "João Pedro Pereira Silva, de 23 anos, confessou ter matado Irani Pereira da Silva, de 58, com três facadas no pescoço",
+      "resumo": "João Pedro Pereira Silva, de 23 anos, confessou ter matado a mãe, Irani Pereira da Silva, de 58, com três facadas no pescoço",
       "imagem": "https://images.metroimg.com/2026/12/feminicidio-lago-norte-joao-pedro-irani.jpg"
     },
     {
@@ -264,46 +304,6 @@
       ],
       "resumo": "Empresário afirma que suspeitos invadiram loja na unidade de Vilhena, em Rondônia, e foram liberados pelos policiais",
       "imagem": "https://images.metroimg.com/2026/12/luciano-hang.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/homem-com-longa-ficha-criminal-e-preso-em-quarto-de-crianca-ao-invadir-casa",
-      "titulo": "Homem com longa ficha criminal é preso em quarto de criança ao invadir casa",
-      "data": "2026-12-05T11:37:29.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Prisão foi realizada nessa sexta-feira (4/12) na QR 02, na Candangolândia (DF). Vizinha chamou a PMDF após perceber movimentação estranha",
-      "imagem": "https://images.metroimg.com/2026/12/pmdf-prende-homem-invasao-casa.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/hvep-taguatinga-bloco-cirurgico-passa-por-manutencao-apos-troca-de-gestao",
-      "titulo": "Hvep Taguatinga: bloco cirúrgico passa por manutenção após troca de gestão",
-      "data": "2026-12-04T22:15:56.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Segundo a Sepan-DF, a previsão é de que todos os procedimentos sejam regularizados a partir de 20 de dezembro, após adequações no espaço",
-      "imagem": "https://images.metroimg.com/2026/11/hvep-nova-gestao.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/mega-sena-duas-apostas-do-df-acertam-a-quina-e-levam-ate-r-60-mil",
-      "titulo": "Mega-Sena: duas apostas do DF acertam a quina e levam até R$ 60 mil",
-      "data": "2026-12-04T09:36:04.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Nenhum jogador acertou os seis números, e o prêmio principal acumulou em R$ 130 milhões. Próximo sorteio será neste domingo (6/12)",
-      "imagem": "https://images.metroimg.com/2026/04/Mega-Sena-6.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/areas-de-samambaia-ficarao-sem-energia-por-ate-6-horas-nesta-sexta-feira",
-      "titulo": "Áreas de Samambaia ficarão sem energia por até 6 horas nesta sexta-feira",
-      "data": "2026-12-04T09:24:33.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Segundo a Neoenergia, a interrupção está prevista para ocorrer das 10h às 16h, na QR 401, Conjuntos 6, 7, 8, 9, 10 e 11",
-      "imagem": "https://images.metroimg.com/2025/02/Linhas-de-transmissao-de-energia-eletrica-Metropoles17.jpg"
     }
   ],
   "materiasVistas": [
@@ -381,6 +381,10 @@
     "https://www.metropoles.com/distrito-federal/areas-de-santa-maria-e-jardim-botanico-ficarao-sem-energia-nesta-4a-feira",
     "https://www.metropoles.com/distrito-federal/na-mira/saiba-quem-e-o-homem-que-ameacou-explodir-carro-no-itamaraty",
     "https://www.metropoles.com/distrito-federal/apos-ameaca-de-explosao-na-esplanada-predio-do-itamaraty-e-evacuado",
-    "https://www.metropoles.com/distrito-federal/homem-que-ameacou-explodir-carro-no-itamaraty-pediu-para-falar-com-deputado"
+    "https://www.metropoles.com/distrito-federal/homem-que-ameacou-explodir-carro-no-itamaraty-pediu-para-falar-com-deputado",
+    "https://www.metropoles.com/distrito-federal/bolsa-familia-comeca-a-ser-pago-para-160-mil-familias-do-df-nesta-5a-feira",
+    "https://www.metropoles.com/distrito-federal/adolescente-de-15-anos-e-encontrado-apos-oito-dias-desaparecido-no-df",
+    "https://www.metropoles.com/distrito-federal/incendio-atinge-supermercado-no-df-e-mulher-e-atendida-apos-inalar-fumaca",
+    "https://www.metropoles.com/distrito-federal/cartao-gas-mais-de-8-mil-pessoas-precisam-trocar-ou-desbloquear-beneficio"
   ]
 }
