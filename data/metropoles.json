@@ -2,9 +2,29 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1568,
-  "ultimaAtualizacao": "2026-12-11T15:06:41.049Z",
+  "total": 1570,
+  "ultimaAtualizacao": "2026-12-12T14:42:19.236Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/com-cancer-professora-do-df-tem-remedios-negados-eu-nao-sou-um-prejuizo",
+      "titulo": "Com câncer, professora do DF tem remédios negados: \"Eu não sou um prejuízo\"",
+      "data": "2026-12-11T22:02:33.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Paciente desenvolveu anticorpos contra medicamento anterior e agora precisa de duas novas medicações, que custam quase R$ 50 mil por mês",
+      "imagem": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-11-at-16-33-25-3x2-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/hemocentro-fara-exames-para-transplantes-de-orgaos-aos-domingos-e-feriados",
+      "titulo": "Hemocentro fará exames para transplantes de órgãos aos domingos e feriados",
+      "data": "2026-12-11T15:41:46.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Servidores passarão a ficar disponíveis aos domingos e feriados para realizar exames urgentes que dão suporte aos transplantes",
+      "imagem": "https://images.metroimg.com/2022/08/24201047/HEMOCENTRO-.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/cldf-votara-em-2o-turno-proposta-que-mantem-brb-como-banco-do-df",
       "titulo": "CLDF marca 2º turno de proposta que mantém BRB como banco do DF para 23/12",
@@ -284,26 +304,6 @@
       ],
       "resumo": "Segundo aviso do Inmet, semana tem previsão de chuva de até 50 milímetros por dia, ventos de até 60 km/h e trovoadas isoladas",
       "imagem": "https://images.metroimg.com/2026/05/chuva-df-domingo-1.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-do-df-oferecem-mais-de-mil-vagas-de-emprego",
-      "titulo": "Agências do trabalhador do DF oferecem mais de mil vagas de emprego",
-      "data": "2026-12-08T09:27:52.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Oportunidades oferecem salários de até R$ 3,2 mil para os cargos de encarregado de obras e de eletricista de instalações na Asa Sul",
-      "imagem": "https://images.metroimg.com/2025/11/14094533/emprego-17-300x200-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/areas-do-gama-itapoa-e-fercal-ficarao-sem-energia-nesta-terca-feira",
-      "titulo": "Áreas do Gama, Itapoã e Fercal ficarão sem energia nesta terça-feira",
-      "data": "2026-12-08T09:17:56.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Segundo a Neoenergia, a interrupção será necessária para serviços de melhoria e modernização da rede elétrica nas regiões",
-      "imagem": "https://images.metroimg.com/2026/02/distribuidoras-de-energia-entenda-como-novas-regras-impactam-voce.jpg"
     }
   ],
   "materiasVistas": [
@@ -396,6 +396,8 @@
     "https://www.metropoles.com/distrito-federal/df-encerra-semana-com-963-vagas-de-emprego-e-salarios-de-ate-r-32-mil",
     "https://www.metropoles.com/distrito-federal/area-de-sobradinho-ii-fica-por-ate-6-horas-sem-energia-nesta-sexta-feira",
     "https://www.metropoles.com/distrito-federal/crianca-de-5-anos-cai-do-12o-andar-de-predio-em-aguas-claras",
-    "https://www.metropoles.com/distrito-federal/fundador-do-torneio-arimateia-de-futsal-sera-sepultado-nesta-sexta-feira"
+    "https://www.metropoles.com/distrito-federal/fundador-do-torneio-arimateia-de-futsal-sera-sepultado-nesta-sexta-feira",
+    "https://www.metropoles.com/distrito-federal/com-cancer-professora-do-df-tem-remedios-negados-eu-nao-sou-um-prejuizo",
+    "https://www.metropoles.com/distrito-federal/hemocentro-fara-exames-para-transplantes-de-orgaos-aos-domingos-e-feriados"
   ]
 }
