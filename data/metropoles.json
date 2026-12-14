@@ -2,9 +2,69 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1570,
-  "ultimaAtualizacao": "2026-12-12T14:42:19.236Z",
+  "total": 1576,
+  "ultimaAtualizacao": "2026-12-14T15:26:03.186Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/entorno/motociclista-fica-ferido-e-e-levado-ao-hospital-apos-acidente-na-df-290",
+      "titulo": "Motociclista fica ferido e é levado ao hospital após acidente na DF-290",
+      "data": "2026-12-14T12:29:11.000Z",
+      "categorias": [
+        "Entorno e Goiás"
+      ],
+      "resumo": "Acidente ocorreu na madrugada desta segunda-feira (14/12), no sentido Céu Azul (GO). Motorista do carro abandonou o veículo e fugiu do local",
+      "imagem": "https://images.metroimg.com/2024/11/20072952/Sirene-de-policia-2.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/gdf-sanciona-lei-que-muda-regras-de-uso-e-ocupacao-do-solo-no-park-way",
+      "titulo": "GDF sanciona lei que muda regras de uso e ocupação do solo no Park Way",
+      "data": "2026-12-14T11:05:56.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Donos de imóveis afetados pelas alterações terão prazo de um ano para optar por continuar seguindo os parâmetros urbanísticos anteriores",
+      "imagem": "https://images.metroimg.com/2026/12/park-way.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/com-temperaturas-de-ate-30c-df-tera-semana-de-chuva-e-trovoadas-isoladas",
+      "titulo": "Com temperaturas de até 30°C, DF terá semana de chuva e trovoadas isoladas",
+      "data": "2026-12-14T10:38:36.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Previsão do Inmet indica pancadas de chuva ao longo da semana, com umidade relativa do ar que pode chegar a 100%",
+      "imagem": "https://images.metroimg.com/2026/05/chuva-df-domingo-11.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-32-mil-df-inicia-semana-com-963-vagas-de-emprego",
+      "titulo": "Com salários de até R$ 3,2 mil, DF inicia semana com 963 vagas de emprego",
+      "data": "2026-12-14T09:51:06.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "As oportunidades, com salário de R$ 3,2 mil, são para os cargos de encarregado de obras e encarregado eletricista de instalações, na Asa Sul",
+      "imagem": "https://images.metroimg.com/2026/08/feira-fara-selecao-on-line-de-9-mil-vagas-de-emprego.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/falha-na-sinalizacao-interrompe-trens-do-metro-na-estacao-de-aguas-claras",
+      "titulo": "Falha na sinalização interrompe trens do Metrô na estação de Águas Claras",
+      "data": "2026-12-14T09:38:31.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Problema foi registrado na manhã desta segunda-feira (14/12) e provocou a interrupção do serviço por cerca de 13 minutos",
+      "imagem": "https://images.metroimg.com/2026/07/metro-df-fechado-7.png"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/condicao-climatica-muda-em-ate-35-dias-calculo-do-tempo-de-morte-no-cerrado",
+      "titulo": "Condição climática muda em até 35 dias cálculo do tempo de morte no Cerrado",
+      "data": "2026-12-14T05:43:13.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Pesquisa em parceria com a PF identificou que fórmula internacional superestimou o intervalo pós-morte em 96,5% das observações feitas",
+      "imagem": "https://images.metroimg.com/2026/07/cerrado-arvore-sombra-1.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/com-cancer-professora-do-df-tem-remedios-negados-eu-nao-sou-um-prejuizo",
       "titulo": "Com câncer, professora do DF tem remédios negados: \"Eu não sou um prejuízo\"",
@@ -244,66 +304,6 @@
       ],
       "resumo": "Após duas horas de negociação, Cleomar Antônio Zucco, de 57 anos, se entregou para as forças policiais nesta terça-feira (8/12)",
       "imagem": "https://images.metroimg.com/2026/12/cleomar-zucco-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/apos-ameaca-de-explosao-na-esplanada-predio-do-itamaraty-e-evacuado",
-      "titulo": "Após ameaça de explosão, Itamaraty e Ministério da Saúde são evacuados",
-      "data": "2026-12-08T15:02:09.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Ameaça de explosão mobilizou equipes de segurança na manhã desta terça (8/12), na Esplanada dos Ministérios. Autor foi rendido às 12h40",
-      "imagem": "https://images.metroimg.com/2026/12/itamaraty-bomba.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/homem-que-ameacou-explodir-carro-no-itamaraty-pediu-para-falar-com-deputado",
-      "titulo": "Homem que ameaça explodir carro no Itamaraty pediu para falar com deputado",
-      "data": "2026-12-08T14:46:54.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Homem jogou querosene sobre o próprio corpo e ameaçou explodir veículo estacionado em frente ao Itamaraty. Ele se rendeu por volta das 12h40",
-      "imagem": "https://images.metroimg.com/2026/12/ameaca-bomba-itamaraty-1.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/apos-matar-mulher-estrangulada-no-df-homem-escondeu-corpo-sob-entulhos",
-      "titulo": "Após matar mulher estrangulada no DF, homem escondeu corpo sob entulhos",
-      "data": "2026-12-08T14:18:11.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Mulher foi morta nessa segunda-feira (7/12) pelo companheiro. Após o crime, o homem se reuniu com a sogra e tomou café da manhã",
-      "imagem": "https://images.metroimg.com/2026/12/homem-feminicidio-brazlandia.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/duas-pesquisadoras-da-unb-sao-reconhecidas-em-premio-mulheres-na-ciencia",
-      "titulo": "Pesquisadoras da UnB são reconhecidas em prêmio para mulheres na ciência",
-      "data": "2026-12-08T12:43:50.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Professoras receberão bolsas de R$ 50 mil para investir em pesquisas sobre matemática e produção de hidrogênio verde",
-      "imagem": "https://images.metroimg.com/2026/12/pesquisadoras-unb.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/na-mira/homem-mata-ex-mulher-estrangulada-e-toma-cafe-com-a-ex-sogra-apos-crime",
-      "titulo": "Homem mata mulher estrangulada e toma café com a sogra após crime",
-      "data": "2026-12-08T10:14:21.000Z",
-      "categorias": [
-        "Na Mira"
-      ],
-      "resumo": "Homem escondeu o corpo da vítima em uma área rural de Brazlândia. Depois, foi à casa da mãe dela, onde tomou café da manhã e almoçou",
-      "imagem": "https://images.metroimg.com/2026/12/mulher-morta-pelo-ex.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/df-tem-alerta-de-tempestade-com-chuva-e-queda-de-granizo-nesta-terca-feira",
-      "titulo": "DF tem alerta de tempestade com chuva e queda de granizo nesta terça-feira",
-      "data": "2026-12-08T09:48:27.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Segundo aviso do Inmet, semana tem previsão de chuva de até 50 milímetros por dia, ventos de até 60 km/h e trovoadas isoladas",
-      "imagem": "https://images.metroimg.com/2026/05/chuva-df-domingo-1.jpeg"
     }
   ],
   "materiasVistas": [
@@ -398,6 +398,12 @@
     "https://www.metropoles.com/distrito-federal/crianca-de-5-anos-cai-do-12o-andar-de-predio-em-aguas-claras",
     "https://www.metropoles.com/distrito-federal/fundador-do-torneio-arimateia-de-futsal-sera-sepultado-nesta-sexta-feira",
     "https://www.metropoles.com/distrito-federal/com-cancer-professora-do-df-tem-remedios-negados-eu-nao-sou-um-prejuizo",
-    "https://www.metropoles.com/distrito-federal/hemocentro-fara-exames-para-transplantes-de-orgaos-aos-domingos-e-feriados"
+    "https://www.metropoles.com/distrito-federal/hemocentro-fara-exames-para-transplantes-de-orgaos-aos-domingos-e-feriados",
+    "https://www.metropoles.com/distrito-federal/entorno/motociclista-fica-ferido-e-e-levado-ao-hospital-apos-acidente-na-df-290",
+    "https://www.metropoles.com/distrito-federal/gdf-sanciona-lei-que-muda-regras-de-uso-e-ocupacao-do-solo-no-park-way",
+    "https://www.metropoles.com/distrito-federal/com-temperaturas-de-ate-30c-df-tera-semana-de-chuva-e-trovoadas-isoladas",
+    "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-32-mil-df-inicia-semana-com-963-vagas-de-emprego",
+    "https://www.metropoles.com/distrito-federal/falha-na-sinalizacao-interrompe-trens-do-metro-na-estacao-de-aguas-claras",
+    "https://www.metropoles.com/distrito-federal/condicao-climatica-muda-em-ate-35-dias-calculo-do-tempo-de-morte-no-cerrado"
   ]
 }
