@@ -2,9 +2,79 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1576,
-  "ultimaAtualizacao": "2026-12-14T15:26:03.186Z",
+  "total": 1583,
+  "ultimaAtualizacao": "2026-12-15T15:09:52.918Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/registro-cassado-quem-e-o-ginecologista-que-estuprava-mulheres-em-consulta",
+      "titulo": "Registro cassado: quem é o ginecologista que estuprava mulheres em consulta",
+      "data": "2026-12-15T12:54:48.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Hector Javier Lozano Galindo teve o registro profissional cassado pelo CRM-DF. Ele foi condenado por violação sexual mediante fraude",
+      "imagem": "https://images.metroimg.com/2026/12/hector-javier-lozan.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/ginecologista-que-estuprava-mulheres-durante-consultas-tem-registro-cassado",
+      "titulo": "Ginecologista que estuprava mulheres durante consultas tem registro cassado",
+      "data": "2026-12-15T11:36:22.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Médico foi condenado por violação sexual mediante fraude em Goiás; pacientes relataram abusos durante consultas ginecológicas",
+      "imagem": "https://images.metroimg.com/2026/12/hector-javier-lozan.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/moradores-do-grande-colorado-passam-a-noite-sem-energia-apos-temporal",
+      "titulo": "Moradores do Grande Colorado passam a noite sem energia após temporal",
+      "data": "2026-12-15T10:13:52.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Queda de árvore sobre a rede elétrica interrompeu no fornecimento de energia após as fortes chuvas. São cerca de 12 horas sem energia",
+      "imagem": "https://images.metroimg.com/2026/12/chuvas-fortes-grande-colorado.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/homem-e-levado-ao-hospital-apos-carro-bater-em-poste-no-eixao-sul",
+      "titulo": "Homem é atendido pelo Corpo de Bombeiros após carro derrubar poste no Eixão",
+      "data": "2026-12-15T09:40:55.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Acidente aconteceu na manhã desta terça-feira (15/12) no sentido do Aeroporto de Brasília. Segundo o CBMDF, duas faixas foram interditadas",
+      "imagem": "https://images.metroimg.com/2026/12/acidente-transito-eixao-sul.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-35-mil-df-tem-mais-de-800-vagas-de-emprego",
+      "titulo": "Com salários de até R$ 3,5 mil, DF tem mais de 800 vagas de emprego",
+      "data": "2026-12-15T09:27:27.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "O cargo com o maior número de vagas é a de operador de caixa, com 115 oportunidades em diversas regiões do DF",
+      "imagem": "https://images.metroimg.com/2026/08/desemprego-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/areas-de-ceilandia-e-arniqueira-ficam-sem-energia-nesta-terca-feira-15-12",
+      "titulo": "Áreas de Ceilândia e Arniqueira ficam sem energia nesta terça-feira (15/12)",
+      "data": "2026-12-15T09:16:58.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Segundo a Neoenergia, a interrupção ocorre das 10h às 16h para realização de serviços de melhoria e modernização da rede elétrica",
+      "imagem": "https://images.metroimg.com/2f2be2f6-manutencao-energia-neonergia.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/na-mira/ministerio-publico-denuncia-ex-de-universitaria-por-agressao-e-ameaca-no-df",
+      "titulo": "Ministério Público denuncia ex de universitária por agressão e ameaça no DF",
+      "data": "2026-12-14T16:58:37.000Z",
+      "categorias": [
+        "Na Mira"
+      ],
+      "resumo": "MPDFT também arquivou parcialmente a investigação sobre suspeitas de estupro e cárcere privado contra a universitária",
+      "imagem": "https://images.metroimg.com/2025/03/07123404/violencia-domestica-dia-da-mulher.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/entorno/motociclista-fica-ferido-e-e-levado-ao-hospital-apos-acidente-na-df-290",
       "titulo": "Motociclista fica ferido e é levado ao hospital após acidente na DF-290",
@@ -234,76 +304,6 @@
       ],
       "resumo": "Beneficiários devem retirar e desbloquear os novos cartões para continuar recebendo o auxílio de R$ 100 a cada dois meses",
       "imagem": "https://images.metroimg.com/2026/09/cartao-gas-sedes-e1790363705793.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/homem-que-ameacou-explodir-carro-no-itamaraty-passa-por-audiencia-nesta-4a",
-      "titulo": "Homem que ameaçou explodir carro no Itamaraty passa por audiência nesta 4ª",
-      "data": "2026-12-09T14:41:08.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Cleomar Antônio Zucco, de 57 anos, se entregou após duas horas de negociação e disse à polícia que queria chamar a atenção de políticos",
-      "imagem": "https://images.metroimg.com/2026/12/cleomar-zucco-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/homem-que-matou-mae-no-lago-norte-passa-por-audiencia-de-custodia-nesta-4",
-      "titulo": "Homem que matou mãe no Lago Norte passa por audiência de custódia nesta 4°",
-      "data": "2026-12-09T14:13:42.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "João Pedro Pereira Silva, de 23 anos, confessou ter matado a mãe, Irani Pereira da Silva, de 58, com três facadas no pescoço",
-      "imagem": "https://images.metroimg.com/2026/12/feminicidio-lago-norte-joao-pedro-irani.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/na-mira/homem-que-matou-mae-a-facadas-no-lago-norte-ficou-2-dias-com-corpo-em-casa",
-      "titulo": "Homem que matou mãe a facadas no Lago Norte ficou 2 dias com corpo em casa",
-      "data": "2026-12-09T11:05:29.000Z",
-      "categorias": [
-        "Na Mira"
-      ],
-      "resumo": "Homem de 23 anos foi preso nessa terça-feira (8/12), após confessar ter matado a mãe, de 58 anos, com três golpes de faca no pescoço",
-      "imagem": "https://images.metroimg.com/2026/12/img-0236.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/incendio-atinge-duas-casas-no-df-durante-a-madrugada-e-mobiliza-bombeiros",
-      "titulo": "Incêndio atinge duas casas no DF durante a madrugada e mobiliza bombeiros",
-      "data": "2026-12-09T10:03:00.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Fogo consumiu residências na madrugada desta quarta-feira (9/12); um cachorro foi resgatado por vizinhos antes da chegada das equipes",
-      "imagem": "https://images.metroimg.com/2026/12/incendio-samambaia-cbmdf-3.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-32-mil-df-tem-1-022-vagas-de-emprego-nesta-quarta",
-      "titulo": "Com salários de até R$ 3,2 mil, DF tem 1.022 vagas de emprego nesta quarta",
-      "data": "2026-12-09T09:25:46.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Oportunidades de emprego estão disponíveis nesta quarta-feira (9/12) e contemplam candidatos com diferentes níveis de escolaridade",
-      "imagem": "https://images.metroimg.com/2026/08/desemprego-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/areas-de-santa-maria-e-jardim-botanico-ficarao-sem-energia-nesta-4a-feira",
-      "titulo": "Áreas de Santa Maria e Jardim Botânico ficarão sem energia nesta 4ª feira",
-      "data": "2026-12-09T09:18:44.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Interrupção será das 10h às 16h em Santa Maria e das 9h às 13h no Jardim Botânico, para a realização de serviços de melhoria e modernização",
-      "imagem": "https://images.metroimg.com/2026/05/neoenergia-poda-de-arvore.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/na-mira/saiba-quem-e-o-homem-que-ameacou-explodir-carro-no-itamaraty",
-      "titulo": "Saiba quem é o homem que ameaçou explodir carro no Itamaraty",
-      "data": "2026-12-08T16:19:13.000Z",
-      "categorias": [
-        "Na Mira"
-      ],
-      "resumo": "Após duas horas de negociação, Cleomar Antônio Zucco, de 57 anos, se entregou para as forças policiais nesta terça-feira (8/12)",
-      "imagem": "https://images.metroimg.com/2026/12/cleomar-zucco-1.jpg"
     }
   ],
   "materiasVistas": [
@@ -404,6 +404,13 @@
     "https://www.metropoles.com/distrito-federal/com-temperaturas-de-ate-30c-df-tera-semana-de-chuva-e-trovoadas-isoladas",
     "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-32-mil-df-inicia-semana-com-963-vagas-de-emprego",
     "https://www.metropoles.com/distrito-federal/falha-na-sinalizacao-interrompe-trens-do-metro-na-estacao-de-aguas-claras",
-    "https://www.metropoles.com/distrito-federal/condicao-climatica-muda-em-ate-35-dias-calculo-do-tempo-de-morte-no-cerrado"
+    "https://www.metropoles.com/distrito-federal/condicao-climatica-muda-em-ate-35-dias-calculo-do-tempo-de-morte-no-cerrado",
+    "https://www.metropoles.com/distrito-federal/registro-cassado-quem-e-o-ginecologista-que-estuprava-mulheres-em-consulta",
+    "https://www.metropoles.com/distrito-federal/ginecologista-que-estuprava-mulheres-durante-consultas-tem-registro-cassado",
+    "https://www.metropoles.com/distrito-federal/moradores-do-grande-colorado-passam-a-noite-sem-energia-apos-temporal",
+    "https://www.metropoles.com/distrito-federal/homem-e-levado-ao-hospital-apos-carro-bater-em-poste-no-eixao-sul",
+    "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-35-mil-df-tem-mais-de-800-vagas-de-emprego",
+    "https://www.metropoles.com/distrito-federal/areas-de-ceilandia-e-arniqueira-ficam-sem-energia-nesta-terca-feira-15-12",
+    "https://www.metropoles.com/distrito-federal/na-mira/ministerio-publico-denuncia-ex-de-universitaria-por-agressao-e-ameaca-no-df"
   ]
 }
