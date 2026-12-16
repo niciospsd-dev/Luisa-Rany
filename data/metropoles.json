@@ -2,9 +2,19 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1590,
-  "ultimaAtualizacao": "2026-12-16T14:17:09.439Z",
+  "total": 1591,
+  "ultimaAtualizacao": "2026-12-16T22:06:55.171Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/homem-e-preso-apos-atropelar-ciclista-e-tentar-fugir-sem-prestar-socorro",
+      "titulo": "Homem é preso após atropelar ciclista e tentar fugir sem prestar socorro",
+      "data": "2026-12-16T16:48:22.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Segundo a PMDF, motorista apresentava sinais de embriaguez e se recusou a fazer o teste do bafômetro; caso aconteceu em Planaltina (DF)",
+      "imagem": "https://images.metroimg.com/2026/12/motorista-sinais-embriaguez.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/sinpol-afirma-que-decisao-judicial-nao-afeta-abono-anual-de-5-dias-da-pcdf",
       "titulo": "Sinpol-DF diz que decisão judicial não afeta abono anual de policiais civis",
@@ -294,16 +304,6 @@
       ],
       "resumo": "Inmet prevê pancadas de chuva isoladas no domingo (13/12) no DF, com temperaturas que podem chegar a 34°C",
       "imagem": "https://images.metroimg.com/2026/05/chuva-df-domingo-11.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/df-encerra-semana-com-963-vagas-de-emprego-e-salarios-de-ate-r-32-mil",
-      "titulo": "DF encerra semana com 963 vagas de emprego e salários de até R$ 3,2 mil",
-      "data": "2026-12-11T09:24:23.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "O cargo com o maior número de vagas é o de operador de caixa, com 246 oportunidades distribuídas entre diferentes regiões do DF",
-      "imagem": "https://images.metroimg.com/2026/08/300915RF_carteira-de-trabalho004-e1446724735470.jpg"
     }
   ],
   "materiasVistas": [
@@ -418,6 +418,7 @@
     "https://www.metropoles.com/distrito-federal/dpu-abre-inscricoes-para-residencia-juridica-com-bolsa-de-r-3-mil-no-df",
     "https://www.metropoles.com/distrito-federal/regiao-do-recanto-das-emas-fica-por-6-horas-sem-energia-nesta-quarta-feira",
     "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-oferecem-838-vagas-de-emprego-nesta-quarta-feira",
-    "https://www.metropoles.com/distrito-federal/ginecologista-estuprava-vitimas-durante-consultas-para-colocacao-de-diu"
+    "https://www.metropoles.com/distrito-federal/ginecologista-estuprava-vitimas-durante-consultas-para-colocacao-de-diu",
+    "https://www.metropoles.com/distrito-federal/homem-e-preso-apos-atropelar-ciclista-e-tentar-fugir-sem-prestar-socorro"
   ]
 }
