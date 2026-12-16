@@ -2,9 +2,79 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1583,
-  "ultimaAtualizacao": "2026-12-15T15:09:52.918Z",
+  "total": 1590,
+  "ultimaAtualizacao": "2026-12-16T14:17:09.439Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/sinpol-afirma-que-decisao-judicial-nao-afeta-abono-anual-de-5-dias-da-pcdf",
+      "titulo": "Sinpol-DF diz que decisão judicial não afeta abono anual de policiais civis",
+      "data": "2026-12-16T13:14:09.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Sindicato afirma que benefício de cinco dias continua garantido por norma interna da Polícia Civil, apesar de decisão do TJDFT",
+      "imagem": "https://images.metroimg.com/2026/12/WhatsApp-Image-2022-11-21-at-10.29.10.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/dpdf-abre-inscricoes-para-advogados-voluntarios-em-assistencia-juridica",
+      "titulo": "DPDF abre inscrições para advogados voluntários em assistência jurídica",
+      "data": "2026-12-16T11:49:30.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Iniciativa seleciona advogados para elaborar petições na área de Direito de Família e oferece ajuda de custo de R$ 80 por dia de atuação",
+      "imagem": "https://images.metroimg.com/2026/12/DPDF-mulheres-terao-acesso-a-mamografias-DIU-exames.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/cerimonia-de-diplomacao-altera-transito-no-eixo-monumental-nesta-6a-feira",
+      "titulo": "Cerimônia de diplomação altera trânsito no Eixo Monumental nesta 6ª feira",
+      "data": "2026-12-16T10:52:39.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Intervenções serão realizadas nas proximidades do Centro de Convenções Ulysses Guimarães. Mudanças começam na noite desta quinta-feira",
+      "imagem": "https://images.metroimg.com/2026/12/alteracao-transito-detran-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/dpu-abre-inscricoes-para-residencia-juridica-com-bolsa-de-r-3-mil-no-df",
+      "titulo": "DPU abre inscrições para residência jurídica com bolsa de R$ 3 mil no DF",
+      "data": "2026-12-16T10:31:41.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "São duas vagas para bacharéis em direito matriculados em cursos de pós-graduação. Inscrições vão até quinta-feira (17/12)",
+      "imagem": "https://images.metroimg.com/2024/08/07145049/FOTO-DPU.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/regiao-do-recanto-das-emas-fica-por-6-horas-sem-energia-nesta-quarta-feira",
+      "titulo": "Região do Recanto das Emas fica por 6 horas sem energia nesta quarta-feira",
+      "data": "2026-12-16T09:46:20.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Segundo a Neoenergia, a interrupção ocorrerá das 10h às 16h para realização de serviços de melhoria e modernização da rede elétrica",
+      "imagem": "https://images.metroimg.com/2025/09/16210904/Distribuicao.-Foto-Neoenergia-4.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-oferecem-838-vagas-de-emprego-nesta-quarta-feira",
+      "titulo": "Agências do trabalhador oferecem 838 vagas de emprego nesta quarta-feira",
+      "data": "2026-12-16T09:42:56.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "A vaga com maior salário é para serralheiro, com três oportunidades no Guará II (DF) e remuneração de R$ 3,5 mil",
+      "imagem": "https://images.metroimg.com/2026/08/desemprego-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/ginecologista-estuprava-vitimas-durante-consultas-para-colocacao-de-diu",
+      "titulo": "Ginecologista estuprava vítimas durante consultas para colocação de DIU",
+      "data": "2026-12-16T08:25:26.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Hector Javier Lozano Galindo, 58 anos, é condenado por estuprar pacientes durante consultas. Nessa terça, o registro dele foi cassado",
+      "imagem": "https://images.metroimg.com/2026/12/hector-javier-lozan-2.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/registro-cassado-quem-e-o-ginecologista-que-estuprava-mulheres-em-consulta",
       "titulo": "Registro cassado: quem é o ginecologista que estuprava mulheres em consulta",
@@ -234,76 +304,6 @@
       ],
       "resumo": "O cargo com o maior número de vagas é o de operador de caixa, com 246 oportunidades distribuídas entre diferentes regiões do DF",
       "imagem": "https://images.metroimg.com/2026/08/300915RF_carteira-de-trabalho004-e1446724735470.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/area-de-sobradinho-ii-fica-por-ate-6-horas-sem-energia-nesta-sexta-feira",
-      "titulo": "Área de Sobradinho II fica por até 6 horas sem energia nesta sexta-feira",
-      "data": "2026-12-11T09:18:18.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Interrupção de energia elétrica será das 10h às 16h no Condomínio Bela Vista para serviços de melhoria e modernização da rede elétrica",
-      "imagem": "https://images.metroimg.com/2026/01/quatro-regioes-sem-energia-DF.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/crianca-de-5-anos-cai-do-12o-andar-de-predio-em-aguas-claras",
-      "titulo": "Criança de 5 anos morre ao cair do 12º andar de prédio em Águas Claras",
-      "data": "2026-12-10T16:50:55.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Vítima é uma menina de 5 anos que estava com a babá na hora do acidente. A cuidadora disse que a criança se trancou no banheiro e caiu",
-      "imagem": "https://images.metroimg.com/2026/12/edifico-saint-moritz.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/fundador-do-torneio-arimateia-de-futsal-sera-sepultado-nesta-sexta-feira",
-      "titulo": "Fundador do Torneio Arimatéia de Futsal será sepultado nesta sexta-feira",
-      "data": "2026-12-10T15:22:56.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Arimatéia morreu aos 73 anos, nessa quarta-feira após ter um infarto. Ele criou o tradicional campeonato de futsal há mais de 40 anos",
-      "imagem": "https://images.metroimg.com/2026/12/jose-de-lima-teia.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/bolsa-familia-comeca-a-ser-pago-para-160-mil-familias-do-df-nesta-5a-feira",
-      "titulo": "Bolsa Família começa a ser pago para 160 mil famílias do DF nesta 5ª feira",
-      "data": "2026-12-10T14:02:56.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Pagamento de dezembro foi unificado e estará disponível a partir desta quinta-feira (10/12), independentemente do final do NIS",
-      "imagem": "https://images.metroimg.com/2026/05/bolsa-familia-pagamento.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/adolescente-de-15-anos-e-encontrado-apos-oito-dias-desaparecido-no-df",
-      "titulo": "Adolescente de 15 anos é encontrado após oito dias desaparecido no DF",
-      "data": "2026-12-10T10:45:02.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Benjamim Gabriel, de 15 anos, foi localizado em Samambaia (DF), após sair de casa em Valparaíso de Goiás (GO) e desaparecer",
-      "imagem": "https://images.metroimg.com/2026/12/adolescente-desaparecido-entorno-df.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/incendio-atinge-supermercado-no-df-e-mulher-e-atendida-apos-inalar-fumaca",
-      "titulo": "Incêndio atinge supermercado no DF e mulher é atendida após inalar fumaça",
-      "data": "2026-12-10T09:34:58.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Bombeiros mobilizaram sete viaturas para combater as chamas na noite dessa quarta-feira (9/12); mulher foi atendida no local pelas equipes",
-      "imagem": "https://images.metroimg.com/2026/12/incendio-samambaia-cbmdf-7.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/cartao-gas-mais-de-8-mil-pessoas-precisam-trocar-ou-desbloquear-beneficio",
-      "titulo": "Cartão Gás: mais de 8 mil pessoas precisam trocar ou desbloquear benefício",
-      "data": "2026-12-09T17:28:09.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Beneficiários devem retirar e desbloquear os novos cartões para continuar recebendo o auxílio de R$ 100 a cada dois meses",
-      "imagem": "https://images.metroimg.com/2026/09/cartao-gas-sedes-e1790363705793.jpg"
     }
   ],
   "materiasVistas": [
@@ -411,6 +411,13 @@
     "https://www.metropoles.com/distrito-federal/homem-e-levado-ao-hospital-apos-carro-bater-em-poste-no-eixao-sul",
     "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-35-mil-df-tem-mais-de-800-vagas-de-emprego",
     "https://www.metropoles.com/distrito-federal/areas-de-ceilandia-e-arniqueira-ficam-sem-energia-nesta-terca-feira-15-12",
-    "https://www.metropoles.com/distrito-federal/na-mira/ministerio-publico-denuncia-ex-de-universitaria-por-agressao-e-ameaca-no-df"
+    "https://www.metropoles.com/distrito-federal/na-mira/ministerio-publico-denuncia-ex-de-universitaria-por-agressao-e-ameaca-no-df",
+    "https://www.metropoles.com/distrito-federal/sinpol-afirma-que-decisao-judicial-nao-afeta-abono-anual-de-5-dias-da-pcdf",
+    "https://www.metropoles.com/distrito-federal/dpdf-abre-inscricoes-para-advogados-voluntarios-em-assistencia-juridica",
+    "https://www.metropoles.com/distrito-federal/cerimonia-de-diplomacao-altera-transito-no-eixo-monumental-nesta-6a-feira",
+    "https://www.metropoles.com/distrito-federal/dpu-abre-inscricoes-para-residencia-juridica-com-bolsa-de-r-3-mil-no-df",
+    "https://www.metropoles.com/distrito-federal/regiao-do-recanto-das-emas-fica-por-6-horas-sem-energia-nesta-quarta-feira",
+    "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-oferecem-838-vagas-de-emprego-nesta-quarta-feira",
+    "https://www.metropoles.com/distrito-federal/ginecologista-estuprava-vitimas-durante-consultas-para-colocacao-de-diu"
   ]
 }
