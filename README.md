@@ -18,7 +18,7 @@ images/                        ← pinturas, foto, bordas rasgadas, favicon, ima
 scripts/update-metropoles.js   ← robô diário que lê o feed RSS
 scripts/update-destaques.js    ← completa título, data, foto etc. dos destaques
 scripts/backfill-metropoles.js ← tentativa opcional de descobrir o histórico
-.github/workflows/update.yml   ← roda o robô todo dia às 10:30 (Brasília)
+.github/workflows/update.yml   ← roda o robô todo dia às 10:30 e às 18:30 (Brasília)
 .github/workflows/pages.yml    ← publica o site no GitHub Pages
 ```
 
@@ -53,6 +53,7 @@ Tudo está no `index.html`. Os trechos provisórios estão marcados com `<!-- PR
 | Selo circular no canto da foto | `index.html`, `<a class="selo">`: o texto do anel fica no `<textPath>` (se mudar o tamanho do texto, ajuste `textLength`) e o link vai para `#metropoles`. Gira devagar; ao passar o mouse, o anel gira, o selo cresce e a estrela fica dourada. Estilo em `.selo` no CSS |
 | O que fica em volta da foto (layout lado a lado) | `js/config.js` → `abertura.flutuantes`: `'recortes'` (manchetes dos destaques como recortes de jornal), `'numeros'` (totais e formação), `'editorias'` (áreas de cobertura do currículo), `'fotos'` (fotos dos destaques) ou `'nenhum'` (atual: o selo ocupa esse lugar). `abertura.quantidade` define quantos. No celular, eles ficam numa fileira abaixo da foto |
 | Texto de apresentação e botão "Conheça mais" | `index.html`, `.abertura__apresentacao` e `<a class="botao-conheca">` (o link vai para `#trajetoria`). O efeito do botão está em `.botao-conheca` no CSS |
+| Prêmio na abertura | `index.html`, `<a class="abertura__premio">`, logo abaixo dos tópicos. Quando houver mais prêmios, vale criar uma seção própria |
 | Tópicos abaixo do nome (Brasília-DF · Editoria de Cidades · Desde nov. 2025) | `index.html`, `.abertura__dados` (um `<li>` por tópico; o ponto entre eles é automático) |
 | Foto | `images/foto-luisa.jpg`, em 4:5 (800×1000 px). Para trocar, substitua o arquivo e ajuste o `alt` no `index.html`. Ela aparece dentro da moldura dourada |
 | Faixa corrida (não usada no momento) | o componente continua pronto: para usar, cole `<div class="faixa" data-faixa data-texto="item · item ·" aria-hidden="true"></div>` onde quiser |
@@ -132,6 +133,12 @@ Os textos grandes (nome, títulos, contador, números, "Vamos conversar", logo) 
 - **Velocidade:** `intervaloTracoVivo` no `js/config.js` (em ms; `0` deixa as bordas ásperas, mas paradas).
 - Com "reduzir movimento", o contorno fica áspero e parado.
 
+## Google e celular
+
+- `sitemap.xml` e `robots.txt` (na raiz) ajudam o Google a encontrar o site; são publicados junto com ele.
+- No celular, a página fica mais curta: os destaques mostram 6 reportagens e um botão "Ver mais reportagens", e a vitrine de últimas matérias mostra 3. O traço vivo fica parado no celular e no tablet, para economizar bateria.
+- A imagem de compartilhamento (`images/og-image.jpg`, 1200×630) traz a foto, o nome, o cargo e o prêmio.
+
 ## Opções do site (`js/config.js`)
 
 - `quantidadeNaVitrine`: quantas matérias recentes aparecem (padrão 6).
@@ -175,6 +182,7 @@ Para adicionar uma matéria, basta colar a URL:
 - `formacao`: `instituicao`, `curso`, `periodo`.
 - `areas`: etiquetas de áreas de cobertura.
 - `competencias`: grupos (Jornalismo, Comunicação, Ferramentas), cada um com sua lista de `itens`.
+- `reconhecimento` (opcional, dentro de uma experiência): `{ "texto": "...", "link": "..." }` aparece em dourado, com estrela, nessa etapa da linha do tempo.
 - `curriculoPdf`: caminho do PDF do currículo (hoje `arquivos/curriculo-luisa-rany.pdf`). Para trocar, substitua o arquivo na pasta `arquivos/` mantendo o nome. Atenção: a versão atual traz o telefone, visível para qualquer pessoa que baixar.
 
 ## Matérias do Poder360 (`data/poder360.json`)

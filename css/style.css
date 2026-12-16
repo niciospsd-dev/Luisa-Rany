@@ -586,6 +586,31 @@ a { color: inherit; text-underline-offset: 0.18em; text-decoration-thickness: 1p
 .botao-conheca:hover .botao-conheca__seta, .botao-conheca:focus-visible .botao-conheca__seta { translate: 0 3px; }
 .botao-conheca:focus-visible { outline: 3px solid var(--cor-carmim); outline-offset: 3px; box-shadow: none; }
 
+/* Prêmio na abertura */
+.abertura__premio {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-top: var(--esp-3);
+  font-family: var(--fonte-etiqueta);
+  font-size: clamp(0.75rem, 0.68rem + 0.3vw, 0.875rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--cor-vinho);
+  text-decoration: none;
+}
+.abertura__premio-estrela {
+  flex: none;
+  width: 1.4em;
+  aspect-ratio: 1;
+  background: var(--cor-carmim);
+  -webkit-mask: url("../images/enfeites/estrela-oito.svg") center / contain no-repeat;
+          mask: url("../images/enfeites/estrela-oito.svg") center / contain no-repeat;
+  transition: rotate .7s cubic-bezier(.3, 1.5, .5, 1), background-color .4s ease;
+}
+.abertura__premio:hover, .abertura__premio:focus-visible { text-decoration: underline; text-underline-offset: 0.25em; }
+.abertura__premio:hover .abertura__premio-estrela, .abertura__premio:focus-visible .abertura__premio-estrela { rotate: 90deg; background-color: var(--cor-ouro); }
+
 /* ---------- Variação: texto à esquerda, foto à direita (.abertura--lado) ---------- */
 .abertura--lado {
   background:
@@ -877,6 +902,17 @@ a.flutuante__caixa:hover { transform: rotate(0deg) scale(1.05); }
 .cartao__resumo { font-size: 0.9375rem; line-height: 1.5; color: var(--cor-tinta-suave); }
 .cartao__data { margin-top: auto; font-family: var(--fonte-etiqueta); font-size: 0.75rem; color: var(--cor-tinta-suave); }
 
+/* Celular: listas mais curtas */
+.acao--mais .botao-oval { background: var(--cor-papel); color: var(--cor-vinho); border-color: var(--cor-vinho); cursor: pointer; font: inherit; font-family: var(--fonte-etiqueta); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.acao--mais .botao-oval:hover { background: var(--cor-vinho); color: var(--cor-claro); }
+@media (min-width: 56rem) { .acao--mais { display: none; } }
+@media (max-width: 55.99rem) {
+  .cartoes--destaques:not(.cartoes--abertos) > .cartao--extra { display: none; }
+}
+@media (max-width: 40rem) {
+  [data-lista-metropoles] > li:nth-child(n+4) { display: none; }   /* vitrine: 3 matérias no celular */
+}
+
 /* ==========================================================================
    3. DESTAQUES (paisagem do Brasil de Frans Post)
    ========================================================================== */
@@ -1070,6 +1106,19 @@ a.flutuante__caixa:hover { transform: rotate(0deg) scale(1.05); }
 .etiquetas-lista { display: flex; flex-wrap: wrap; gap: var(--esp-2); }
 .etiquetas-lista .etiqueta { font-size: 0.9375rem; background: var(--cor-claro); color: var(--cor-carmim); padding: .3em .5em .22em; }
 
+.linha-tempo__reconhecimento {
+  display: inline-block;
+  margin-top: var(--esp-2);
+  font-family: var(--fonte-etiqueta);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--cor-ouro-claro);
+  text-decoration: none;
+}
+.linha-tempo__reconhecimento::before { content: "★\2002"; }
+a.linha-tempo__reconhecimento:hover, a.linha-tempo__reconhecimento:focus-visible { text-decoration: underline; text-underline-offset: 0.25em; }
+
 .competencias { margin: 0; display: grid; gap: var(--esp-3); }
 .competencias__grupo { font-family: var(--fonte-etiqueta); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cor-ouro-claro); }
 .competencias__itens { margin: var(--esp-1) 0 0; font-size: 1rem; line-height: 1.5; color: var(--cor-claro); }
@@ -1241,7 +1290,8 @@ a.flutuante__caixa:hover { transform: rotate(0deg) scale(1.05); }
 
 
 /* --- Apresentação e botão da abertura --- */
-.anima .abertura__apresentacao, .anima .botao-conheca { opacity: 0; translate: 0 10px; }
+.anima .abertura__apresentacao, .anima .botao-conheca, .anima .abertura__premio { opacity: 0; translate: 0 10px; }
+.anima.abertura-pronta .abertura__premio { opacity: 1; translate: 0 0; transition: opacity .7s ease 2.05s, translate .7s var(--anim-curva) 2.05s; }
 .anima.abertura-pronta .abertura__apresentacao { opacity: 1; translate: 0 0; transition: opacity .7s ease 2.15s, translate .7s var(--anim-curva) 2.15s; }
 .anima.abertura-pronta .botao-conheca { opacity: 1; translate: 0 0; transition: opacity .7s ease 2.35s, translate .7s var(--anim-curva) 2.35s, color .45s var(--anim-curva); }
 

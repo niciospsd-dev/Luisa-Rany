@@ -5,6 +5,9 @@ on:
     # 13:30 UTC = 10:30 em Brasília. O GitHub costuma atrasar agendamentos (às vezes 1 a 2 horas);
     # o horário mais cedo dá folga para a atualização sair até por volta do meio-dia.
     - cron: "30 13 * * *"
+    # 21:30 UTC = 18:30 em Brasília: segunda passada, para nenhuma matéria sair do feed
+    # (que mostra só as 20 mais recentes) antes de ser contada em dias de muita publicação.
+    - cron: "30 21 * * *"
   workflow_dispatch: # botão "Run workflow" na aba Actions
 
 permissions:

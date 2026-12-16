@@ -320,12 +320,23 @@
       var c = dadosCartao(m);
       c.resumo = CFG_DESTAQUES.mostrarResumo === false ? null : c.resumo;
       var cartao = criarCartao(c);
+      if (lista.children.length >= 6) cartao.classList.add('cartao--extra'); // no celular, só aparece com "Ver mais"
       if (c.premio) {
         linhaPremio(cartao, c.premio);
         cartao.appendChild(criarSeloPremio(c.premio));
       }
       lista.appendChild(cartao);
     });
+    var mais = $('[data-mais-destaques]');
+    if (mais && lista.querySelector('.cartao--extra')) {
+      mais.hidden = false;
+      mais.querySelector('button').addEventListener('click', function () {
+        lista.classList.add('cartoes--abertos');
+        mais.hidden = true;
+        var primeiroExtra = lista.querySelector('.cartao--extra a');
+        if (primeiroExtra) primeiroExtra.focus({ preventScroll: true }); // leva o foco do teclado ao primeiro cartão revelado
+      });
+    }
   }
 
   // ---------- Poder360 ----------
@@ -353,19 +364,25 @@
   }
 
   // ---------- Currículo ----------
-  function itemLinhaTempo(periodo, titulo, subtitulo, descricao, local) {
+  function itemLinhaTempo(periodo, titulo, subtitulo, descricao, local, reconhecimento) {
     var li = el('li', 'linha-tempo__item');
     if (periodo) li.appendChild(el('p', 'linha-tempo__periodo', periodo + (local ? ' · ' + local : '')));
     li.appendChild(el('h4', 'linha-tempo__instituicao', titulo));
     if (subtitulo) li.appendChild(el('p', 'linha-tempo__cargo', subtitulo));
     if (descricao) li.appendChild(el('p', 'linha-tempo__descricao', descricao));
+    // prêmio ou reconhecimento ligado a essa experiência: { texto, link }
+    if (reconhecimento && reconhecimento.texto) {
+      var r = el(reconhecimento.link ? 'a' : 'p', 'linha-tempo__reconhecimento', reconhecimento.texto);
+      if (reconhecimento.link) { r.href = reconhecimento.link; r.target = '_blank'; r.rel = 'noopener'; }
+      li.appendChild(r);
+    }
     return li;
   }
 
   function renderCurriculo(dados) {
     var exp = $('[data-curriculo-experiencia]');
     (dados.experiencia || []).forEach(function (x) {
-      exp.appendChild(itemLinhaTempo(x.periodo, x.instituicao, x.cargo, x.descricao, x.local));
+      exp.appendChild(itemLinhaTempo(x.periodo, x.instituicao, x.cargo, x.descricao, x.local, x.reconhecimento));
     });
     var form = $('[data-curriculo-formacao]');
     (dados.formacao || []).forEach(function (x) {

@@ -98,7 +98,9 @@
   var intervalo = (window.SITE_CONFIG || {}).intervaloTracoVivo;
   if (intervalo == null) intervalo = 140;
   var ruidos = document.querySelectorAll('[data-aspero]');
-  if (intervalo > 0 && ruidos.length) {
+  // no celular e no tablet as bordas ficam ásperas, mas paradas (economiza bateria)
+  var telaDeToque = window.matchMedia('(max-width: 55.99rem), (pointer: coarse)').matches;
+  if (intervalo > 0 && ruidos.length && !telaDeToque) {
     var quadro = 0;
     setInterval(function () {
       if (document.hidden) return; // não gasta nada com a aba em segundo plano
