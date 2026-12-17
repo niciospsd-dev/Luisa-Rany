@@ -2,9 +2,29 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1599,
-  "ultimaAtualizacao": "2026-12-17T14:16:40.724Z",
+  "total": 1601,
+  "ultimaAtualizacao": "2026-12-17T22:02:01.813Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/ceilandia-tera-festival-de-natal-gratuito-com-shows-neste-fim-de-semana",
+      "titulo": "Ceilândia terá festival de Natal gratuito com shows neste fim de semana",
+      "data": "2026-12-17T16:45:57.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Programação terá apresentações de axé, sertanejo e forró no sábado (19/12). No domingo (20/12), haverá atividades para crianças",
+      "imagem": "https://images.metroimg.com/2026/12/141226-kn-opera-o-uo-natal-em-campo-018.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/chuvas-e-ventos-fortes-provocam-queda-de-arvores-e-alagamentos-no-df",
+      "titulo": "Chuvas e ventos fortes provocam queda de árvores e alagamentos no DF",
+      "data": "2026-12-17T16:32:45.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "CBMDF registrou 11 ocorrências em Águas Claras, Park Way, Riacho Fundo e Taguatinga. Uma pessoa ficou ferida após ser atingida por uma calha",
+      "imagem": "https://images.metroimg.com/2026/12/chuvas-fortes-arniqueira-3.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/empresario-de-sp-faturou-com-eventos-do-gdf-que-nunca-executou-diz-mp",
       "titulo": "Empresário de SP faturou com eventos do GDF que “nunca executou”, diz MP",
@@ -284,26 +304,6 @@
       ],
       "resumo": "Problema foi registrado na manhã desta segunda-feira (14/12) e provocou a interrupção do serviço por cerca de 13 minutos",
       "imagem": "https://images.metroimg.com/2026/07/metro-df-fechado-7.png"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/condicao-climatica-muda-em-ate-35-dias-calculo-do-tempo-de-morte-no-cerrado",
-      "titulo": "Condição climática muda em até 35 dias cálculo do tempo de morte no Cerrado",
-      "data": "2026-12-14T05:43:13.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Pesquisa em parceria com a PF identificou que fórmula internacional superestimou o intervalo pós-morte em 96,5% das observações feitas",
-      "imagem": "https://images.metroimg.com/2026/07/cerrado-arvore-sombra-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/com-cancer-professora-do-df-tem-remedios-negados-eu-nao-sou-um-prejuizo",
-      "titulo": "Com câncer, professora do DF tem remédios negados: \"Eu não sou um prejuízo\"",
-      "data": "2026-12-11T22:02:33.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Paciente desenvolveu anticorpos contra medicamento anterior e agora precisa de duas novas medicações, que custam quase R$ 50 mil por mês",
-      "imagem": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-11-at-16-33-25-3x2-1.jpg"
     }
   ],
   "materiasVistas": [
@@ -427,6 +427,8 @@
     "https://www.metropoles.com/distrito-federal/funap-pagamento-de-bolsa-de-reeducandos-esta-atrasado-ha-mais-de-15-dias",
     "https://www.metropoles.com/distrito-federal/quina-tres-apostas-do-df-acertam-a-quadra-e-levam-r-73-mil",
     "https://www.metropoles.com/distrito-federal/areas-do-jardim-botanico-e-santa-maria-ficam-sem-energia-nesta-quinta-feira",
-    "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-tem-817-vagas-de-emprego-e-salarios-de-ate-r-3-mil"
+    "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-tem-817-vagas-de-emprego-e-salarios-de-ate-r-3-mil",
+    "https://www.metropoles.com/distrito-federal/ceilandia-tera-festival-de-natal-gratuito-com-shows-neste-fim-de-semana",
+    "https://www.metropoles.com/distrito-federal/chuvas-e-ventos-fortes-provocam-queda-de-arvores-e-alagamentos-no-df"
   ]
 }
