@@ -2,9 +2,89 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1591,
-  "ultimaAtualizacao": "2026-12-16T22:06:55.171Z",
+  "total": 1599,
+  "ultimaAtualizacao": "2026-12-17T14:16:40.724Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/empresario-de-sp-faturou-com-eventos-do-gdf-que-nunca-executou-diz-mp",
+      "titulo": "Empresário de SP faturou com eventos do GDF que “nunca executou”, diz MP",
+      "data": "2026-12-17T13:30:51.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Investigação aponta que a M/Checon recebeu R$ 51,3 milhões do governo do DF entre 2024 e 2026 e repassou os serviços a outras empresas",
+      "imagem": "https://images.metroimg.com/2026/12/marcelo-chacon.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/entenda-como-funcionava-esquema-de-suposta-fraude-em-eventos-do-gdf",
+      "titulo": "Entenda como funcionava esquema de suposta fraude em eventos do GDF",
+      "data": "2026-12-17T11:55:37.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Empresa de cenografia de SP teria recebido R$ 51,3 milhões, mas serviços seriam executados por outras empresas ou não teriam sido realizados",
+      "imagem": "https://images.metroimg.com/2026/12/festa-fo-morango.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/mpdft-faz-operacao-contra-suposta-fraude-de-r-513-milhoes-em-eventos-gdf",
+      "titulo": "Empresário de SP é alvo de operação por suposta fraude em eventos do GDF",
+      "data": "2026-12-17T11:10:02.000Z",
+      "categorias": [
+        "Mirelle Pinheiro"
+      ],
+      "resumo": "Operação Calígula cumpre 37 mandados de busca em Brasília, São Paulo, Barueri, Osasco, Fortaleza e Rio de Janeiro",
+      "imagem": "https://images.metroimg.com/2026/12/marcelo-checon.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/entorno/prf-apreende-meia-tonelada-de-cocaina-escondida-em-carga-de-minerio-em-go",
+      "titulo": "PRF apreende meia tonelada de cocaína escondida em carga de minério em GO",
+      "data": "2026-12-17T10:55:47.000Z",
+      "categorias": [
+        "Entorno e Goiás"
+      ],
+      "resumo": "Droga foi encontrada com auxílio de cães farejadores durante fiscalização na BR-153, em Uruaçu. Homem, de 37 anos, foi preso em flagrante",
+      "imagem": "https://images.metroimg.com/2026/12/prf-go-apreensao-cocaina.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/funap-pagamento-de-bolsa-de-reeducandos-esta-atrasado-ha-mais-de-15-dias",
+      "titulo": "Funap: pagamento de bolsa de reeducandos está atrasado há mais de 15 dias",
+      "data": "2026-12-17T10:24:43.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Reeducandos também denunciam atrasos no pagamento do vale-transporte; Funap afirma que busca assegurar pagamento no menor prazo possível",
+      "imagem": "https://images.metroimg.com/2026/12/funap-atraso-pagamentos.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/quina-tres-apostas-do-df-acertam-a-quadra-e-levam-r-73-mil",
+      "titulo": "Quina: três apostas do DF acertam a quadra e levam R$ 7,3 mil",
+      "data": "2026-12-17T10:02:54.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Jogos registrados em Ceilândia, Gama e Nova Colina acertaram quatro dezenas. Prêmio principal acumulou e chegou a R$ 19 milhões",
+      "imagem": "https://images.metroimg.com/2025/06/23124257/quina-3.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/areas-do-jardim-botanico-e-santa-maria-ficam-sem-energia-nesta-quinta-feira",
+      "titulo": "Áreas do Jardim Botânico e Santa Maria ficam sem energia nesta quinta-feira",
+      "data": "2026-12-17T08:52:08.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Segundo a Neoenergia, a interrupção será das 10h às 16h para melhoria e modernização da rede elétrica; confira as localidades",
+      "imagem": "https://images.metroimg.com/2025/11/24073740/Regioes-DF-sem-energia.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-tem-817-vagas-de-emprego-e-salarios-de-ate-r-3-mil",
+      "titulo": "Agências do trabalhador têm 817 vagas de emprego e salários de até R$ 3 mil",
+      "data": "2026-12-17T08:42:18.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "O cargo com maior remuneração é o de funileiro soldador para atuar em Ceilândia; a outra vaga com o salário é para marceneiro, em Taguatinga",
+      "imagem": "https://images.metroimg.com/2026/08/feira-fara-selecao-on-line-de-9-mil-vagas-de-emprego.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/homem-e-preso-apos-atropelar-ciclista-e-tentar-fugir-sem-prestar-socorro",
       "titulo": "Homem é preso após atropelar ciclista e tentar fugir sem prestar socorro",
@@ -224,86 +304,6 @@
       ],
       "resumo": "Paciente desenvolveu anticorpos contra medicamento anterior e agora precisa de duas novas medicações, que custam quase R$ 50 mil por mês",
       "imagem": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-11-at-16-33-25-3x2-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/hemocentro-fara-exames-para-transplantes-de-orgaos-aos-domingos-e-feriados",
-      "titulo": "Hemocentro fará exames para transplantes de órgãos aos domingos e feriados",
-      "data": "2026-12-11T15:41:46.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Servidores passarão a ficar disponíveis aos domingos e feriados para realizar exames urgentes que dão suporte aos transplantes",
-      "imagem": "https://images.metroimg.com/2022/08/24201047/HEMOCENTRO-.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/cldf-votara-em-2o-turno-proposta-que-mantem-brb-como-banco-do-df",
-      "titulo": "CLDF marca 2º turno de proposta que mantém BRB como banco do DF para 23/12",
-      "data": "2026-12-11T13:58:39.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Proposta foi aprovada em primeiro turno, na última quarta-feira (9/12), na CLDF com 17 votos favoráveis e sete contrários",
-      "imagem": "https://images.metroimg.com/2026/11/121126-ie-sessoes-da-cldf-as-quintas-feiras-esvaziadas-dia-12009.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/escolas-tecnicas-do-df-abrem-inscricoes-para-cursos-gratuitos-na-2a-feira",
-      "titulo": "Cursos gratuitos: escolas técnicas do DF abrem inscrições na segunda-feira",
-      "data": "2026-12-11T13:42:55.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Interessados poderão se inscrever entre 14 e 18 de dezembro, pelo telefone 156; seleção oferece cursos em nove regiões administrativas",
-      "imagem": "https://images.metroimg.com/2026/03/FOTO-5-9.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/der-df-suspende-cnhs-de-68-motoristas-por-infracoes-gravissimas-veja-lista",
-      "titulo": "DER-DF suspende CNHs de 68 motoristas por infrações gravíssimas. Veja lista",
-      "data": "2026-12-11T12:19:28.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Lista publicada reúne condutores punidos por dirigir alcoolizados, recusar bafômetro, fazer manobras perigosas e excesso de velocidade",
-      "imagem": "https://images.metroimg.com/2026/11/detran-suspende-cnhs.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/mpdft-da-15-dias-para-anvisa-explicar-regras-sobre-canetas-emagrecedoras",
-      "titulo": "MPDFT dá 15 dias para Anvisa explicar regras sobre canetas emagrecedoras",
-      "data": "2026-12-11T11:20:43.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Órgão quer esclarecimentos sobre exigências para manipulação e importação de medicamentos à base de semaglutida e tirzepatida",
-      "imagem": "https://images.metroimg.com/2025/11/26184642/OZEM-CAPA.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/mulher-que-foi-morta-pelo-filho-no-lago-norte-sera-cremada-nesta-6a-feira",
-      "titulo": "Mulher que foi morta pelo filho no Lago Norte será cremada nesta 6ª feira",
-      "data": "2026-12-11T10:40:23.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Irani Pereira da Silva, de 58 anos, foi morta a facadas pelo filho, João Pedro, de 23 anos, no Condomínio Privê Lago Norte no fim de semana",
-      "imagem": "https://images.metroimg.com/2026/12/irani-silva-feminicidio-lago-norte-2.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/gdf-aprova-parcelamento-de-solo-de-residencial-no-setor-habitacional-tororo",
-      "titulo": "GDF aprova parcelamento de solo de residencial no Setor Habitacional Tororó",
-      "data": "2026-12-11T10:18:43.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Parcelamento do solo do Residencial Canaã foi autorizado por decreto publicado no Diário Oficial do DF na quinta-feira (10/12)",
-      "imagem": "https://images.metroimg.com/2026/04/palacio-do-buriti-.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/fim-de-semana-no-df-tera-chuva-e-trovoadas-veja-previsao",
-      "titulo": "Fim de semana no DF terá chuva e trovoadas; veja previsão",
-      "data": "2026-12-11T09:50:25.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Inmet prevê pancadas de chuva isoladas no domingo (13/12) no DF, com temperaturas que podem chegar a 34°C",
-      "imagem": "https://images.metroimg.com/2026/05/chuva-df-domingo-11.jpeg"
     }
   ],
   "materiasVistas": [
@@ -419,6 +419,14 @@
     "https://www.metropoles.com/distrito-federal/regiao-do-recanto-das-emas-fica-por-6-horas-sem-energia-nesta-quarta-feira",
     "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-oferecem-838-vagas-de-emprego-nesta-quarta-feira",
     "https://www.metropoles.com/distrito-federal/ginecologista-estuprava-vitimas-durante-consultas-para-colocacao-de-diu",
-    "https://www.metropoles.com/distrito-federal/homem-e-preso-apos-atropelar-ciclista-e-tentar-fugir-sem-prestar-socorro"
+    "https://www.metropoles.com/distrito-federal/homem-e-preso-apos-atropelar-ciclista-e-tentar-fugir-sem-prestar-socorro",
+    "https://www.metropoles.com/distrito-federal/empresario-de-sp-faturou-com-eventos-do-gdf-que-nunca-executou-diz-mp",
+    "https://www.metropoles.com/distrito-federal/entenda-como-funcionava-esquema-de-suposta-fraude-em-eventos-do-gdf",
+    "https://www.metropoles.com/colunas/mirelle-pinheiro/mpdft-faz-operacao-contra-suposta-fraude-de-r-513-milhoes-em-eventos-gdf",
+    "https://www.metropoles.com/distrito-federal/entorno/prf-apreende-meia-tonelada-de-cocaina-escondida-em-carga-de-minerio-em-go",
+    "https://www.metropoles.com/distrito-federal/funap-pagamento-de-bolsa-de-reeducandos-esta-atrasado-ha-mais-de-15-dias",
+    "https://www.metropoles.com/distrito-federal/quina-tres-apostas-do-df-acertam-a-quadra-e-levam-r-73-mil",
+    "https://www.metropoles.com/distrito-federal/areas-do-jardim-botanico-e-santa-maria-ficam-sem-energia-nesta-quinta-feira",
+    "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-tem-817-vagas-de-emprego-e-salarios-de-ate-r-3-mil"
   ]
 }
