@@ -2,9 +2,69 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1601,
-  "ultimaAtualizacao": "2026-12-17T22:02:01.813Z",
+  "total": 1607,
+  "ultimaAtualizacao": "2026-12-18T14:15:02.827Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/cldf-derruba-vetos-e-promulga-leis-sobre-educacao-assistencia-e-saneamento",
+      "titulo": "CLDF derruba vetos e promulga leis sobre educação, assistência e saneamento",
+      "data": "2026-12-18T12:33:49.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Entre as medidas estão a ampliação do Passe Livre Estudantil e a distribuição gratuita de pão e leite para famílias de baixa renda",
+      "imagem": "https://images.metroimg.com/2026/03/Fachada-da-CLDF-durante-a-ultima-sessao-ordinaria-do-ano-antes-do-recesso-parlamentar-CLDF-4.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/gdf-anuncia-licitacao-de-r-6-milhoes-para-construcao-de-centros-culturais",
+      "titulo": "GDF anuncia licitação de R$ 6 milhões para construção de centros culturais",
+      "data": "2026-12-18T12:09:48.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Centros de Artes e Esportes Unificados serão construídos em três RAs. Empresas interessadas podem enviar propostas até 13 de janeiro",
+      "imagem": "https://images.metroimg.com/2026/12/centro-cultural-df.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/lei-cria-ficha-suja-para-pessoas-punidas-por-maus-tratos-a-animais-no-df",
+      "titulo": "Lei cria “ficha suja” para pessoas punidas por maus-tratos a animais no DF",
+      "data": "2026-12-18T11:19:40.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Pessoas que constarem no cadastro ficarão impedidas de ter animais sob sua responsabilidade. Medida entra em vigor em 90 dias",
+      "imagem": "https://images.metroimg.com/2022/02/04214039/galeria-3-abandono-5.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/df-tem-alerta-de-tempestade-com-ventos-intensos-e-granizo-nesta-sexta-feira",
+      "titulo": "DF tem alerta de tempestade com ventos intensos e granizo nesta sexta-feira",
+      "data": "2026-12-18T09:43:15.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Inmet emitiu dois alertas de tempestade válidos até as 23h59; entre quinta e sexta, o CBMDF atendeu 48 ocorrências em decorrência das chuvas",
+      "imagem": "https://images.metroimg.com/2026/11/chuva-df.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-45-mil-df-encerra-semana-com-692-vagas-de-emprego",
+      "titulo": "Com salários de até R$ 4,5 mil, DF encerra semana com 692 vagas de emprego",
+      "data": "2026-12-18T08:48:03.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "A maior remuneração é para o cargo de mecânico de motor a diesel, com uma vaga para atuar no Setor Habitacional Vicente Pires (DF)",
+      "imagem": "https://images.metroimg.com/2026/08/feira-fara-selecao-on-line-de-9-mil-vagas-de-emprego.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/areas-de-taguatinga-e-itapoa-ficam-sem-energia-nesta-sexta-feira-18-12",
+      "titulo": "Áreas de Taguatinga e Itapoã ficam sem energia nesta sexta-feira (18/12)",
+      "data": "2026-12-18T08:22:29.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "As interrupções de energia serão das 10h às 16h para a realização de serviços de melhoria e modernização da rede elétrica",
+      "imagem": "https://images.metroimg.com/2026/01/quatro-regioes-sem-energia-DF.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/ceilandia-tera-festival-de-natal-gratuito-com-shows-neste-fim-de-semana",
       "titulo": "Ceilândia terá festival de Natal gratuito com shows neste fim de semana",
@@ -244,66 +304,6 @@
       ],
       "resumo": "Segundo a Neoenergia, a interrupção ocorre das 10h às 16h para realização de serviços de melhoria e modernização da rede elétrica",
       "imagem": "https://images.metroimg.com/2f2be2f6-manutencao-energia-neonergia.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/na-mira/ministerio-publico-denuncia-ex-de-universitaria-por-agressao-e-ameaca-no-df",
-      "titulo": "Ministério Público denuncia ex de universitária por agressão e ameaça no DF",
-      "data": "2026-12-14T16:58:37.000Z",
-      "categorias": [
-        "Na Mira"
-      ],
-      "resumo": "MPDFT também arquivou parcialmente a investigação sobre suspeitas de estupro e cárcere privado contra a universitária",
-      "imagem": "https://images.metroimg.com/2025/03/07123404/violencia-domestica-dia-da-mulher.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/entorno/motociclista-fica-ferido-e-e-levado-ao-hospital-apos-acidente-na-df-290",
-      "titulo": "Motociclista fica ferido e é levado ao hospital após acidente na DF-290",
-      "data": "2026-12-14T12:29:11.000Z",
-      "categorias": [
-        "Entorno e Goiás"
-      ],
-      "resumo": "Acidente ocorreu na madrugada desta segunda-feira (14/12), no sentido Céu Azul (GO). Motorista do carro abandonou o veículo e fugiu do local",
-      "imagem": "https://images.metroimg.com/2024/11/20072952/Sirene-de-policia-2.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/gdf-sanciona-lei-que-muda-regras-de-uso-e-ocupacao-do-solo-no-park-way",
-      "titulo": "GDF sanciona lei que muda regras de uso e ocupação do solo no Park Way",
-      "data": "2026-12-14T11:05:56.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Donos de imóveis afetados pelas alterações terão prazo de um ano para optar por continuar seguindo os parâmetros urbanísticos anteriores",
-      "imagem": "https://images.metroimg.com/2026/12/park-way.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/com-temperaturas-de-ate-30c-df-tera-semana-de-chuva-e-trovoadas-isoladas",
-      "titulo": "Com temperaturas de até 30°C, DF terá semana de chuva e trovoadas isoladas",
-      "data": "2026-12-14T10:38:36.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Previsão do Inmet indica pancadas de chuva ao longo da semana, com umidade relativa do ar que pode chegar a 100%",
-      "imagem": "https://images.metroimg.com/2026/05/chuva-df-domingo-11.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-32-mil-df-inicia-semana-com-963-vagas-de-emprego",
-      "titulo": "Com salários de até R$ 3,2 mil, DF inicia semana com 963 vagas de emprego",
-      "data": "2026-12-14T09:51:06.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "As oportunidades, com salário de R$ 3,2 mil, são para os cargos de encarregado de obras e encarregado eletricista de instalações, na Asa Sul",
-      "imagem": "https://images.metroimg.com/2026/08/feira-fara-selecao-on-line-de-9-mil-vagas-de-emprego.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/falha-na-sinalizacao-interrompe-trens-do-metro-na-estacao-de-aguas-claras",
-      "titulo": "Falha na sinalização interrompe trens do Metrô na estação de Águas Claras",
-      "data": "2026-12-14T09:38:31.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Problema foi registrado na manhã desta segunda-feira (14/12) e provocou a interrupção do serviço por cerca de 13 minutos",
-      "imagem": "https://images.metroimg.com/2026/07/metro-df-fechado-7.png"
     }
   ],
   "materiasVistas": [
@@ -429,6 +429,12 @@
     "https://www.metropoles.com/distrito-federal/areas-do-jardim-botanico-e-santa-maria-ficam-sem-energia-nesta-quinta-feira",
     "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-tem-817-vagas-de-emprego-e-salarios-de-ate-r-3-mil",
     "https://www.metropoles.com/distrito-federal/ceilandia-tera-festival-de-natal-gratuito-com-shows-neste-fim-de-semana",
-    "https://www.metropoles.com/distrito-federal/chuvas-e-ventos-fortes-provocam-queda-de-arvores-e-alagamentos-no-df"
+    "https://www.metropoles.com/distrito-federal/chuvas-e-ventos-fortes-provocam-queda-de-arvores-e-alagamentos-no-df",
+    "https://www.metropoles.com/distrito-federal/cldf-derruba-vetos-e-promulga-leis-sobre-educacao-assistencia-e-saneamento",
+    "https://www.metropoles.com/distrito-federal/gdf-anuncia-licitacao-de-r-6-milhoes-para-construcao-de-centros-culturais",
+    "https://www.metropoles.com/distrito-federal/lei-cria-ficha-suja-para-pessoas-punidas-por-maus-tratos-a-animais-no-df",
+    "https://www.metropoles.com/distrito-federal/df-tem-alerta-de-tempestade-com-ventos-intensos-e-granizo-nesta-sexta-feira",
+    "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-45-mil-df-encerra-semana-com-692-vagas-de-emprego",
+    "https://www.metropoles.com/distrito-federal/areas-de-taguatinga-e-itapoa-ficam-sem-energia-nesta-sexta-feira-18-12"
   ]
 }
