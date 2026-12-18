@@ -2,9 +2,19 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1607,
-  "ultimaAtualizacao": "2026-12-18T14:15:02.827Z",
+  "total": 1608,
+  "ultimaAtualizacao": "2026-12-18T21:59:26.633Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/muro-de-escola-tecnica-em-aguas-claras-desaba-apos-fortes-chuvas-no-df",
+      "titulo": "Muro de escola técnica em Águas Claras desaba após fortes chuvas no DF",
+      "data": "2026-12-18T16:38:27.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Segundo a Secretaria de Educação do DF, ninguém ficou ferido e as aulas seguem normalmente na unidade escolar",
+      "imagem": "https://images.metroimg.com/2026/12/escola-tecnica-do-df.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/cldf-derruba-vetos-e-promulga-leis-sobre-educacao-assistencia-e-saneamento",
       "titulo": "CLDF derruba vetos e promulga leis sobre educação, assistência e saneamento",
@@ -294,16 +304,6 @@
       ],
       "resumo": "O cargo com o maior número de vagas é a de operador de caixa, com 115 oportunidades em diversas regiões do DF",
       "imagem": "https://images.metroimg.com/2026/08/desemprego-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/areas-de-ceilandia-e-arniqueira-ficam-sem-energia-nesta-terca-feira-15-12",
-      "titulo": "Áreas de Ceilândia e Arniqueira ficam sem energia nesta terça-feira (15/12)",
-      "data": "2026-12-15T09:16:58.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Segundo a Neoenergia, a interrupção ocorre das 10h às 16h para realização de serviços de melhoria e modernização da rede elétrica",
-      "imagem": "https://images.metroimg.com/2f2be2f6-manutencao-energia-neonergia.jpeg"
     }
   ],
   "materiasVistas": [
@@ -435,6 +435,7 @@
     "https://www.metropoles.com/distrito-federal/lei-cria-ficha-suja-para-pessoas-punidas-por-maus-tratos-a-animais-no-df",
     "https://www.metropoles.com/distrito-federal/df-tem-alerta-de-tempestade-com-ventos-intensos-e-granizo-nesta-sexta-feira",
     "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-45-mil-df-encerra-semana-com-692-vagas-de-emprego",
-    "https://www.metropoles.com/distrito-federal/areas-de-taguatinga-e-itapoa-ficam-sem-energia-nesta-sexta-feira-18-12"
+    "https://www.metropoles.com/distrito-federal/areas-de-taguatinga-e-itapoa-ficam-sem-energia-nesta-sexta-feira-18-12",
+    "https://www.metropoles.com/distrito-federal/muro-de-escola-tecnica-em-aguas-claras-desaba-apos-fortes-chuvas-no-df"
   ]
 }
