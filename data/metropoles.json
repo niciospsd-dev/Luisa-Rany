@@ -2,9 +2,19 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1608,
-  "ultimaAtualizacao": "2026-12-18T21:59:26.633Z",
+  "total": 1609,
+  "ultimaAtualizacao": "2026-12-26T14:00:40.589Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/apadrinhamento-afetivo-transforma-vida-de-jovens-que-vivem-em-abrigos",
+      "titulo": "Apadrinhamento afetivo transforma vida de jovens que vivem em abrigos",
+      "data": "2026-12-26T07:06:27.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Programa aproxima crianças e adolescentes acolhidos de padrinhos voluntários que oferecem afeto e se tornam rede de apoio fundamental",
+      "imagem": "https://images.metroimg.com/2026/12/apadrinhamento-afetivo.jpeg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/muro-de-escola-tecnica-em-aguas-claras-desaba-apos-fortes-chuvas-no-df",
       "titulo": "Muro de escola técnica em Águas Claras desaba após fortes chuvas no DF",
@@ -294,16 +304,6 @@
       ],
       "resumo": "Acidente aconteceu na manhã desta terça-feira (15/12) no sentido do Aeroporto de Brasília. Segundo o CBMDF, duas faixas foram interditadas",
       "imagem": "https://images.metroimg.com/2026/12/acidente-transito-eixao-sul.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-35-mil-df-tem-mais-de-800-vagas-de-emprego",
-      "titulo": "Com salários de até R$ 3,5 mil, DF tem mais de 800 vagas de emprego",
-      "data": "2026-12-15T09:27:27.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "O cargo com o maior número de vagas é a de operador de caixa, com 115 oportunidades em diversas regiões do DF",
-      "imagem": "https://images.metroimg.com/2026/08/desemprego-1.jpg"
     }
   ],
   "materiasVistas": [
@@ -436,6 +436,7 @@
     "https://www.metropoles.com/distrito-federal/df-tem-alerta-de-tempestade-com-ventos-intensos-e-granizo-nesta-sexta-feira",
     "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-45-mil-df-encerra-semana-com-692-vagas-de-emprego",
     "https://www.metropoles.com/distrito-federal/areas-de-taguatinga-e-itapoa-ficam-sem-energia-nesta-sexta-feira-18-12",
-    "https://www.metropoles.com/distrito-federal/muro-de-escola-tecnica-em-aguas-claras-desaba-apos-fortes-chuvas-no-df"
+    "https://www.metropoles.com/distrito-federal/muro-de-escola-tecnica-em-aguas-claras-desaba-apos-fortes-chuvas-no-df",
+    "https://www.metropoles.com/distrito-federal/apadrinhamento-afetivo-transforma-vida-de-jovens-que-vivem-em-abrigos"
   ]
 }
