@@ -2,9 +2,49 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1615,
-  "ultimaAtualizacao": "2026-12-28T14:25:25.861Z",
+  "total": 1619,
+  "ultimaAtualizacao": "2026-12-28T22:05:50.238Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/operacao-petardo-bolsa-deixada-na-esplanada-tinha-apenas-objetos-pessoais",
+      "titulo": "Operação Petardo: bolsa deixada na Esplanada tinha apenas objetos pessoais",
+      "data": "2026-12-28T16:53:41.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Operação Petardo foi deflagrada após uma mochila suspeita ser deixada próxima ao Bloco O da Esplanada dos Ministérios, na manhã desta 2ª",
+      "imagem": "https://images.metroimg.com/2026/12/mochila-esplanada.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/esplanada-dos-ministerios-e-interditada-para-averiguar-mochila-suspeita",
+      "titulo": "Esplanada dos Ministérios é interditada para averiguar mochila suspeita",
+      "data": "2026-12-28T16:12:56.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "A via N1 nas proximidades do Ministério da Saúde foi interditada até a conclusão da operação que investiga o artefato abandonado",
+      "imagem": "https://images.metroimg.com/2026/12/operacao-petardo-no-ministerio-da-saude-4.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/manifestantes-fazem-ato-em-brasilia-contra-ataque-dos-eua-a-cuba",
+      "titulo": "Manifestantes fazem ato em Brasília contra ataque dos EUA a Cuba",
+      "data": "2026-12-28T15:49:18.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Ato foi realizado em frente à Embaixada dos Estados Unidos após Donald Trump anunciar uma ação militar contra Cuba",
+      "imagem": "https://images.metroimg.com/2026/12/manifestacao-cuba-embaixada-eua-4.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/bolsa-deixada-na-esplanada-dos-ministerios-aciona-operacao-antibomba-da-pm",
+      "titulo": "Bolsa deixada na Esplanada dos Ministérios aciona operação antibomba da PM",
+      "data": "2026-12-28T15:21:42.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Forças de Segurança acionaram a Operação Petardo na manhã desta segunda-feira após uma mochila ser localizada no Bloco O da Esplanada",
+      "imagem": "https://images.metroimg.com/2026/12/petardo-bloco-o-1.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/entorno/cantor-guilherme-da-dupla-com-santiago-e-atacado-por-escorpiao-em-go",
       "titulo": "Cantor Guilherme, da dupla com Santiago, é atacado por escorpião em GO",
@@ -264,46 +304,6 @@
       ],
       "resumo": "Sindicato afirma que benefício de cinco dias continua garantido por norma interna da Polícia Civil, apesar de decisão do TJDFT",
       "imagem": "https://images.metroimg.com/2026/12/WhatsApp-Image-2022-11-21-at-10.29.10.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/dpdf-abre-inscricoes-para-advogados-voluntarios-em-assistencia-juridica",
-      "titulo": "DPDF abre inscrições para advogados voluntários em assistência jurídica",
-      "data": "2026-12-16T11:49:30.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Iniciativa seleciona advogados para elaborar petições na área de Direito de Família e oferece ajuda de custo de R$ 80 por dia de atuação",
-      "imagem": "https://images.metroimg.com/2026/12/DPDF-mulheres-terao-acesso-a-mamografias-DIU-exames.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/cerimonia-de-diplomacao-altera-transito-no-eixo-monumental-nesta-6a-feira",
-      "titulo": "Cerimônia de diplomação altera trânsito no Eixo Monumental nesta 6ª feira",
-      "data": "2026-12-16T10:52:39.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Intervenções serão realizadas nas proximidades do Centro de Convenções Ulysses Guimarães. Mudanças começam na noite desta quinta-feira",
-      "imagem": "https://images.metroimg.com/2026/12/alteracao-transito-detran-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/dpu-abre-inscricoes-para-residencia-juridica-com-bolsa-de-r-3-mil-no-df",
-      "titulo": "DPU abre inscrições para residência jurídica com bolsa de R$ 3 mil no DF",
-      "data": "2026-12-16T10:31:41.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "São duas vagas para bacharéis em direito matriculados em cursos de pós-graduação. Inscrições vão até quinta-feira (17/12)",
-      "imagem": "https://images.metroimg.com/2024/08/07145049/FOTO-DPU.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/regiao-do-recanto-das-emas-fica-por-6-horas-sem-energia-nesta-quarta-feira",
-      "titulo": "Região do Recanto das Emas fica por 6 horas sem energia nesta quarta-feira",
-      "data": "2026-12-16T09:46:20.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Segundo a Neoenergia, a interrupção ocorrerá das 10h às 16h para realização de serviços de melhoria e modernização da rede elétrica",
-      "imagem": "https://images.metroimg.com/2025/09/16210904/Distribuicao.-Foto-Neoenergia-4.jpg"
     }
   ],
   "materiasVistas": [
@@ -443,6 +443,10 @@
     "https://www.metropoles.com/distrito-federal/entorno/mae-e-filhos-de-4-e-8-anos-sofrem-acidente-apos-carro-bater-em-onibus-em-go",
     "https://www.metropoles.com/distrito-federal/acidente-entre-3-veiculos-interdita-faixa-na-br-020-apos-vazamento-de-oleo",
     "https://www.metropoles.com/distrito-federal/alerta-vermelho-ultima-semana-de-2026-tera-calorao-e-baixa-umidade-no-df",
-    "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-45-mil-df-inicia-a-semana-com-426-vagas-de-emprego"
+    "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-45-mil-df-inicia-a-semana-com-426-vagas-de-emprego",
+    "https://www.metropoles.com/distrito-federal/operacao-petardo-bolsa-deixada-na-esplanada-tinha-apenas-objetos-pessoais",
+    "https://www.metropoles.com/distrito-federal/esplanada-dos-ministerios-e-interditada-para-averiguar-mochila-suspeita",
+    "https://www.metropoles.com/distrito-federal/manifestantes-fazem-ato-em-brasilia-contra-ataque-dos-eua-a-cuba",
+    "https://www.metropoles.com/distrito-federal/bolsa-deixada-na-esplanada-dos-ministerios-aciona-operacao-antibomba-da-pm"
   ]
 }
