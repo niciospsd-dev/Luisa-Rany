@@ -2,9 +2,69 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1609,
-  "ultimaAtualizacao": "2026-12-26T14:00:40.589Z",
+  "total": 1615,
+  "ultimaAtualizacao": "2026-12-28T14:25:25.861Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/entorno/cantor-guilherme-da-dupla-com-santiago-e-atacado-por-escorpiao-em-go",
+      "titulo": "Cantor Guilherme, da dupla com Santiago, é atacado por escorpião em GO",
+      "data": "2026-12-28T13:23:02.000Z",
+      "categorias": [
+        "Entorno e Goiás"
+      ],
+      "resumo": "Cantor sertanejo foi picado por um escorpião enquanto tomava banho e precisou receber atendimento médico em Santa Cruz de Goiás",
+      "imagem": "https://images.metroimg.com/2026/12/cantor-sertanejo-guilherme.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/pt-divulga-locais-de-estacionamento-de-caravanas-na-posse-de-lula",
+      "titulo": "PT divulga locais de estacionamento de caravanas na posse de Lula",
+      "data": "2026-12-28T12:49:58.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Estacionamentos terão capacidade estimada para 1.690 ônibus e 25 motorhomes. Posse presidencial será realizada em 5 de janeiro",
+      "imagem": "https://images.metroimg.com/2026/09/lula-posse-2022-2.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/entorno/mae-e-filhos-de-4-e-8-anos-sofrem-acidente-apos-carro-bater-em-onibus-em-go",
+      "titulo": "Mãe e filhos de 4 e 8 anos sofrem acidente após carro bater em ônibus em GO",
+      "data": "2026-12-28T12:15:22.000Z",
+      "categorias": [
+        "Entorno e Goiás"
+      ],
+      "resumo": "A vítima, de 31 anos, foi encaminhada ao hospital de Porangatu. As duas crianças, de 4 e 8 anos, que estavam no carro não se feriram",
+      "imagem": "https://images.metroimg.com/2026/12/acidente-carro-onibus-br-153-4.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/acidente-entre-3-veiculos-interdita-faixa-na-br-020-apos-vazamento-de-oleo",
+      "titulo": "Acidente entre 3 veículos interdita faixa na BR-020 após vazamento de óleo",
+      "data": "2026-12-28T11:19:28.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Colisão ocorreu na madrugada desta segunda-feira (28/12), no sentido Formosa (GO). Não houve registro de feridos",
+      "imagem": "https://images.metroimg.com/2026/12/acidente-de-transito-br-020-3.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/alerta-vermelho-ultima-semana-de-2026-tera-calorao-e-baixa-umidade-no-df",
+      "titulo": "Alerta vermelho: última semana de 2026 terá calorão e baixa umidade no DF",
+      "data": "2026-12-28T11:07:44.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Inmet emitiu alerta de grande perigo para onda de calor. Temperaturas devem chegar aos 33°C e umidade pode cair a 20%",
+      "imagem": "https://images.metroimg.com/2026/12/calor-e-baixa-umidade-na-zona-central-de-brasilia-df-metropoles-6-scaled.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-45-mil-df-inicia-a-semana-com-426-vagas-de-emprego",
+      "titulo": "Com salários de até R$ 4,5 mil, DF inicia a semana com 426 vagas de emprego",
+      "data": "2026-12-28T10:33:25.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "As oportunidades contemplam diferentes níveis de escolaridade e incluem funções que não exigem experiência profissional",
+      "imagem": "https://images.metroimg.com/2026/08/desemprego-1-1.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/apadrinhamento-afetivo-transforma-vida-de-jovens-que-vivem-em-abrigos",
       "titulo": "Apadrinhamento afetivo transforma vida de jovens que vivem em abrigos",
@@ -244,66 +304,6 @@
       ],
       "resumo": "Segundo a Neoenergia, a interrupção ocorrerá das 10h às 16h para realização de serviços de melhoria e modernização da rede elétrica",
       "imagem": "https://images.metroimg.com/2025/09/16210904/Distribuicao.-Foto-Neoenergia-4.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-oferecem-838-vagas-de-emprego-nesta-quarta-feira",
-      "titulo": "Agências do trabalhador oferecem 838 vagas de emprego nesta quarta-feira",
-      "data": "2026-12-16T09:42:56.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "A vaga com maior salário é para serralheiro, com três oportunidades no Guará II (DF) e remuneração de R$ 3,5 mil",
-      "imagem": "https://images.metroimg.com/2026/08/desemprego-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/ginecologista-estuprava-vitimas-durante-consultas-para-colocacao-de-diu",
-      "titulo": "Ginecologista estuprava vítimas durante consultas para colocação de DIU",
-      "data": "2026-12-16T08:25:26.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Hector Javier Lozano Galindo, 58 anos, é condenado por estuprar pacientes durante consultas. Nessa terça, o registro dele foi cassado",
-      "imagem": "https://images.metroimg.com/2026/12/hector-javier-lozan-2.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/registro-cassado-quem-e-o-ginecologista-que-estuprava-mulheres-em-consulta",
-      "titulo": "Registro cassado: quem é o ginecologista que estuprava mulheres em consulta",
-      "data": "2026-12-15T12:54:48.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Hector Javier Lozano Galindo teve o registro profissional cassado pelo CRM-DF. Ele foi condenado por violação sexual mediante fraude",
-      "imagem": "https://images.metroimg.com/2026/12/hector-javier-lozan.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/ginecologista-que-estuprava-mulheres-durante-consultas-tem-registro-cassado",
-      "titulo": "Ginecologista que estuprava mulheres durante consultas tem registro cassado",
-      "data": "2026-12-15T11:36:22.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Médico foi condenado por violação sexual mediante fraude em Goiás; pacientes relataram abusos durante consultas ginecológicas",
-      "imagem": "https://images.metroimg.com/2026/12/hector-javier-lozan.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/moradores-do-grande-colorado-passam-a-noite-sem-energia-apos-temporal",
-      "titulo": "Moradores do Grande Colorado passam a noite sem energia após temporal",
-      "data": "2026-12-15T10:13:52.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Queda de árvore sobre a rede elétrica interrompeu no fornecimento de energia após as fortes chuvas. São cerca de 12 horas sem energia",
-      "imagem": "https://images.metroimg.com/2026/12/chuvas-fortes-grande-colorado.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/homem-e-levado-ao-hospital-apos-carro-bater-em-poste-no-eixao-sul",
-      "titulo": "Homem é atendido pelo Corpo de Bombeiros após carro derrubar poste no Eixão",
-      "data": "2026-12-15T09:40:55.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Acidente aconteceu na manhã desta terça-feira (15/12) no sentido do Aeroporto de Brasília. Segundo o CBMDF, duas faixas foram interditadas",
-      "imagem": "https://images.metroimg.com/2026/12/acidente-transito-eixao-sul.jpg"
     }
   ],
   "materiasVistas": [
@@ -437,6 +437,12 @@
     "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-45-mil-df-encerra-semana-com-692-vagas-de-emprego",
     "https://www.metropoles.com/distrito-federal/areas-de-taguatinga-e-itapoa-ficam-sem-energia-nesta-sexta-feira-18-12",
     "https://www.metropoles.com/distrito-federal/muro-de-escola-tecnica-em-aguas-claras-desaba-apos-fortes-chuvas-no-df",
-    "https://www.metropoles.com/distrito-federal/apadrinhamento-afetivo-transforma-vida-de-jovens-que-vivem-em-abrigos"
+    "https://www.metropoles.com/distrito-federal/apadrinhamento-afetivo-transforma-vida-de-jovens-que-vivem-em-abrigos",
+    "https://www.metropoles.com/distrito-federal/entorno/cantor-guilherme-da-dupla-com-santiago-e-atacado-por-escorpiao-em-go",
+    "https://www.metropoles.com/distrito-federal/pt-divulga-locais-de-estacionamento-de-caravanas-na-posse-de-lula",
+    "https://www.metropoles.com/distrito-federal/entorno/mae-e-filhos-de-4-e-8-anos-sofrem-acidente-apos-carro-bater-em-onibus-em-go",
+    "https://www.metropoles.com/distrito-federal/acidente-entre-3-veiculos-interdita-faixa-na-br-020-apos-vazamento-de-oleo",
+    "https://www.metropoles.com/distrito-federal/alerta-vermelho-ultima-semana-de-2026-tera-calorao-e-baixa-umidade-no-df",
+    "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-45-mil-df-inicia-a-semana-com-426-vagas-de-emprego"
   ]
 }
