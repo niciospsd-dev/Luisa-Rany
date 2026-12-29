@@ -2,9 +2,69 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1619,
-  "ultimaAtualizacao": "2026-12-28T22:05:50.238Z",
+  "total": 1625,
+  "ultimaAtualizacao": "2026-12-29T14:16:56.181Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/pm-que-matou-menino-de-10-anos-em-acidente-recebe-salario-de-r-98-mil",
+      "titulo": "PM que matou menino de 10 anos em acidente recebe salário de R$ 9,8 mil",
+      "data": "2026-12-29T14:14:38.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Acidente ocorreu em agosto de 2022, na Estrada Parque Núcleo Bandeirante. Carlos Roberto foi condenado a mais de três anos de detenção",
+      "imagem": "https://images.metroimg.com/2026/12/pm-carlos-roberto-carvalho-acidente.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/homem-e-levado-ao-hospital-apos-caminhonete-colidir-contra-grade-de-predio",
+      "titulo": "Homem é levado ao hospital após caminhonete colidir contra grade de prédio",
+      "data": "2026-12-29T13:29:29.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Vítima recebeu os primeiros atendimentos de uma médica que mora no prédio. O acidente ocorreu na QNL 23, em Taguatinga, nesta terça-feira",
+      "imagem": "https://images.metroimg.com/2026/12/caminhonete-bate-contra-grade-de-predio-2.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/policial-militar-e-condenado-por-morte-de-menino-de-10-anos-em-acidente",
+      "titulo": "Policial militar é condenado por morte de menino de 10 anos em acidente",
+      "data": "2026-12-29T12:33:39.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Carlos Roberto de Carvalho Neto foi condenado a três anos, três meses e 18 dias de detenção. Acidente ocorreu em agosto de 2022, na EPNB",
+      "imagem": "https://images.metroimg.com/2026/12/pm-carlos-roberto-carvalho.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/gdf-sanciona-lei-que-garante-vagas-de-estacionamento-a-pessoas-com-down",
+      "titulo": "GDF sanciona lei que garante vagas de estacionamento a pessoas com Down",
+      "data": "2026-12-29T12:03:11.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Credencial será emitida gratuitamente e poderá ficar em nome do responsável pelo transporte da pessoa com síndrome de Down",
+      "imagem": "https://images.metroimg.com/2024/03/23114141/Carros-em-estacionamento.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-oferecem-455-vagas-de-emprego-nesta-terca-feira",
+      "titulo": "Agências do trabalhador oferecem 455 vagas de emprego nesta terça-feira",
+      "data": "2026-12-29T10:39:48.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "O cargo de operador de caixa é o que tem o maior número de vagas, com 60 oportunidades na Zona Industrial do Guará",
+      "imagem": "https://images.metroimg.com/2026/08/feira-fara-selecao-on-line-de-9-mil-vagas-de-emprego.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/cubanos-que-vivem-no-df-relatam-aflicao-com-familiares-apos-ataque-dos-eua",
+      "titulo": "Cubanos que vivem no DF relatam aflição com familiares após ataque dos EUA",
+      "data": "2026-12-29T05:00:14.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Hoje residentes em Brasília, cubanos relatam preocupação com familiares, com futuro político da ilha",
+      "imagem": "https://images.metroimg.com/2026/12/manifestacao-cuba-embaixada-eua-1.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/operacao-petardo-bolsa-deixada-na-esplanada-tinha-apenas-objetos-pessoais",
       "titulo": "Operação Petardo: bolsa deixada na Esplanada tinha apenas objetos pessoais",
@@ -244,66 +304,6 @@
       ],
       "resumo": "Droga foi encontrada com auxílio de cães farejadores durante fiscalização na BR-153, em Uruaçu. Homem, de 37 anos, foi preso em flagrante",
       "imagem": "https://images.metroimg.com/2026/12/prf-go-apreensao-cocaina.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/funap-pagamento-de-bolsa-de-reeducandos-esta-atrasado-ha-mais-de-15-dias",
-      "titulo": "Funap: pagamento de bolsa de reeducandos está atrasado há mais de 15 dias",
-      "data": "2026-12-17T10:24:43.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Reeducandos também denunciam atrasos no pagamento do vale-transporte; Funap afirma que busca assegurar pagamento no menor prazo possível",
-      "imagem": "https://images.metroimg.com/2026/12/funap-atraso-pagamentos.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/quina-tres-apostas-do-df-acertam-a-quadra-e-levam-r-73-mil",
-      "titulo": "Quina: três apostas do DF acertam a quadra e levam R$ 7,3 mil",
-      "data": "2026-12-17T10:02:54.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Jogos registrados em Ceilândia, Gama e Nova Colina acertaram quatro dezenas. Prêmio principal acumulou e chegou a R$ 19 milhões",
-      "imagem": "https://images.metroimg.com/2025/06/23124257/quina-3.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/areas-do-jardim-botanico-e-santa-maria-ficam-sem-energia-nesta-quinta-feira",
-      "titulo": "Áreas do Jardim Botânico e Santa Maria ficam sem energia nesta quinta-feira",
-      "data": "2026-12-17T08:52:08.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Segundo a Neoenergia, a interrupção será das 10h às 16h para melhoria e modernização da rede elétrica; confira as localidades",
-      "imagem": "https://images.metroimg.com/2025/11/24073740/Regioes-DF-sem-energia.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-tem-817-vagas-de-emprego-e-salarios-de-ate-r-3-mil",
-      "titulo": "Agências do trabalhador têm 817 vagas de emprego e salários de até R$ 3 mil",
-      "data": "2026-12-17T08:42:18.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "O cargo com maior remuneração é o de funileiro soldador para atuar em Ceilândia; a outra vaga com o salário é para marceneiro, em Taguatinga",
-      "imagem": "https://images.metroimg.com/2026/08/feira-fara-selecao-on-line-de-9-mil-vagas-de-emprego.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/homem-e-preso-apos-atropelar-ciclista-e-tentar-fugir-sem-prestar-socorro",
-      "titulo": "Homem é preso após atropelar ciclista e tentar fugir sem prestar socorro",
-      "data": "2026-12-16T16:48:22.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Segundo a PMDF, motorista apresentava sinais de embriaguez e se recusou a fazer o teste do bafômetro; caso aconteceu em Planaltina (DF)",
-      "imagem": "https://images.metroimg.com/2026/12/motorista-sinais-embriaguez.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/sinpol-afirma-que-decisao-judicial-nao-afeta-abono-anual-de-5-dias-da-pcdf",
-      "titulo": "Sinpol-DF diz que decisão judicial não afeta abono anual de policiais civis",
-      "data": "2026-12-16T13:14:09.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Sindicato afirma que benefício de cinco dias continua garantido por norma interna da Polícia Civil, apesar de decisão do TJDFT",
-      "imagem": "https://images.metroimg.com/2026/12/WhatsApp-Image-2022-11-21-at-10.29.10.jpeg"
     }
   ],
   "materiasVistas": [
@@ -447,6 +447,12 @@
     "https://www.metropoles.com/distrito-federal/operacao-petardo-bolsa-deixada-na-esplanada-tinha-apenas-objetos-pessoais",
     "https://www.metropoles.com/distrito-federal/esplanada-dos-ministerios-e-interditada-para-averiguar-mochila-suspeita",
     "https://www.metropoles.com/distrito-federal/manifestantes-fazem-ato-em-brasilia-contra-ataque-dos-eua-a-cuba",
-    "https://www.metropoles.com/distrito-federal/bolsa-deixada-na-esplanada-dos-ministerios-aciona-operacao-antibomba-da-pm"
+    "https://www.metropoles.com/distrito-federal/bolsa-deixada-na-esplanada-dos-ministerios-aciona-operacao-antibomba-da-pm",
+    "https://www.metropoles.com/distrito-federal/pm-que-matou-menino-de-10-anos-em-acidente-recebe-salario-de-r-98-mil",
+    "https://www.metropoles.com/distrito-federal/homem-e-levado-ao-hospital-apos-caminhonete-colidir-contra-grade-de-predio",
+    "https://www.metropoles.com/distrito-federal/policial-militar-e-condenado-por-morte-de-menino-de-10-anos-em-acidente",
+    "https://www.metropoles.com/distrito-federal/gdf-sanciona-lei-que-garante-vagas-de-estacionamento-a-pessoas-com-down",
+    "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-oferecem-455-vagas-de-emprego-nesta-terca-feira",
+    "https://www.metropoles.com/distrito-federal/cubanos-que-vivem-no-df-relatam-aflicao-com-familiares-apos-ataque-dos-eua"
   ]
 }
