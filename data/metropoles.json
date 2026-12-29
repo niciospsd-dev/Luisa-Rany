@@ -2,9 +2,29 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1625,
-  "ultimaAtualizacao": "2026-12-29T14:16:56.181Z",
+  "total": 1627,
+  "ultimaAtualizacao": "2026-12-29T22:04:37.486Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/caesb-alerta-para-golpe-na-emissao-de-boletos-da-conta-de-agua-no-df",
+      "titulo": "Caesb alerta para golpe na emissão de boletos da conta de água no DF",
+      "data": "2026-12-29T17:48:35.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Criminosos utilizam sites falsos que imitam o portal oficial da Caesb para direcionar pagamentos a contas fraudulentas",
+      "imagem": "https://images.metroimg.com/2026/11/Caesb-lanca-aplicativo-para-autoatendimento1.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/secretaria-de-saude-do-df-amplia-vacinacao-contra-hpv-ate-julho-de-2027",
+      "titulo": "Secretaria de Saúde do DF amplia vacinação contra HPV até julho de 2027",
+      "data": "2026-12-29T16:14:02.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Cerca de 12 mil jovens de 15 a 19 anos ainda não foram imunizados contra o HPV no DF. Vacinação foi prorrogada até 31 de julho de 2027",
+      "imagem": "https://images.metroimg.com/2024/07/06150215/pacientes-PrEP-vacinar-HPV-DF.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/pm-que-matou-menino-de-10-anos-em-acidente-recebe-salario-de-r-98-mil",
       "titulo": "PM que matou menino de 10 anos em acidente recebe salário de R$ 9,8 mil",
@@ -284,26 +304,6 @@
       ],
       "resumo": "Empresa de cenografia de SP teria recebido R$ 51,3 milhões, mas serviços seriam executados por outras empresas ou não teriam sido realizados",
       "imagem": "https://images.metroimg.com/2026/12/festa-fo-morango.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/mpdft-faz-operacao-contra-suposta-fraude-de-r-513-milhoes-em-eventos-gdf",
-      "titulo": "Empresário de SP é alvo de operação por suposta fraude em eventos do GDF",
-      "data": "2026-12-17T11:10:02.000Z",
-      "categorias": [
-        "Mirelle Pinheiro"
-      ],
-      "resumo": "Operação Calígula cumpre 37 mandados de busca em Brasília, São Paulo, Barueri, Osasco, Fortaleza e Rio de Janeiro",
-      "imagem": "https://images.metroimg.com/2026/12/marcelo-checon.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/entorno/prf-apreende-meia-tonelada-de-cocaina-escondida-em-carga-de-minerio-em-go",
-      "titulo": "PRF apreende meia tonelada de cocaína escondida em carga de minério em GO",
-      "data": "2026-12-17T10:55:47.000Z",
-      "categorias": [
-        "Entorno e Goiás"
-      ],
-      "resumo": "Droga foi encontrada com auxílio de cães farejadores durante fiscalização na BR-153, em Uruaçu. Homem, de 37 anos, foi preso em flagrante",
-      "imagem": "https://images.metroimg.com/2026/12/prf-go-apreensao-cocaina.jpg"
     }
   ],
   "materiasVistas": [
@@ -453,6 +453,8 @@
     "https://www.metropoles.com/distrito-federal/policial-militar-e-condenado-por-morte-de-menino-de-10-anos-em-acidente",
     "https://www.metropoles.com/distrito-federal/gdf-sanciona-lei-que-garante-vagas-de-estacionamento-a-pessoas-com-down",
     "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-oferecem-455-vagas-de-emprego-nesta-terca-feira",
-    "https://www.metropoles.com/distrito-federal/cubanos-que-vivem-no-df-relatam-aflicao-com-familiares-apos-ataque-dos-eua"
+    "https://www.metropoles.com/distrito-federal/cubanos-que-vivem-no-df-relatam-aflicao-com-familiares-apos-ataque-dos-eua",
+    "https://www.metropoles.com/distrito-federal/caesb-alerta-para-golpe-na-emissao-de-boletos-da-conta-de-agua-no-df",
+    "https://www.metropoles.com/distrito-federal/secretaria-de-saude-do-df-amplia-vacinacao-contra-hpv-ate-julho-de-2027"
   ]
 }
