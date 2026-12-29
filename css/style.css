@@ -279,7 +279,8 @@ a { color: inherit; text-underline-offset: 0.18em; text-decoration-thickness: 1p
   pointer-events: none;
 }
 /* a seção seguinte usa a variação b: a fibra acompanha */
-#metropoles::after, .secao--citacao::after { --fibra: url("../images/rasgo-b-fibra.svg"); }
+/* a fibra no pé de cada seção acompanha o rasgo da seção seguinte (próximas: trajetória = b, destaques = b) */
+#metropoles::after { --fibra: url("../images/rasgo-b-fibra.svg"); }
 
 .secao__cabeca {
   display: flex;
@@ -469,7 +470,7 @@ a { color: inherit; text-underline-offset: 0.18em; text-decoration-thickness: 1p
   color: var(--cor-vinho);
   text-align: center;
   isolation: isolate;
-  --fibra: url("../images/rasgo-a-fibra.svg");
+  --fibra: url("../images/rasgo-b-fibra.svg");   /* a seção seguinte (Sobre & trajetória) usa o rasgo b */
 }
 
 .abertura__conteudo { display: flex; flex-direction: column; align-items: center; }

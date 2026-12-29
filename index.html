@@ -90,10 +90,10 @@
     <div class="topo__barra">
       <a class="topo__logo" href="#inicio" aria-label="Luisa Rany, voltar ao início">Luisa Rany</a>
       <nav class="topo__nav" aria-label="Seções">
+        <a href="#trajetoria">Sobre</a>
         <a href="#metropoles">Metrópoles</a>
         <a href="#destaques">Destaques</a>
         <a href="#poder360">Poder360</a>
-        <a href="#trajetoria">Trajetória</a>
       </nav>
       <a class="topo__contato" href="#contato">Contato</a>
     </div>
@@ -128,7 +128,7 @@
           </a>
 
           <p class="abertura__apresentacao">
-            Jornalista formada pela Universidade de Brasília (UnB), com experiência em reportagem digital, hard news, apuração, entrevistas, cobertura em tempo real e comunicação institucional. Atua na produção e revisão de conteúdo para diferentes formatos, incluindo reportagens, releases, redes sociais e apresentações.
+            Sou jornalista formada pela Universidade de Brasília (UnB), com experiência em reportagem digital, hard news, apuração, entrevistas, cobertura em tempo real e comunicação institucional. Atuo na produção e revisão de conteúdo para diferentes formatos, incluindo reportagens, releases, redes sociais e apresentações.
           </p>
 
           <a class="botao-conheca" href="#trajetoria">
@@ -163,7 +163,53 @@
 
     </section>
 
-    <!-- ================= 2. METRÓPOLES (vinho) ================= -->
+    <!-- ================= 2. SOBRE & TRAJETÓRIA: perfil + currículo (carmim) ================= -->
+    <section class="secao secao--carmim rasgado rasgado--b" id="trajetoria" aria-labelledby="titulo-trajetoria">
+      <!-- Enfeites: forma (giz, oito, brilho), cor, zona (topo = acima do título; base = abaixo do conteúdo) e posição. Veja "Enfeites" no README. -->
+      <span class="enfeite enfeite--oito enfeite--claro enfeite--topo" style="--x:90%; --tam:clamp(3.2rem, 6vw, 6rem); --giro:12deg; --xm:88%" aria-hidden="true"></span>
+      <span class="enfeite enfeite--brilho enfeite--ouro enfeite--topo" style="--x:9%; --tam:clamp(2rem, 3.5vw, 3.5rem); --giro:0deg; --xm:12%; --atraso:0.4s" aria-hidden="true"></span>
+      <div class="container">
+        <header class="secao__cabeca">
+          <h2 class="secao__titulo" id="titulo-trajetoria"><span class="caligrafia">Sobre</span> &amp; trajetória</h2>
+        </header>
+
+        <div class="sobre">
+          <p>
+            Sou repórter de Cidades do Metrópoles, onde cubro o dia a dia do Distrito Federal:
+            segurança pública, política local, mobilidade, saúde, educação e serviços. Antes, fui redatora
+            no Poder360 e passei pela BB Seguros, do Banco do Brasil, pela Câmara dos Deputados, pelo
+            Superior Tribunal de Justiça e pela Emater. Concluí a graduação em Jornalismo pela Universidade
+            de Brasília em 2025.
+          </p>
+        </div>
+
+        <div class="curriculo">
+          <div class="curriculo__bloco curriculo__bloco--experiencia">
+            <h3 class="subtitulo subtitulo--claro">Experiência</h3>
+            <ol class="linha-tempo" data-curriculo-experiencia></ol>
+          </div>
+          <div class="curriculo__lateral">
+            <div class="curriculo__bloco">
+              <h3 class="subtitulo subtitulo--claro">Formação</h3>
+              <ol class="linha-tempo linha-tempo--compacta" data-curriculo-formacao></ol>
+            </div>
+            <div class="curriculo__bloco">
+              <h3 class="subtitulo subtitulo--claro">Áreas de cobertura</h3>
+              <ul class="etiquetas-lista" data-curriculo-areas></ul>
+            </div>
+            <div class="curriculo__bloco">
+              <h3 class="subtitulo subtitulo--claro">Competências</h3>
+              <dl class="competencias" data-curriculo-competencias></dl>
+            </div>
+            <p class="acao" data-curriculo-pdf hidden>
+              <a class="botao-oval botao-oval--claro" href="arquivos/curriculo-luisa-rany.pdf" download>Baixar currículo (PDF)</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. METRÓPOLES (vinho) ================= -->
     <section class="secao secao--vinho rasgado" id="metropoles" aria-labelledby="titulo-metropoles">
       <!-- Enfeites: forma (giz, oito, brilho), cor, zona (topo = acima do título; base = abaixo do conteúdo) e posição. Veja "Enfeites" no README. -->
       <span class="enfeite enfeite--brilho enfeite--ouro enfeite--topo" style="--x:12%; --tam:clamp(2.25rem, 3.6vw, 3.6rem); --giro:0deg; --xm:10%" aria-hidden="true"></span>
@@ -201,7 +247,7 @@
       </div>
     </section>
 
-    <!-- ================= 3. DESTAQUES (paisagem) ================= -->
+    <!-- ================= 4. DESTAQUES (paisagem) ================= -->
     <section class="secao secao--paisagem rasgado rasgado--b" id="destaques" aria-labelledby="titulo-destaques">
       <!-- Enfeites: forma (giz, oito, brilho), cor, zona (topo = acima do título; base = abaixo do conteúdo) e posição. Veja "Enfeites" no README. -->
       <span class="enfeite enfeite--oito enfeite--vermelho enfeite--topo" style="--x:9%; --tam:clamp(3.6rem, 7vw, 7rem); --giro:-10deg; --xm:12%" aria-hidden="true"></span>
@@ -220,7 +266,7 @@
       </div>
     </section>
 
-    <!-- ================= 4. PODER360 (papel) ================= -->
+    <!-- ================= 5. PODER360 (papel) ================= -->
     <section class="secao secao--papel rasgado" id="poder360" aria-labelledby="titulo-poder360">
       <!-- Enfeites: forma (giz, oito, brilho), cor, zona (topo = acima do título; base = abaixo do conteúdo) e posição. Veja "Enfeites" no README. -->
       <span class="enfeite enfeite--giz enfeite--carmim enfeite--topo" style="--x:86%; --tam:clamp(3.4rem, 6.5vw, 6.5rem); --giro:18deg; --xm:86%" aria-hidden="true"></span>
@@ -249,7 +295,7 @@
       </div>
     </section>
 
-    <!-- ================= CITAÇÃO (entre as matérias e o perfil) ================= -->
+    <!-- ================= CITAÇÃO (entre as matérias e o contato) ================= -->
     <section class="secao secao--citacao rasgado" aria-label="Citação">
       <!-- Enfeites: forma (giz, oito, brilho), cor, zona (topo = acima do título; base = abaixo do conteúdo) e posição. Veja "Enfeites" no README. -->
       <span class="enfeite enfeite--brilho enfeite--ouro enfeite--topo" style="--x:18%; --tam:clamp(2rem, 3.8vw, 3.8rem); --giro:0deg; --xm:14%" aria-hidden="true"></span>
@@ -260,52 +306,6 @@
         </blockquote>
         <figcaption class="citacao__autoria">V. E. Schwab <cite>A vida invisível de Addie LaRue</cite></figcaption>
       </figure>
-    </section>
-
-    <!-- ================= 5. TRAJETÓRIA: sobre + currículo (carmim) ================= -->
-    <section class="secao secao--carmim rasgado rasgado--b" id="trajetoria" aria-labelledby="titulo-trajetoria">
-      <!-- Enfeites: forma (giz, oito, brilho), cor, zona (topo = acima do título; base = abaixo do conteúdo) e posição. Veja "Enfeites" no README. -->
-      <span class="enfeite enfeite--oito enfeite--claro enfeite--topo" style="--x:90%; --tam:clamp(3.2rem, 6vw, 6rem); --giro:12deg; --xm:88%" aria-hidden="true"></span>
-      <span class="enfeite enfeite--brilho enfeite--ouro enfeite--topo" style="--x:9%; --tam:clamp(2rem, 3.5vw, 3.5rem); --giro:0deg; --xm:12%; --atraso:0.4s" aria-hidden="true"></span>
-      <div class="container">
-        <header class="secao__cabeca">
-          <h2 class="secao__titulo" id="titulo-trajetoria"><span class="caligrafia">Sobre</span> &amp; trajetória</h2>
-        </header>
-
-        <div class="sobre">
-          <p>
-            Luisa Rany é repórter de Cidades do Metrópoles, onde cobre o dia a dia do Distrito Federal:
-            segurança pública, política local, mobilidade, saúde, educação e serviços. Antes, foi redatora
-            no Poder360 e passou pela BB Seguros, do Banco do Brasil, pela Câmara dos Deputados, pelo
-            Superior Tribunal de Justiça e pela Emater. Formou-se em Jornalismo pela Universidade de
-            Brasília em 2025.
-          </p>
-        </div>
-
-        <div class="curriculo">
-          <div class="curriculo__bloco curriculo__bloco--experiencia">
-            <h3 class="subtitulo subtitulo--claro">Experiência</h3>
-            <ol class="linha-tempo" data-curriculo-experiencia></ol>
-          </div>
-          <div class="curriculo__lateral">
-            <div class="curriculo__bloco">
-              <h3 class="subtitulo subtitulo--claro">Formação</h3>
-              <ol class="linha-tempo linha-tempo--compacta" data-curriculo-formacao></ol>
-            </div>
-            <div class="curriculo__bloco">
-              <h3 class="subtitulo subtitulo--claro">Áreas de cobertura</h3>
-              <ul class="etiquetas-lista" data-curriculo-areas></ul>
-            </div>
-            <div class="curriculo__bloco">
-              <h3 class="subtitulo subtitulo--claro">Competências</h3>
-              <dl class="competencias" data-curriculo-competencias></dl>
-            </div>
-            <p class="acao" data-curriculo-pdf hidden>
-              <a class="botao-oval botao-oval--claro" href="arquivos/curriculo-luisa-rany.pdf" download>Baixar currículo (PDF)</a>
-            </p>
-          </div>
-        </div>
-      </div>
     </section>
 
     <!-- ================= 6. CONTATO (céu) ================= -->

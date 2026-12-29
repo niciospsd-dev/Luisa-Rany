@@ -57,8 +57,8 @@ Tudo está no `index.html`. Os trechos provisórios estão marcados com `<!-- PR
 | Tópicos abaixo do nome (Brasília-DF · Editoria de Cidades · Desde nov. 2025) | `index.html`, `.abertura__dados` (um `<li>` por tópico; o ponto entre eles é automático) |
 | Foto | `images/foto-luisa.jpg`, em 4:5 (800×1000 px). Para trocar, substitua o arquivo e ajuste o `alt` no `index.html`. Ela aparece dentro da moldura dourada |
 | Faixa corrida (não usada no momento) | o componente continua pronto: para usar, cole `<div class="faixa" data-faixa data-texto="item · item ·" aria-hidden="true"></div>` onde quiser |
-| Citação (V. E. Schwab) | `index.html`, seção CITAÇÃO, entre o Poder360 e a Trajetória |
-| Bio | `index.html`, seção TRAJETÓRIA (`.sobre`) |
+| Citação (V. E. Schwab) | `index.html`, seção CITAÇÃO, entre o Poder360 e o Contato |
+| Bio (em primeira pessoa) | `index.html`, seção SOBRE & TRAJETÓRIA (`.sobre`), logo depois da abertura |
 | E-mail e links (Instagram, LinkedIn) | `index.html`, seção CONTATO. Para incluir outra rede, copie uma linha `<li>` |
 | Título, descrição e URL para Google e redes sociais | `<head>` do `index.html` (`title`, `description`, `canonical`, `og:*`) |
 | Imagem de compartilhamento | `images/og-image.jpg` (1200×630 px) |

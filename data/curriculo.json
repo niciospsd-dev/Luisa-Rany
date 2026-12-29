@@ -1,5 +1,5 @@
 {
-  "_leiaMe": "Currículo exibido na seção Sobre & trajetória (fonte: currículo de Luisa Rany, versão em PDF). A ordem aqui é a ordem no site (mais recente primeiro). curriculoPdf é o arquivo do botão de download.",
+  "_leiaMe": "Currículo exibido na seção Sobre & trajetória (fonte: currículo de Luisa Rany, versão em PDF). A ordem aqui é a ordem no site (mais recente primeiro). curriculoPdf é o arquivo do botão de download. Os textos das experiências ficam em primeira pessoa, como o resto do perfil.",
   "curriculoPdf": "arquivos/curriculo-luisa-rany.pdf",
   "experiencia": [
     {
@@ -7,7 +7,7 @@
       "cargo": "Repórter",
       "periodo": "nov. 2025 — atual",
       "local": "Brasília, DF",
-      "descricao": "Produz reportagens para o ambiente digital, com atuação em hard news e cobertura diária do Distrito Federal: segurança pública, política local, mobilidade, saúde, educação e serviços. Apura informações com fontes e órgãos públicos, conduz entrevistas e acompanha acontecimentos em tempo real.",
+      "descricao": "Produzo reportagens para o ambiente digital, com atuação em hard news e cobertura diária do Distrito Federal: segurança pública, política local, mobilidade, saúde, educação e serviços. Apuro informações com fontes e órgãos públicos, conduzo entrevistas e acompanho acontecimentos em tempo real.",
       "reconhecimento": {
         "texto": "Menção honrosa no 1º Prêmio CAU/DF de Jornalismo, com a reportagem “Brasília 66 anos”",
         "link": "https://www.caudf.gov.br/conheca-os-vencedores-do-1o-premio-cau-df-de-jornalismo/"
@@ -18,35 +18,35 @@
       "cargo": "Redatora",
       "periodo": "mar. 2025 — nov. 2025",
       "local": "Brasília, DF",
-      "descricao": "Produziu e revisou artigos, textos jornalísticos e publicações para redes sociais. Cobriu eventos e conduziu entrevistas em campo."
+      "descricao": "Produzi e revisei artigos, textos jornalísticos e publicações para redes sociais. Cobri eventos e conduzi entrevistas em campo."
     },
     {
       "instituicao": "BB Seguros, Banco do Brasil",
       "cargo": "Estagiária de marketing",
       "periodo": "jan. 2024 — jan. 2025",
       "local": "Brasília, DF",
-      "descricao": "Acompanhou processos de produção e colaborou na criação de peças gráficas, textos jornalísticos e apresentações."
+      "descricao": "Acompanhei processos de produção e colaborei na criação de peças gráficas, textos jornalísticos e apresentações."
     },
     {
       "instituicao": "Câmara dos Deputados",
       "cargo": "Estágio em jornalismo",
       "periodo": "jun. 2023 — dez. 2023",
       "local": "Brasília, DF",
-      "descricao": "Apoiou a organização de eventos da Comissão, preparou publicações para redes sociais e elaborou o relatório anual de atividades."
+      "descricao": "Apoiei a organização de eventos da Comissão, preparei publicações para redes sociais e elaborei o relatório anual de atividades."
     },
     {
       "instituicao": "Superior Tribunal de Justiça (STJ)",
       "cargo": "Estágio em jornalismo",
       "periodo": "mar. 2022 — jun. 2023",
       "local": "Brasília, DF",
-      "descricao": "Criou textos de divulgação e releases de eventos, projetos e programas, além de apurar notícias."
+      "descricao": "Criei textos de divulgação e releases de eventos, projetos e programas, além de apurar notícias."
     },
     {
       "instituicao": "Emater",
       "cargo": "Estágio em jornalismo",
       "periodo": "dez. 2021 — mar. 2022",
       "local": "Brasília, DF",
-      "descricao": "Fez pesquisas para apresentações institucionais, acompanhou a cobertura de notícias e apoiou a edição de materiais."
+      "descricao": "Fiz pesquisas para apresentações institucionais, acompanhei a cobertura de notícias e apoiei a edição de materiais."
     }
   ],
   "formacao": [
