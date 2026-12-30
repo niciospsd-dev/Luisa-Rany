@@ -2,9 +2,19 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1632,
-  "ultimaAtualizacao": "2026-12-30T14:19:38.645Z",
+  "total": 1633,
+  "ultimaAtualizacao": "2026-12-30T22:08:09.141Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/entorno/homem-e-preso-apos-arrombar-e-furtar-cofre-de-dizimos-de-igreja-em-go",
+      "titulo": "Homem é preso após arrombar igreja para roubar cofre de ofertas em Goiás",
+      "data": "2026-12-30T19:03:01.000Z",
+      "categorias": [
+        "Entorno e Goiás"
+      ],
+      "resumo": "Crime ocorreu em uma igreja de São Luís de Montes Belos (GO). A ação do suspeito foi registrada por câmeras de segurança",
+      "imagem": "https://images.metroimg.com/2026/12/homem-preso-goias-igreja.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/vistoria-de-rotina-levou-a-suspensao-de-lote-de-agua-indaia-com-bacteria",
       "titulo": "Vistoria de rotina levou à suspensão de lote de água Indaiá com bactéria",
@@ -294,16 +304,6 @@
       ],
       "resumo": "Inmet emitiu dois alertas de tempestade válidos até as 23h59; entre quinta e sexta, o CBMDF atendeu 48 ocorrências em decorrência das chuvas",
       "imagem": "https://images.metroimg.com/2026/11/chuva-df.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-45-mil-df-encerra-semana-com-692-vagas-de-emprego",
-      "titulo": "Com salários de até R$ 4,5 mil, DF encerra semana com 692 vagas de emprego",
-      "data": "2026-12-18T08:48:03.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "A maior remuneração é para o cargo de mecânico de motor a diesel, com uma vaga para atuar no Setor Habitacional Vicente Pires (DF)",
-      "imagem": "https://images.metroimg.com/2026/08/feira-fara-selecao-on-line-de-9-mil-vagas-de-emprego.jpg"
     }
   ],
   "materiasVistas": [
@@ -460,6 +460,7 @@
     "https://www.metropoles.com/distrito-federal/df-legal-anuncia-reajuste-de-489-em-multas-e-tarifas-para-2027",
     "https://www.metropoles.com/distrito-federal/df-tera-nove-feriados-prolongados-em-2027-confira-as-datas",
     "https://www.metropoles.com/distrito-federal/gdf-institui-politica-de-assistencia-a-cuidadores-nao-remunerados",
-    "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-27-mil-df-tem-455-vagas-de-emprego-nesta-4a-feira"
+    "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-27-mil-df-tem-455-vagas-de-emprego-nesta-4a-feira",
+    "https://www.metropoles.com/distrito-federal/entorno/homem-e-preso-apos-arrombar-e-furtar-cofre-de-dizimos-de-igreja-em-go"
   ]
 }
