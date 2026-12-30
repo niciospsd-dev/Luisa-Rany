@@ -2,9 +2,59 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1627,
-  "ultimaAtualizacao": "2026-12-29T22:04:37.486Z",
+  "total": 1632,
+  "ultimaAtualizacao": "2026-12-30T14:19:38.645Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/vistoria-de-rotina-levou-a-suspensao-de-lote-de-agua-indaia-com-bacteria",
+      "titulo": "Vistoria de rotina levou à suspensão de lote de água Indaiá com bactéria",
+      "data": "2026-12-30T14:17:12.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Amostra foi coletada em um estabelecimento comercial de Brasília. Análise identificou a presença de bactéria que pode causar infecção grave",
+      "imagem": "https://images.metroimg.com/2026/12/lacen-analise-laboratorial.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/df-legal-anuncia-reajuste-de-489-em-multas-e-tarifas-para-2027",
+      "titulo": "DF Legal anuncia reajuste de 4,89% em multas e tarifas para 2027",
+      "data": "2026-12-30T12:43:33.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Reajuste passa a valer a partir de 1º de janeiro e inclui valores cobrados pelo uso de espaços públicos por feirantes, quiosques e trailers",
+      "imagem": "https://images.metroimg.com/2024/01/15093907/DF-Legal-1-1.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/df-tera-nove-feriados-prolongados-em-2027-confira-as-datas",
+      "titulo": "DF terá nove feriados prolongados em 2027; confira as datas",
+      "data": "2026-12-30T12:03:47.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Calendário divulgado pelo GDF nesta quarta-feira (30/12) terá períodos de até cinco dias consecutivos de folga para os servidores",
+      "imagem": "https://images.metroimg.com/57338a2b-gdf-calendario-feriados-pontos-facultativos-2026.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/gdf-institui-politica-de-assistencia-a-cuidadores-nao-remunerados",
+      "titulo": "GDF institui política de assistência a cuidadores não remunerados",
+      "data": "2026-12-30T11:16:36.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Medida busca reconhecer o trabalho de cuidadores, reduzir a sobrecarga e ampliar a oferta de serviços de assistência no DF",
+      "imagem": "https://images.metroimg.com/2026/12/gettyimages-2168895474.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-27-mil-df-tem-455-vagas-de-emprego-nesta-4a-feira",
+      "titulo": "Com salários de até R$ 2,7 mil, DF tem 455 vagas de emprego nesta 4ª feira",
+      "data": "2026-12-30T10:34:29.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "O cargo com maior salário é o de açougueiro, com 20 vagas no Setor Habitacional Vicente Pires (DF)",
+      "imagem": "https://images.metroimg.com/2026/07/MPTthaip.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/caesb-alerta-para-golpe-na-emissao-de-boletos-da-conta-de-agua-no-df",
       "titulo": "Caesb alerta para golpe na emissão de boletos da conta de água no DF",
@@ -254,56 +304,6 @@
       ],
       "resumo": "A maior remuneração é para o cargo de mecânico de motor a diesel, com uma vaga para atuar no Setor Habitacional Vicente Pires (DF)",
       "imagem": "https://images.metroimg.com/2026/08/feira-fara-selecao-on-line-de-9-mil-vagas-de-emprego.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/areas-de-taguatinga-e-itapoa-ficam-sem-energia-nesta-sexta-feira-18-12",
-      "titulo": "Áreas de Taguatinga e Itapoã ficam sem energia nesta sexta-feira (18/12)",
-      "data": "2026-12-18T08:22:29.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "As interrupções de energia serão das 10h às 16h para a realização de serviços de melhoria e modernização da rede elétrica",
-      "imagem": "https://images.metroimg.com/2026/01/quatro-regioes-sem-energia-DF.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/ceilandia-tera-festival-de-natal-gratuito-com-shows-neste-fim-de-semana",
-      "titulo": "Ceilândia terá festival de Natal gratuito com shows neste fim de semana",
-      "data": "2026-12-17T16:45:57.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Programação terá apresentações de axé, sertanejo e forró no sábado (19/12). No domingo (20/12), haverá atividades para crianças",
-      "imagem": "https://images.metroimg.com/2026/12/141226-kn-opera-o-uo-natal-em-campo-018.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/chuvas-e-ventos-fortes-provocam-queda-de-arvores-e-alagamentos-no-df",
-      "titulo": "Chuvas e ventos fortes provocam queda de árvores e alagamentos no DF",
-      "data": "2026-12-17T16:32:45.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "CBMDF registrou 11 ocorrências em Águas Claras, Park Way, Riacho Fundo e Taguatinga. Uma pessoa ficou ferida após ser atingida por uma calha",
-      "imagem": "https://images.metroimg.com/2026/12/chuvas-fortes-arniqueira-3.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/empresario-de-sp-faturou-com-eventos-do-gdf-que-nunca-executou-diz-mp",
-      "titulo": "Empresário de SP faturou com eventos do GDF que “nunca executou”, diz MP",
-      "data": "2026-12-17T13:30:51.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Investigação aponta que a M/Checon recebeu R$ 51,3 milhões do governo do DF entre 2024 e 2026 e repassou os serviços a outras empresas",
-      "imagem": "https://images.metroimg.com/2026/12/marcelo-chacon.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/entenda-como-funcionava-esquema-de-suposta-fraude-em-eventos-do-gdf",
-      "titulo": "Entenda como funcionava esquema de suposta fraude em eventos do GDF",
-      "data": "2026-12-17T11:55:37.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Empresa de cenografia de SP teria recebido R$ 51,3 milhões, mas serviços seriam executados por outras empresas ou não teriam sido realizados",
-      "imagem": "https://images.metroimg.com/2026/12/festa-fo-morango.jpg"
     }
   ],
   "materiasVistas": [
@@ -455,6 +455,11 @@
     "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-oferecem-455-vagas-de-emprego-nesta-terca-feira",
     "https://www.metropoles.com/distrito-federal/cubanos-que-vivem-no-df-relatam-aflicao-com-familiares-apos-ataque-dos-eua",
     "https://www.metropoles.com/distrito-federal/caesb-alerta-para-golpe-na-emissao-de-boletos-da-conta-de-agua-no-df",
-    "https://www.metropoles.com/distrito-federal/secretaria-de-saude-do-df-amplia-vacinacao-contra-hpv-ate-julho-de-2027"
+    "https://www.metropoles.com/distrito-federal/secretaria-de-saude-do-df-amplia-vacinacao-contra-hpv-ate-julho-de-2027",
+    "https://www.metropoles.com/distrito-federal/vistoria-de-rotina-levou-a-suspensao-de-lote-de-agua-indaia-com-bacteria",
+    "https://www.metropoles.com/distrito-federal/df-legal-anuncia-reajuste-de-489-em-multas-e-tarifas-para-2027",
+    "https://www.metropoles.com/distrito-federal/df-tera-nove-feriados-prolongados-em-2027-confira-as-datas",
+    "https://www.metropoles.com/distrito-federal/gdf-institui-politica-de-assistencia-a-cuidadores-nao-remunerados",
+    "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-27-mil-df-tem-455-vagas-de-emprego-nesta-4a-feira"
   ]
 }
