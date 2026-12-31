@@ -2,9 +2,19 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1633,
-  "ultimaAtualizacao": "2026-12-30T22:08:09.141Z",
+  "total": 1634,
+  "ultimaAtualizacao": "2026-12-31T14:19:57.931Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/posse-de-lula-prf-fara-operacao-para-acompanhar-caravanas-que-chegam-ao-df",
+      "titulo": "Posse: PRF fará operação para acompanhar 2 mil caravanas que chegam ao DF",
+      "data": "2026-12-31T04:11:22.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "A operação ocorrerá entre os dias 3 e 7 de janeiro, com foco na segurança viária e na fluidez do trânsito nas rodovias",
+      "imagem": "https://images.metroimg.com/2026/11/lula-posse-camping.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/entorno/homem-e-preso-apos-arrombar-e-furtar-cofre-de-dizimos-de-igreja-em-go",
       "titulo": "Homem é preso após arrombar igreja para roubar cofre de ofertas em Goiás",
@@ -294,16 +304,6 @@
       ],
       "resumo": "Pessoas que constarem no cadastro ficarão impedidas de ter animais sob sua responsabilidade. Medida entra em vigor em 90 dias",
       "imagem": "https://images.metroimg.com/2022/02/04214039/galeria-3-abandono-5.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/df-tem-alerta-de-tempestade-com-ventos-intensos-e-granizo-nesta-sexta-feira",
-      "titulo": "DF tem alerta de tempestade com ventos intensos e granizo nesta sexta-feira",
-      "data": "2026-12-18T09:43:15.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Inmet emitiu dois alertas de tempestade válidos até as 23h59; entre quinta e sexta, o CBMDF atendeu 48 ocorrências em decorrência das chuvas",
-      "imagem": "https://images.metroimg.com/2026/11/chuva-df.jpg"
     }
   ],
   "materiasVistas": [
@@ -461,6 +461,7 @@
     "https://www.metropoles.com/distrito-federal/df-tera-nove-feriados-prolongados-em-2027-confira-as-datas",
     "https://www.metropoles.com/distrito-federal/gdf-institui-politica-de-assistencia-a-cuidadores-nao-remunerados",
     "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-27-mil-df-tem-455-vagas-de-emprego-nesta-4a-feira",
-    "https://www.metropoles.com/distrito-federal/entorno/homem-e-preso-apos-arrombar-e-furtar-cofre-de-dizimos-de-igreja-em-go"
+    "https://www.metropoles.com/distrito-federal/entorno/homem-e-preso-apos-arrombar-e-furtar-cofre-de-dizimos-de-igreja-em-go",
+    "https://www.metropoles.com/distrito-federal/posse-de-lula-prf-fara-operacao-para-acompanhar-caravanas-que-chegam-ao-df"
   ]
 }
