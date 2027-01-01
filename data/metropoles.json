@@ -2,9 +2,159 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1634,
-  "ultimaAtualizacao": "2026-12-31T14:19:57.931Z",
+  "total": 1649,
+  "ultimaAtualizacao": "2027-01-01T20:57:21.899Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/valdivino-oliveira-segue-no-comando-da-secretaria-de-economia-do-df",
+      "titulo": "Valdivino Oliveira segue no comando da Secretaria de Economia do DF",
+      "data": "2027-01-01T19:15:12.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Valdivino está à frente da Secretaria de Economia do DF desde abril de 2026 e já foi secretário de Fazenda no governo de Joaquim Roriz",
+      "imagem": "https://images.metroimg.com/2027/01/valdivino-jose-de-oliveira.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/giselle-ferreira-e-mantida-na-secretaria-de-desenvolvimento-social-do-df",
+      "titulo": "Giselle Ferreira é mantida na Secretaria de Desenvolvimento Social do DF",
+      "data": "2027-01-01T19:08:55.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Ela está à frente da Secretaria de Desenvolvimento Social do DF desde maio de 2026, quando deixou o comando da Secretaria da Mulher",
+      "imagem": "https://images.metroimg.com/2027/01/secretaria-giselle-ferreira-sedes.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/marcelo-alves-assume-pasta-bombada-cultura-turismo-e-economia-criativa",
+      "titulo": "Marcelo Alves assume pasta \"bombada\": Cultura, Turismo e Economia Criativa",
+      "data": "2027-01-01T18:48:57.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Ele era secretário-adjunto de Cultura e Economia Criativa e vai comandar interinamente a pasta, que agora inclui o Turismo",
+      "imagem": "https://images.metroimg.com/2026/08/Cultura-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/apos-decretao-renato-junqueira-segue-no-comando-da-secretaria-de-esporte",
+      "titulo": "Após decretão, Renato Junqueira segue no comando da Secretaria de Esporte",
+      "data": "2027-01-01T18:29:02.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Renato Junqueira está à frente da Secretaria de Esporte e Lazer do DF desde janeiro de 2024. Nomeação foi publicada nesta sexta-feira (1º/1)",
+      "imagem": "https://images.metroimg.com/2027/01/renato-junqueira-secretario.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/celina-mantem-comandante-da-pmdf-e-troca-chefe-da-casa-militar-veja-nomes",
+      "titulo": "Celina mantém comandante da PMDF e troca chefe da Casa Militar. Veja nomes",
+      "data": "2027-01-01T18:08:24.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "O coronel Rômulo Palhares foi mantido no comando-geral da PMDF após decretão de exoneração dos servidores comissionados do GDF",
+      "imagem": "https://images.metroimg.com/2027/01/comandante-pmdf-palhares-chefe-casa-civil.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/daniel-donizet-e-nomeado-diretor-presidente-do-zoologico-de-brasilia",
+      "titulo": "Daniel Donizet é nomeado diretor-presidente do Zoológico de Brasília",
+      "data": "2027-01-01T17:39:00.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Daniel Donizet assume o comando do Zoológico de Brasília no lugar de Wallison Couto de Oliveira, nomeado diretor-adjunto da fundação",
+      "imagem": "https://images.metroimg.com/2027/01/daniel-donizet.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/nomeacoes-ficam-bloqueadas-em-20-dos-cargos-vagos-no-gdf-entenda",
+      "titulo": "Nomeações ficam bloqueadas em 20% dos cargos vagos no GDF. Entenda",
+      "data": "2027-01-01T15:00:00.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Cargos comissionados bloqueados só poderão ser preenchidos após a implementação da nova estrutura administrativa dos órgãos do GDF",
+      "imagem": "https://images.metroimg.com/2026/04/palacio-do-buriti-.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/pmdf-prende-homem-armado-dentro-de-uma-residencia-em-taguatinga",
+      "titulo": "PMDF prende homem armado dentro de uma residência em Taguatinga",
+      "data": "2027-01-01T14:57:20.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Caso ocorreu após uma discussão entre vizinhos nesta sexta-feira (1º/1). Mulher teve ferimento sem gravidade e foi encaminhada ao hospital",
+      "imagem": "https://images.metroimg.com/2027/01/pmdf-prende-homem-armado-chumbinho.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/colunas/grande-angular/decretao-determina-que-servidores-do-gdf-cadastrem-biometria-em-ate-60-dias",
+      "titulo": "Decretão determina que servidores do GDF cadastrem biometria em até 60 dias",
+      "data": "2027-01-01T14:45:53.000Z",
+      "categorias": [
+        "Grande Angular"
+      ],
+      "resumo": "Medida abrange todos os servidores da administração pública direta e indireta do DF e tem como objetivo prevenir fraudes",
+      "imagem": "https://images.metroimg.com/2026/07/anexo-do-palacio-do-buriti.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/cuidaram-do-df-comigo-celina-agradece-a-equipe-de-governo-apos-decretao",
+      "titulo": "“Cuidaram do DF comigo”: Celina agradece à equipe de governo após decretão",
+      "data": "2027-01-01T13:59:21.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Governadora Celina Leão agradeceu aos secretários pelos serviços prestados e pediu que a transição não afete o atendimento à população",
+      "imagem": "https://images.metroimg.com/2026/11/celina-leao-regularizacao-fundiaria.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/carro-oficial-da-fab-bate-em-guard-rail-e-capota-proximo-ao-museu-nacional",
+      "titulo": "Carro oficial da FAB bate em guard-rail e capota próximo ao Museu Nacional",
+      "data": "2027-01-01T12:22:52.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Segundo a PMDF, o condutor teria perdido o controle do veículo e atingido a proteção metálica da via. Ninguém se feriu",
+      "imagem": "https://images.metroimg.com/2027/01/carro-fab-capota-pmdf-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/na-mira/cupula-da-pmdf-condenada-pela-trama-golpista-do-8-1-e-exonerada-confira",
+      "titulo": "Cúpula da PMDF condenada pela trama golpista do 8/1 é exonerada. Confira",
+      "data": "2027-01-01T11:56:39.000Z",
+      "categorias": [
+        "Na Mira"
+      ],
+      "resumo": "Os cinco coronéis da PMDF condenados pela trama golpista perderam oficialmente os cargos públicos nesta sexta-feira (1º/1)",
+      "imagem": "https://images.metroimg.com/2027/01/coroneis-pmdf-trama-golpista.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/celina-leao-publica-decretao-para-exonerar-todos-comissionados-do-gdf",
+      "titulo": "Celina Leão publica decretão para exonerar todos comissionados do GDF",
+      "data": "2027-01-01T11:30:21.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Exonerações foram publicadas no Diário Oficial do DF desta sexta-feira (1º/1) e abrangem áreas como Saúde, Educação e Segurança Pública",
+      "imagem": "https://images.metroimg.com/2026/10/celina-leao-eleicoes-2026-brasilia-gdf-metropoles-2-1-scaled.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/pelo-5o-dia-consecutivo-df-esta-sob-alerta-para-onda-de-calor",
+      "titulo": "Pelo 5º dia consecutivo, DF está sob alerta para onda de calor",
+      "data": "2027-01-01T10:51:45.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Alerta do Inmet é válido até as 23h59 deste sábado (2/1). Temperaturas no Distrito Federal devem chegar aos 30°C nesta sexta-feira (1º/1)",
+      "imagem": "https://images.metroimg.com/2026/12/calor-brasilia-df-brasil-temperatura-metropoles-8-scaled.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/empreendedores-do-df-se-preparam-para-posse-e-aumentam-producao",
+      "titulo": "Empreendedores do DF se preparam para posse e aumentam produção",
+      "data": "2027-01-01T09:49:09.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Com expectativa de público de 500 mil pessoas, empreendedores investem na produção de bonecos do Lula e já recebem reservas em restaurantes",
+      "imagem": "https://images.metroimg.com/2026/12/empreendedores-na-posse-jpg-1.jpeg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/posse-de-lula-prf-fara-operacao-para-acompanhar-caravanas-que-chegam-ao-df",
       "titulo": "Posse: PRF fará operação para acompanhar 2 mil caravanas que chegam ao DF",
@@ -154,156 +304,6 @@
       ],
       "resumo": "Hoje residentes em Brasília, cubanos relatam preocupação com familiares, com futuro político da ilha",
       "imagem": "https://images.metroimg.com/2026/12/manifestacao-cuba-embaixada-eua-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/operacao-petardo-bolsa-deixada-na-esplanada-tinha-apenas-objetos-pessoais",
-      "titulo": "Operação Petardo: bolsa deixada na Esplanada tinha apenas objetos pessoais",
-      "data": "2026-12-28T16:53:41.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Operação Petardo foi deflagrada após uma mochila suspeita ser deixada próxima ao Bloco O da Esplanada dos Ministérios, na manhã desta 2ª",
-      "imagem": "https://images.metroimg.com/2026/12/mochila-esplanada.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/esplanada-dos-ministerios-e-interditada-para-averiguar-mochila-suspeita",
-      "titulo": "Esplanada dos Ministérios é interditada para averiguar mochila suspeita",
-      "data": "2026-12-28T16:12:56.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "A via N1 nas proximidades do Ministério da Saúde foi interditada até a conclusão da operação que investiga o artefato abandonado",
-      "imagem": "https://images.metroimg.com/2026/12/operacao-petardo-no-ministerio-da-saude-4.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/manifestantes-fazem-ato-em-brasilia-contra-ataque-dos-eua-a-cuba",
-      "titulo": "Manifestantes fazem ato em Brasília contra ataque dos EUA a Cuba",
-      "data": "2026-12-28T15:49:18.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Ato foi realizado em frente à Embaixada dos Estados Unidos após Donald Trump anunciar uma ação militar contra Cuba",
-      "imagem": "https://images.metroimg.com/2026/12/manifestacao-cuba-embaixada-eua-4.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/bolsa-deixada-na-esplanada-dos-ministerios-aciona-operacao-antibomba-da-pm",
-      "titulo": "Bolsa deixada na Esplanada dos Ministérios aciona operação antibomba da PM",
-      "data": "2026-12-28T15:21:42.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Forças de Segurança acionaram a Operação Petardo na manhã desta segunda-feira após uma mochila ser localizada no Bloco O da Esplanada",
-      "imagem": "https://images.metroimg.com/2026/12/petardo-bloco-o-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/entorno/cantor-guilherme-da-dupla-com-santiago-e-atacado-por-escorpiao-em-go",
-      "titulo": "Cantor Guilherme, da dupla com Santiago, é atacado por escorpião em GO",
-      "data": "2026-12-28T13:23:02.000Z",
-      "categorias": [
-        "Entorno e Goiás"
-      ],
-      "resumo": "Cantor sertanejo foi picado por um escorpião enquanto tomava banho e precisou receber atendimento médico em Santa Cruz de Goiás",
-      "imagem": "https://images.metroimg.com/2026/12/cantor-sertanejo-guilherme.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/pt-divulga-locais-de-estacionamento-de-caravanas-na-posse-de-lula",
-      "titulo": "PT divulga locais de estacionamento de caravanas na posse de Lula",
-      "data": "2026-12-28T12:49:58.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Estacionamentos terão capacidade estimada para 1.690 ônibus e 25 motorhomes. Posse presidencial será realizada em 5 de janeiro",
-      "imagem": "https://images.metroimg.com/2026/09/lula-posse-2022-2.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/entorno/mae-e-filhos-de-4-e-8-anos-sofrem-acidente-apos-carro-bater-em-onibus-em-go",
-      "titulo": "Mãe e filhos de 4 e 8 anos sofrem acidente após carro bater em ônibus em GO",
-      "data": "2026-12-28T12:15:22.000Z",
-      "categorias": [
-        "Entorno e Goiás"
-      ],
-      "resumo": "A vítima, de 31 anos, foi encaminhada ao hospital de Porangatu. As duas crianças, de 4 e 8 anos, que estavam no carro não se feriram",
-      "imagem": "https://images.metroimg.com/2026/12/acidente-carro-onibus-br-153-4.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/acidente-entre-3-veiculos-interdita-faixa-na-br-020-apos-vazamento-de-oleo",
-      "titulo": "Acidente entre 3 veículos interdita faixa na BR-020 após vazamento de óleo",
-      "data": "2026-12-28T11:19:28.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Colisão ocorreu na madrugada desta segunda-feira (28/12), no sentido Formosa (GO). Não houve registro de feridos",
-      "imagem": "https://images.metroimg.com/2026/12/acidente-de-transito-br-020-3.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/alerta-vermelho-ultima-semana-de-2026-tera-calorao-e-baixa-umidade-no-df",
-      "titulo": "Alerta vermelho: última semana de 2026 terá calorão e baixa umidade no DF",
-      "data": "2026-12-28T11:07:44.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Inmet emitiu alerta de grande perigo para onda de calor. Temperaturas devem chegar aos 33°C e umidade pode cair a 20%",
-      "imagem": "https://images.metroimg.com/2026/12/calor-e-baixa-umidade-na-zona-central-de-brasilia-df-metropoles-6-scaled.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-45-mil-df-inicia-a-semana-com-426-vagas-de-emprego",
-      "titulo": "Com salários de até R$ 4,5 mil, DF inicia a semana com 426 vagas de emprego",
-      "data": "2026-12-28T10:33:25.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "As oportunidades contemplam diferentes níveis de escolaridade e incluem funções que não exigem experiência profissional",
-      "imagem": "https://images.metroimg.com/2026/08/desemprego-1-1.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/apadrinhamento-afetivo-transforma-vida-de-jovens-que-vivem-em-abrigos",
-      "titulo": "Apadrinhamento afetivo transforma vida de jovens que vivem em abrigos",
-      "data": "2026-12-26T07:06:27.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Programa aproxima crianças e adolescentes acolhidos de padrinhos voluntários que oferecem afeto e se tornam rede de apoio fundamental",
-      "imagem": "https://images.metroimg.com/2026/12/apadrinhamento-afetivo.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/muro-de-escola-tecnica-em-aguas-claras-desaba-apos-fortes-chuvas-no-df",
-      "titulo": "Muro de escola técnica em Águas Claras desaba após fortes chuvas no DF",
-      "data": "2026-12-18T16:38:27.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Segundo a Secretaria de Educação do DF, ninguém ficou ferido e as aulas seguem normalmente na unidade escolar",
-      "imagem": "https://images.metroimg.com/2026/12/escola-tecnica-do-df.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/cldf-derruba-vetos-e-promulga-leis-sobre-educacao-assistencia-e-saneamento",
-      "titulo": "CLDF derruba vetos e promulga leis sobre educação, assistência e saneamento",
-      "data": "2026-12-18T12:33:49.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Entre as medidas estão a ampliação do Passe Livre Estudantil e a distribuição gratuita de pão e leite para famílias de baixa renda",
-      "imagem": "https://images.metroimg.com/2026/03/Fachada-da-CLDF-durante-a-ultima-sessao-ordinaria-do-ano-antes-do-recesso-parlamentar-CLDF-4.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/gdf-anuncia-licitacao-de-r-6-milhoes-para-construcao-de-centros-culturais",
-      "titulo": "GDF anuncia licitação de R$ 6 milhões para construção de centros culturais",
-      "data": "2026-12-18T12:09:48.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Centros de Artes e Esportes Unificados serão construídos em três RAs. Empresas interessadas podem enviar propostas até 13 de janeiro",
-      "imagem": "https://images.metroimg.com/2026/12/centro-cultural-df.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/lei-cria-ficha-suja-para-pessoas-punidas-por-maus-tratos-a-animais-no-df",
-      "titulo": "Lei cria “ficha suja” para pessoas punidas por maus-tratos a animais no DF",
-      "data": "2026-12-18T11:19:40.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Pessoas que constarem no cadastro ficarão impedidas de ter animais sob sua responsabilidade. Medida entra em vigor em 90 dias",
-      "imagem": "https://images.metroimg.com/2022/02/04214039/galeria-3-abandono-5.jpg"
     }
   ],
   "materiasVistas": [
@@ -462,6 +462,21 @@
     "https://www.metropoles.com/distrito-federal/gdf-institui-politica-de-assistencia-a-cuidadores-nao-remunerados",
     "https://www.metropoles.com/distrito-federal/com-salarios-de-ate-r-27-mil-df-tem-455-vagas-de-emprego-nesta-4a-feira",
     "https://www.metropoles.com/distrito-federal/entorno/homem-e-preso-apos-arrombar-e-furtar-cofre-de-dizimos-de-igreja-em-go",
-    "https://www.metropoles.com/distrito-federal/posse-de-lula-prf-fara-operacao-para-acompanhar-caravanas-que-chegam-ao-df"
+    "https://www.metropoles.com/distrito-federal/posse-de-lula-prf-fara-operacao-para-acompanhar-caravanas-que-chegam-ao-df",
+    "https://www.metropoles.com/distrito-federal/valdivino-oliveira-segue-no-comando-da-secretaria-de-economia-do-df",
+    "https://www.metropoles.com/distrito-federal/giselle-ferreira-e-mantida-na-secretaria-de-desenvolvimento-social-do-df",
+    "https://www.metropoles.com/distrito-federal/marcelo-alves-assume-pasta-bombada-cultura-turismo-e-economia-criativa",
+    "https://www.metropoles.com/distrito-federal/apos-decretao-renato-junqueira-segue-no-comando-da-secretaria-de-esporte",
+    "https://www.metropoles.com/distrito-federal/celina-mantem-comandante-da-pmdf-e-troca-chefe-da-casa-militar-veja-nomes",
+    "https://www.metropoles.com/distrito-federal/daniel-donizet-e-nomeado-diretor-presidente-do-zoologico-de-brasilia",
+    "https://www.metropoles.com/distrito-federal/nomeacoes-ficam-bloqueadas-em-20-dos-cargos-vagos-no-gdf-entenda",
+    "https://www.metropoles.com/distrito-federal/pmdf-prende-homem-armado-dentro-de-uma-residencia-em-taguatinga",
+    "https://www.metropoles.com/colunas/grande-angular/decretao-determina-que-servidores-do-gdf-cadastrem-biometria-em-ate-60-dias",
+    "https://www.metropoles.com/distrito-federal/cuidaram-do-df-comigo-celina-agradece-a-equipe-de-governo-apos-decretao",
+    "https://www.metropoles.com/distrito-federal/carro-oficial-da-fab-bate-em-guard-rail-e-capota-proximo-ao-museu-nacional",
+    "https://www.metropoles.com/distrito-federal/na-mira/cupula-da-pmdf-condenada-pela-trama-golpista-do-8-1-e-exonerada-confira",
+    "https://www.metropoles.com/distrito-federal/celina-leao-publica-decretao-para-exonerar-todos-comissionados-do-gdf",
+    "https://www.metropoles.com/distrito-federal/pelo-5o-dia-consecutivo-df-esta-sob-alerta-para-onda-de-calor",
+    "https://www.metropoles.com/distrito-federal/empreendedores-do-df-se-preparam-para-posse-e-aumentam-producao"
   ]
 }
