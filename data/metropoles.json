@@ -2,9 +2,89 @@
   "_leiaMe": "contagemInicial = matérias publicadas ANTES do início do rastreio (edite à mão). total = contagemInicial + materiasVistas.length (calculado pelo script; não edite). Veja o README.",
   "contagemInicial": 1478,
   "inicioRastreio": "2026-12-01T06:40:43.185Z",
-  "total": 1649,
-  "ultimaAtualizacao": "2027-01-01T20:57:21.899Z",
+  "total": 1657,
+  "ultimaAtualizacao": "2027-01-02T19:00:07.989Z",
   "recentes": [
+    {
+      "url": "https://www.metropoles.com/distrito-federal/homem-e-hospitalizado-com-queimaduras-apos-incendio-na-asa-norte",
+      "titulo": "Homem é hospitalizado com queimaduras após incêndio na Asa Norte",
+      "data": "2027-01-02T17:11:12.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Incêndio atingiu um prédio na 707 Norte neste sábado (2/1). As chamas foram controladas por populares antes da chegada dos bombeiros",
+      "imagem": "https://images.metroimg.com/2027/01/incendio-asa-norte-cbmdf-2.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/celina-explica-extincao-das-secretarias-de-turismo-e-ciencia-e-tecnologia",
+      "titulo": "Celina explica extinção das secretarias de Turismo e Ciência e Tecnologia",
+      "data": "2027-01-02T14:53:27.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Governadora justificou mudanças na estrutura do GDF pela sobreposição de funções entre pastas e anunciou a criação de uma agência de turismo",
+      "imagem": "https://images.metroimg.com/2027/01/celina-coletiva.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/celina-promete-choque-de-gestao-com-plano-de-demissao-voluntaria-no-brb",
+      "titulo": "Celina promete \"choque de gestão\" com plano de demissão voluntária no BRB",
+      "data": "2027-01-02T14:46:43.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Governadora do DF afirmou que balanço do banco será divulgado até o fim de janeiro, e que fará redução de gastos no banco",
+      "imagem": "https://images.metroimg.com/2027/01/celina-coletiva-2-1.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/na-mira/celina-anula-nomeacao-de-delegado-da-pcdf-investigado-por-agredir-ex-mulher",
+      "titulo": "Celina anula nomeação de delegado da PCDF investigado por agredir ex-mulher",
+      "data": "2027-01-02T14:10:39.000Z",
+      "categorias": [
+        "Na Mira"
+      ],
+      "resumo": "Nomeado na sexta (1º/1), delegado estava afastado desde novembro de 2026 após denúncias de ameaças e violência doméstica contra a ex-mulher",
+      "imagem": "https://images.metroimg.com/2026/11/vander-1.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/centrad-depende-de-duas-obras-para-ocupacao-total-diz-celina-leao",
+      "titulo": "Centrad depende de duas obras para ocupação total, diz Celina Leão",
+      "data": "2027-01-02T14:06:27.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Segundo a governadora, os 30% do Centrad que já têm autorização para ocupação estão praticamente preenchidos por secretarias do GDF",
+      "imagem": "https://images.metroimg.com/2026/09/gdf-inicia-ocupacao-do-centro-administrativo-do-distrito-federal-antigo-centrad-em-taguatinga-metropoles-3-scaled.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/apos-ocorrencia-de-seguranca-pix-do-brb-segue-indisponivel-pelo-4-dia",
+      "titulo": "Após \"ocorrência de segurança\", Pix do BRB segue indisponível pelo 4° dia",
+      "data": "2027-01-02T12:32:20.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Clientes do BRB estão sem conseguir realizar transferências via Pix desde 30 de dezembro. O recebimento de valores já foi normalizado",
+      "imagem": "https://images.metroimg.com/2026/11/brb-privatizacao-federalizacao.jpeg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/gdf-cria-programa-viver-bem-para-centralizar-servicos-administrativos",
+      "titulo": "GDF cria Programa Viver Bem para centralizar serviços administrativos",
+      "data": "2027-01-02T12:15:56.000Z",
+      "categorias": [
+        "Distrito Federal"
+      ],
+      "resumo": "Além da criação do Programa Viver Bem, Celina Leão nomeou Jonas Modesto da Cruz para o cargo de consultor jurídico de seu gabinete",
+      "imagem": "https://images.metroimg.com/2026/04/palacio-do-buriti-.jpg"
+    },
+    {
+      "url": "https://www.metropoles.com/distrito-federal/entorno/mulher-e-arremessada-de-carro-apos-veiculo-sair-da-pista-e-capotar-em-go",
+      "titulo": "Mulher é arremessada de carro após veículo sair da pista e capotar em GO",
+      "data": "2027-01-02T11:25:40.000Z",
+      "categorias": [
+        "Entorno e Goiás"
+      ],
+      "resumo": "Vítima de 29 anos ficou com uma das pernas presa sob a estrutura do carro. Ela e outra vítima, de 26 anos, foram levadas ao hospital",
+      "imagem": "https://images.metroimg.com/2027/01/acidente-go-carro-ribanceira-5.jpg"
+    },
     {
       "url": "https://www.metropoles.com/distrito-federal/valdivino-oliveira-segue-no-comando-da-secretaria-de-economia-do-df",
       "titulo": "Valdivino Oliveira segue no comando da Secretaria de Economia do DF",
@@ -33,7 +113,7 @@
         "Distrito Federal"
       ],
       "resumo": "Ele era secretário-adjunto de Cultura e Economia Criativa e vai comandar interinamente a pasta, que agora inclui o Turismo",
-      "imagem": "https://images.metroimg.com/2026/08/Cultura-1.jpg"
+      "imagem": "https://images.metroimg.com/2027/01/marcelo-alves-da-mata.jpg"
     },
     {
       "url": "https://www.metropoles.com/distrito-federal/apos-decretao-renato-junqueira-segue-no-comando-da-secretaria-de-esporte",
@@ -224,86 +304,6 @@
       ],
       "resumo": "O cargo com maior salário é o de açougueiro, com 20 vagas no Setor Habitacional Vicente Pires (DF)",
       "imagem": "https://images.metroimg.com/2026/07/MPTthaip.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/caesb-alerta-para-golpe-na-emissao-de-boletos-da-conta-de-agua-no-df",
-      "titulo": "Caesb alerta para golpe na emissão de boletos da conta de água no DF",
-      "data": "2026-12-29T17:48:35.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Criminosos utilizam sites falsos que imitam o portal oficial da Caesb para direcionar pagamentos a contas fraudulentas",
-      "imagem": "https://images.metroimg.com/2026/11/Caesb-lanca-aplicativo-para-autoatendimento1.jpeg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/secretaria-de-saude-do-df-amplia-vacinacao-contra-hpv-ate-julho-de-2027",
-      "titulo": "Secretaria de Saúde do DF amplia vacinação contra HPV até julho de 2027",
-      "data": "2026-12-29T16:14:02.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Cerca de 12 mil jovens de 15 a 19 anos ainda não foram imunizados contra o HPV no DF. Vacinação foi prorrogada até 31 de julho de 2027",
-      "imagem": "https://images.metroimg.com/2024/07/06150215/pacientes-PrEP-vacinar-HPV-DF.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/pm-que-matou-menino-de-10-anos-em-acidente-recebe-salario-de-r-98-mil",
-      "titulo": "PM que matou menino de 10 anos em acidente recebe salário de R$ 9,8 mil",
-      "data": "2026-12-29T14:14:38.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Acidente ocorreu em agosto de 2022, na Estrada Parque Núcleo Bandeirante. Carlos Roberto foi condenado a mais de três anos de detenção",
-      "imagem": "https://images.metroimg.com/2026/12/pm-carlos-roberto-carvalho-acidente.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/homem-e-levado-ao-hospital-apos-caminhonete-colidir-contra-grade-de-predio",
-      "titulo": "Homem é levado ao hospital após caminhonete colidir contra grade de prédio",
-      "data": "2026-12-29T13:29:29.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Vítima recebeu os primeiros atendimentos de uma médica que mora no prédio. O acidente ocorreu na QNL 23, em Taguatinga, nesta terça-feira",
-      "imagem": "https://images.metroimg.com/2026/12/caminhonete-bate-contra-grade-de-predio-2.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/policial-militar-e-condenado-por-morte-de-menino-de-10-anos-em-acidente",
-      "titulo": "Policial militar é condenado por morte de menino de 10 anos em acidente",
-      "data": "2026-12-29T12:33:39.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Carlos Roberto de Carvalho Neto foi condenado a três anos, três meses e 18 dias de detenção. Acidente ocorreu em agosto de 2022, na EPNB",
-      "imagem": "https://images.metroimg.com/2026/12/pm-carlos-roberto-carvalho.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/gdf-sanciona-lei-que-garante-vagas-de-estacionamento-a-pessoas-com-down",
-      "titulo": "GDF sanciona lei que garante vagas de estacionamento a pessoas com Down",
-      "data": "2026-12-29T12:03:11.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Credencial será emitida gratuitamente e poderá ficar em nome do responsável pelo transporte da pessoa com síndrome de Down",
-      "imagem": "https://images.metroimg.com/2024/03/23114141/Carros-em-estacionamento.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/agencias-do-trabalhador-oferecem-455-vagas-de-emprego-nesta-terca-feira",
-      "titulo": "Agências do trabalhador oferecem 455 vagas de emprego nesta terça-feira",
-      "data": "2026-12-29T10:39:48.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "O cargo de operador de caixa é o que tem o maior número de vagas, com 60 oportunidades na Zona Industrial do Guará",
-      "imagem": "https://images.metroimg.com/2026/08/feira-fara-selecao-on-line-de-9-mil-vagas-de-emprego.jpg"
-    },
-    {
-      "url": "https://www.metropoles.com/distrito-federal/cubanos-que-vivem-no-df-relatam-aflicao-com-familiares-apos-ataque-dos-eua",
-      "titulo": "Cubanos que vivem no DF relatam aflição com familiares após ataque dos EUA",
-      "data": "2026-12-29T05:00:14.000Z",
-      "categorias": [
-        "Distrito Federal"
-      ],
-      "resumo": "Hoje residentes em Brasília, cubanos relatam preocupação com familiares, com futuro político da ilha",
-      "imagem": "https://images.metroimg.com/2026/12/manifestacao-cuba-embaixada-eua-1.jpg"
     }
   ],
   "materiasVistas": [
@@ -477,6 +477,14 @@
     "https://www.metropoles.com/distrito-federal/na-mira/cupula-da-pmdf-condenada-pela-trama-golpista-do-8-1-e-exonerada-confira",
     "https://www.metropoles.com/distrito-federal/celina-leao-publica-decretao-para-exonerar-todos-comissionados-do-gdf",
     "https://www.metropoles.com/distrito-federal/pelo-5o-dia-consecutivo-df-esta-sob-alerta-para-onda-de-calor",
-    "https://www.metropoles.com/distrito-federal/empreendedores-do-df-se-preparam-para-posse-e-aumentam-producao"
+    "https://www.metropoles.com/distrito-federal/empreendedores-do-df-se-preparam-para-posse-e-aumentam-producao",
+    "https://www.metropoles.com/distrito-federal/homem-e-hospitalizado-com-queimaduras-apos-incendio-na-asa-norte",
+    "https://www.metropoles.com/distrito-federal/celina-explica-extincao-das-secretarias-de-turismo-e-ciencia-e-tecnologia",
+    "https://www.metropoles.com/distrito-federal/celina-promete-choque-de-gestao-com-plano-de-demissao-voluntaria-no-brb",
+    "https://www.metropoles.com/distrito-federal/na-mira/celina-anula-nomeacao-de-delegado-da-pcdf-investigado-por-agredir-ex-mulher",
+    "https://www.metropoles.com/distrito-federal/centrad-depende-de-duas-obras-para-ocupacao-total-diz-celina-leao",
+    "https://www.metropoles.com/distrito-federal/apos-ocorrencia-de-seguranca-pix-do-brb-segue-indisponivel-pelo-4-dia",
+    "https://www.metropoles.com/distrito-federal/gdf-cria-programa-viver-bem-para-centralizar-servicos-administrativos",
+    "https://www.metropoles.com/distrito-federal/entorno/mulher-e-arremessada-de-carro-apos-veiculo-sair-da-pista-e-capotar-em-go"
   ]
 }
